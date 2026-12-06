@@ -38,6 +38,15 @@ class OperationsWaiter {
     searchOperations(e) {
         let ops, selected;
 
+        // Ignore repeated events carrying the same query (e.g. input followed by keyup),
+        // but always handle navigation keys. IME input (Chinese, Japanese, ...) only fires
+        // an input event with the committed value, so it must be listened to as well.
+        const isNavKey = e.keyCode === 13 || e.keyCode === 38 || e.keyCode === 40;
+        if (!isNavKey && e.target && typeof e.target.value === "string") {
+            if (e.target.value === this.lastSearchValue) return;
+            this.lastSearchValue = e.target.value;
+        }
+
         if ((e.type === "search" && e.target.value !== "") || e.keyCode === 13) { // Search (non-empty) or Return
             e.preventDefault();
             ops = document.querySelectorAll("#search-results li");
@@ -306,7 +315,12 @@ class OperationsWaiter {
      */
     saveFavouritesClick() {
         const favs = document.querySelectorAll("#edit-favourites-list li");
-        const favouritesList = Array.from(favs, e => e.getAttribute("data-op-name"));
+        const favouritesList = Array.from(favs, e => e.getAttribute("data-op-name")).filter(Boolean);
+
+        if (!favouritesList.length) {
+            this.app.alert("至少要保留一个收藏操作。", 3000);
+            return;
+        }
 
         this.app.saveFavourites(favouritesList);
         this.app.loadFavourites();
