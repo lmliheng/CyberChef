@@ -7,6 +7,7 @@
 import HTMLOperation from "../HTMLOperation.mjs";
 import Sortable from "sortablejs";
 import {fuzzyMatch, calcMatchRanges} from "../../core/lib/FuzzyMatch.mjs";
+import {opName as displayOpName, opDesc} from "../i18n.mjs";
 
 
 /**
@@ -43,7 +44,7 @@ class OperationsWaiter {
             if (ops.length) {
                 selected = this.getSelectedOp(ops);
                 if (selected > -1) {
-                    this.manager.recipe.addOperation(ops[selected].innerHTML);
+                    this.manager.recipe.addOperation(ops[selected].getAttribute("data-op-name") || ops[selected].textContent.trim());
                 }
             }
         }
@@ -130,23 +131,30 @@ class OperationsWaiter {
         // Helps avoid missing matches e.g. query "TCP " would not find "Parse TCP"
         const inStrNWS = inStr.replace(/\s/g, "");
 
-        for (const opName in this.app.operations) {
-            const op = this.app.operations[opName];
+        for (const opKey in this.app.operations) {
+            const op = this.app.operations[opKey];
 
-            // Match op name using fuzzy match
-            const [nameMatch, score, idxs] = fuzzyMatch(inStrNWS, opName);
+            // Match the localised name first, then fall back to the English identifier
+            const zhName = displayOpName(opKey);
+            const [zhMatch, zhScore, zhIdxs] = zhName === opKey ?
+                [false] : fuzzyMatch(inStrNWS, zhName);
+            const [enMatch, enScore, enIdxs] = fuzzyMatch(inStrNWS, opKey);
+            const nameMatch = zhMatch || enMatch;
 
             // Match description based on exact match
-            const descPos = op.description.toLowerCase().indexOf(inStr.toLowerCase());
+            const desc = opDesc(opKey, op.description);
+            const descPos = desc.toLowerCase().indexOf(inStr.toLowerCase());
 
             if (nameMatch || descPos >= 0) {
-                const operation = new HTMLOperation(opName, this.app.operations[opName], this.app, this.manager);
+                const operation = new HTMLOperation(opKey, op, this.app, this.manager);
                 if (highlight) {
-                    operation.highlightSearchStrings(calcMatchRanges(idxs), [[descPos, inStr.length]]);
+                    const nameIdxs = zhMatch ? calcMatchRanges(zhIdxs) :
+                        (enMatch ? calcMatchRanges(enIdxs) : []);
+                    operation.highlightSearchStrings(nameIdxs, [[descPos, inStr.length]]);
                 }
 
                 if (nameMatch) {
-                    matchedOps.push([operation, score]);
+                    matchedOps.push([operation, zhMatch ? zhScore : enScore]);
                 } else {
                     matchedDescs.push(operation);
                 }
@@ -232,7 +240,7 @@ class OperationsWaiter {
     operationDblclick(e) {
         const li = e.target;
 
-        this.manager.recipe.addOperation(li.textContent);
+        this.manager.recipe.addOperation(li.getAttribute("data-op-name") || li.textContent.trim());
     }
 
 
@@ -298,7 +306,7 @@ class OperationsWaiter {
      */
     saveFavouritesClick() {
         const favs = document.querySelectorAll("#edit-favourites-list li");
-        const favouritesList = Array.from(favs, e => e.childNodes[0].textContent);
+        const favouritesList = Array.from(favs, e => e.getAttribute("data-op-name"));
 
         this.app.saveFavourites(favouritesList);
         this.app.loadFavourites();

@@ -48,7 +48,7 @@ class RecipeWaiter {
             filter: ".arg",
             preventOnFilter: false,
             setData: function(dataTransfer, dragEl) {
-                dataTransfer.setData("Text", dragEl.querySelector(".op-title").textContent);
+                dataTransfer.setData("Text", dragEl.querySelector(".op-title").getAttribute("data-op-name"));
             },
             onStart: function() {
                 this.dragInProgress = true;
@@ -105,7 +105,7 @@ class RecipeWaiter {
             },
             sort: false,
             setData: function(dataTransfer, dragEl) {
-                dataTransfer.setData("Text", dragEl.textContent);
+                dataTransfer.setData("Text", dragEl.getAttribute("data-op-name") || dragEl.textContent);
             },
             onStart: function(evt) {
                 self.dragInProgress = true;
@@ -376,7 +376,7 @@ class RecipeWaiter {
             }
 
             item = {
-                op: operations[i].querySelector(".op-title").textContent,
+                op: operations[i].querySelector(".op-title").getAttribute("data-op-name"),
                 args: ingredients
             };
 
@@ -420,7 +420,7 @@ class RecipeWaiter {
      * @param {element} el - The operation stub element from the operations pane
      */
     buildRecipeOperation(el) {
-        const opName = el.textContent;
+        const opName = el.getAttribute("data-op-name") || el.textContent.trim();
         const op = new HTMLOperation(opName, this.app.operations[opName], this.app, this.manager);
         el.innerHTML = op.toFullHtml();
 
@@ -433,7 +433,7 @@ class RecipeWaiter {
         // Disable auto-bake if this is a manual op
         if (op.manualBake && this.app.autoBake_) {
             this.manager.controls.setAutoBake(false);
-            this.app.alert("Auto-Bake is disabled by default when using this operation.", 5000);
+            this.app.alert("使用该操作时，默认会关闭自动烘焙。", 5000);
         }
     }
 
@@ -449,6 +449,7 @@ class RecipeWaiter {
         const item = document.createElement("li");
 
         item.classList.add("operation");
+        item.setAttribute("data-op-name", name);
         const clean = DOMPurify.sanitize(name);
         item.innerHTML = clean;
 

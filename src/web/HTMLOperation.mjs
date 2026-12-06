@@ -6,6 +6,7 @@
 
 import HTMLIngredient from "./HTMLIngredient.mjs";
 import Utils from "../core/Utils.mjs";
+import {opName, opDesc} from "./i18n.mjs";
 import url from "url";
 
 
@@ -27,7 +28,9 @@ class HTMLOperation {
         this.manager     = manager;
 
         this.name        = name;
-        this.description = config.description;
+        this.displayName = opName(name);
+        this.highlighted = false;
+        this.description = opDesc(name, config.description);
         this.infoURL     = config.infoURL;
         this.manualBake  = config.manualBake || false;
         this.config      = config;
@@ -50,6 +53,8 @@ class HTMLOperation {
     toStubHtml(removeIcon = false, elementId = null) {
         let html = "<li class='operation'";
 
+        html += ` data-op-name="${Utils.escapeHtml(this.name)}"`;
+
         if (elementId) {
             html += ` id='${elementId}'`;
         }
@@ -63,7 +68,7 @@ class HTMLOperation {
                 data-boundary='viewport' role='button'`;
         }
 
-        html += ">" + this.name;
+        html += ">" + (this.highlighted ? this.displayName : Utils.escapeHtml(this.displayName));
 
         if (removeIcon) {
             html += "<i class='material-icons remove-icon op-icon'>delete</i>";
@@ -81,7 +86,7 @@ class HTMLOperation {
      * @returns {string}
      */
     toFullHtml() {
-        let html = `<div class="op-title">${Utils.escapeHtml(this.name)}</div>
+        let html = `<div class="op-title" data-op-name="${Utils.escapeHtml(this.name)}">${Utils.escapeHtml(this.displayName)}</div>
         <div class="ingredients">`;
 
         for (let i = 0; i < this.ingList.length; i++) {
@@ -90,9 +95,9 @@ class HTMLOperation {
 
         html += `</div>
         <div class="recip-icons">
-            <i class="material-icons breakpoint" title="Set breakpoint" break="false" data-help-title="Setting breakpoints" data-help="Setting a breakpoint on an operation will cause execution of the Recipe to pause when it reaches that operation.">pause</i>
-            <i class="material-icons disable-icon" title="Disable operation" disabled="false" data-help-title="Disabling operations" data-help="Disabling an operation will prevent it from being executed when the Recipe is baked. Execution will skip over the disabled operation and continue with subsequent operations.">not_interested</i>
-            <i class="material-icons hide-args-icon" title="Hide operation's arguments" hide-args="false" data-help-title="Hide operation's arguments" data-help="Hiding an operation's argument will save space in the Recipe window. Execution will still take place with the selected argument options.">keyboard_arrow_up</i>
+            <i class="material-icons breakpoint" title="设置断点" break="false" data-help-title="设置断点" data-help="在操作上设置断点后，配方执行到该操作时会暂停。">pause</i>
+            <i class="material-icons disable-icon" title="禁用操作" disabled="false" data-help-title="禁用操作" data-help="禁用操作后，烘焙配方时不会执行该操作。执行会跳过被禁用的操作，继续处理后续操作。">not_interested</i>
+            <i class="material-icons hide-args-icon" title="隐藏操作参数" hide-args="false" data-help-title="隐藏操作参数" data-help="隐藏操作参数可以节省配方面板的空间，执行时仍会使用已选定的参数。">keyboard_arrow_up</i>
         </div>
         <div class="clearfix">&nbsp;</div>`;
 
@@ -108,18 +113,20 @@ class HTMLOperation {
      */
     highlightSearchStrings(nameIdxs, descIdxs) {
         if (nameIdxs.length && typeof nameIdxs[0][0] === "number") {
+            const target = this.displayName;
             let opName = "",
                 pos = 0;
 
             nameIdxs.forEach(idxs => {
                 const [start, length] = idxs;
                 if (typeof start !== "number") return;
-                opName += this.name.slice(pos, start) + "<b>" +
-                    this.name.slice(start, start + length) + "</b>";
+                opName += Utils.escapeHtml(target.slice(pos, start)) + "<b>" +
+                    Utils.escapeHtml(target.slice(start, start + length)) + "</b>";
                 pos = start + length;
             });
-            opName += this.name.slice(pos, this.name.length);
-            this.name = opName;
+            opName += Utils.escapeHtml(target.slice(pos, target.length));
+            this.displayName = opName;
+            this.highlighted = true;
         }
 
         if (this.description && descIdxs.length && descIdxs[0][0] >= 0) {

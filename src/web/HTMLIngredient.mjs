@@ -5,6 +5,7 @@
  */
 
 import Utils from "../core/Utils.mjs";
+import {argLabel} from "./i18n.mjs";
 
 /**
  * Object to handle the creation of operation ingredients.
@@ -23,6 +24,7 @@ class HTMLIngredient {
         this.manager = manager;
 
         this.name = config.name;
+        this.label = argLabel(config.name);
         this.type = config.type;
         this.value = config.value;
         this.disabled = config.disabled || false;
@@ -56,7 +58,7 @@ class HTMLIngredient {
             case "binaryString":
             case "byteArray":
                 html += `<div class="form-group ing-wide" ${hintHtml}>
-                    <label for="${this.id}" class="bmd-label-floating">${this.name}</label>
+                    <label for="${this.id}" class="bmd-label-floating">${this.label}</label>
                     <input type="text"
                         class="form-control arg"
                         id="${this.id}"
@@ -70,7 +72,7 @@ class HTMLIngredient {
             case "shortString":
             case "binaryShortString":
                 html += `<div class="form-group ing-short" ${hintHtml}>
-                    <label for="${this.id}" class="bmd-label-floating inline">${this.name}</label>
+                    <label for="${this.id}" class="bmd-label-floating inline">${this.label}</label>
                     <input type="text"
                         class="form-control arg inline"
                         id="${this.id}"
@@ -82,9 +84,9 @@ class HTMLIngredient {
                 </div>`;
                 break;
             case "toggleString":
-                html += `<div class="form-group input-group ing-wide" data-help-title="Multi-type ingredients" data-help="Selecting a data type from the dropdown will change how the ingredient is interpreted by the operation." ${hintHtml}>
+                html += `<div class="form-group input-group ing-wide" data-help-title="多类型参数" data-help="从下拉框选择数据类型，会改变该参数被操作解释的方式。" ${hintHtml}>
                     <div class="toggle-string">
-                        <label for="${this.id}" class="bmd-label-floating toggle-string">${this.name}</label>
+                        <label for="${this.id}" class="bmd-label-floating toggle-string">${this.label}</label>
                         <input type="text"
                             class="form-control arg toggle-string"
                             id="${this.id}"
@@ -107,7 +109,7 @@ class HTMLIngredient {
                 break;
             case "number":
                 html += `<div class="form-group inline ing-medium" ${hintHtml}>
-                    <label for="${this.id}" class="bmd-label-floating inline">${this.name}</label>
+                    <label for="${this.id}" class="bmd-label-floating inline">${this.label}</label>
                     <input type="number"
                         class="form-control arg inline"
                         id="${this.id}"
@@ -131,14 +133,14 @@ class HTMLIngredient {
                                 arg-name="${this.name}"
                                 ${this.value ? " checked" : ""}
                                 ${this.disabled ? " disabled" : ""}
-                                value="${this.name}"> ${this.name}
+                                value="${this.name}"> ${this.label}
                         </label>
                     </div>
                 </div>`;
                 break;
             case "option":
                 html += `<div class="form-group ing-medium" ${hintHtml}>
-                    <label for="${this.id}" class="bmd-label-floating inline">${this.name}</label>
+                    <label for="${this.id}" class="bmd-label-floating inline">${this.label}</label>
                     <select
                         class="form-control arg inline"
                         id="${this.id}"
@@ -159,8 +161,8 @@ class HTMLIngredient {
                 break;
             case "populateOption":
             case "populateMultiOption":
-                html += `<div class="form-group ing-medium" data-help-title="Population dropdowns" data-help="Selecting a value from this dropdown will populate some of the other ingredients for this operation with pre-canned values." ${hintHtml}>
-                    <label for="${this.id}" class="bmd-label-floating">${this.name}</label>
+                html += `<div class="form-group ing-medium" data-help-title="预设填充下拉框" data-help="从此下拉框选择一个值，会用预设值填充该操作的其他一些参数。" ${hintHtml}>
+                    <label for="${this.id}" class="bmd-label-floating">${this.label}</label>
                     <select
                         class="form-control arg no-state-change populate-option"
                         id="${this.id}"
@@ -190,7 +192,7 @@ class HTMLIngredient {
                 break;
             case "editableOption":
                 html += `<div class="form-group input-group ing-wide" ${hintHtml}>
-                    <label for="${this.id}" class="bmd-label-floating">${this.name}</label>
+                    <label for="${this.id}" class="bmd-label-floating">${this.label}</label>
                     <input type="text"
                         class="form-control arg"
                         id="${this.id}"
@@ -205,7 +207,7 @@ class HTMLIngredient {
                             data-boundary="scrollParent"
                             aria-haspopup="true"
                             aria-expanded="false">
-                            <span class="sr-only">Toggle Dropdown</span>
+                            <span class="sr-only">切换下拉菜单</span>
                         </button>
                         <div class="dropdown-menu editable-option-menu">`;
                 for (i = 0; i < this.value.length; i++) {
@@ -219,7 +221,7 @@ class HTMLIngredient {
                 break;
             case "editableOptionShort":
                 html += `<div class="form-group input-group ing-short" ${hintHtml}>
-                    <label for="${this.id}" class="bmd-label-floating inline">${this.name}</label>
+                    <label for="${this.id}" class="bmd-label-floating inline">${this.label}</label>
                     <input type="text"
                         class="form-control arg inline"
                         id="${this.id}"
@@ -234,7 +236,7 @@ class HTMLIngredient {
                             data-boundary="scrollParent"
                             aria-haspopup="true"
                             aria-expanded="false">
-                            <span class="sr-only">Toggle Dropdown</span>
+                            <span class="sr-only">切换下拉菜单</span>
                         </button>
                         <div class="dropdown-menu editable-option-menu">`;
                 for (i = 0; i < this.value.length; i++) {
@@ -248,7 +250,7 @@ class HTMLIngredient {
                 break;
             case "text":
                 html += `<div class="form-group ing-very-wide" ${hintHtml}>
-                    <label for="${this.id}" class="bmd-label-floating">${this.name}</label>
+                    <label for="${this.id}" class="bmd-label-floating">${this.label}</label>
                     <textarea
                         class="form-control arg"
                         id="${this.id}"
@@ -259,8 +261,8 @@ class HTMLIngredient {
                 </div>`;
                 break;
             case "argSelector":
-                html += `<div class="form-group inline ing-medium" data-help-title="Ingredient selector" data-help="Selecting options in this dropdown will configure which operation ingredients are visible." ${hintHtml}>
-                    <label for="${this.id}" class="bmd-label-floating inline">${this.name}</label>
+                html += `<div class="form-group inline ing-medium" data-help-title="参数选择器" data-help="在此下拉框中选择选项，可以配置哪些操作参数可见。" ${hintHtml}>
+                    <label for="${this.id}" class="bmd-label-floating inline">${this.label}</label>
                     <select
                         class="form-control arg inline arg-selector"
                         id="${this.id}"
@@ -281,7 +283,7 @@ class HTMLIngredient {
                 break;
             case "label":
                 html += `<div class="form-group ing-flexible" ${hintHtml}>
-                    <label>${this.name}</label>
+                    <label>${this.label}</label>
                     <input type="hidden"
                         class="form-control arg"
                         id="${this.id}"

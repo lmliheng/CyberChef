@@ -45,7 +45,7 @@ class FileDetailsPanel {
                 ${this.hidden ? "&#10096;" : "&#10097;"}
             </div>
             <p class="file-details-heading">File details</p>
-            <img aria-hidden="true" src="${fileThumb}" alt="File icon" class="file-details-thumbnail"/>
+            <img aria-hidden="true" src="${fileThumb}" alt="文件图标" class="file-details-thumbnail"/>
             <table class="file-details-data">
                 <tr>
                     <td>Name:</td>
@@ -68,7 +68,7 @@ class FileDetailsPanel {
                 <tr>
                     <td>Loaded:</td>
                     <td class="file-details-${this.status === "error" ? "error" : "loaded"}">
-                        ${this.status === "error" ? "Error" : this.progress + "%"}
+                        ${this.status === "error" ? "错误" : this.progress + "%"}
                     </td>
                 </tr>
             </table>

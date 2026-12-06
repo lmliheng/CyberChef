@@ -1,0 +1,2726 @@
+{
+ "language": "zh-CN",
+ "operations": {
+  "AMF Decode": {
+   "name": "AMF 解码",
+   "desc": "Action Message Format（AMF）是一种二进制格式，用于序列化对象图（如 ActionScript 对象与 XML），或在 Adobe Flash 客户端与远程服务之间发送消息，后者通常是 Flash Media Server 或第三方替代实现。"
+  },
+  "AMF Encode": {
+   "name": "AMF 编码",
+   "desc": "Action Message Format（AMF）是一种二进制格式，用于序列化对象图（如 ActionScript 对象与 XML），或在 Adobe Flash 客户端与远程服务之间发送消息，后者通常是 Flash Media Server 或第三方替代实现。"
+  },
+  "Avro to JSON": {
+   "name": "Avro 转 JSON",
+   "desc": "将 Avro 编码的数据转换为 JSON。"
+  },
+  "CBOR Decode": {
+   "name": "CBOR 解码",
+   "desc": "简明二进制对象表示（Concise Binary Object Representation，CBOR）是一种二进制数据序列化格式，松散地基于 JSON。与 JSON 一样，它允许传输包含名称–值对的数据对象，但方式更为紧凑。这以牺牲人类可读性为代价，提高了处理与传输速度。它由 IETF RFC 8949 定义。"
+  },
+  "CBOR Encode": {
+   "name": "CBOR 编码",
+   "desc": "简明二进制对象表示（Concise Binary Object Representation，CBOR）是一种二进制数据序列化格式，松散地基于 JSON。与 JSON 一样，它允许传输包含名称–值对的数据对象，但方式更为紧凑。这以牺牲人类可读性为代价，提高了处理与传输速度。它由 IETF RFC 8949 定义。"
+  },
+  "CSV to JSON": {
+   "name": "CSV 转 JSON",
+   "desc": "将 CSV 文件转换为 JSON 格式。"
+  },
+  "Caret/M-decode": {
+   "name": "脱字符/M 解码",
+   "desc": "解码脱字符或 M 编码的字符串，即 ^M 变为换行，M-^] 变为 0x9d。此类来源如 `cat -v`。\n\n请注意，使用 `cat -v` 时 ^_（脱字符加下划线）不会被编码，但它表示一种有效编码（即 0x1f）。"
+  },
+  "Change IP format": {
+   "name": "转换 IP 格式",
+   "desc": "将 IP 地址从一种格式转换为另一种，例如 <code>172.20.23.54</code> 转为 <code>ac141736</code>"
+  },
+  "Decode text": {
+   "name": "解码文本",
+   "desc": "从所选字符编码解码文本。\n<br><br>\n支持的字符集有：\n<ul>\n<li>UTF-8 (65001)</li>\n<li>UTF-7 (65000)</li>\n<li>UTF-16LE (1200)</li>\n<li>UTF-16BE (1201)</li>\n<li>UTF-32LE (12000)</li>\n<li>UTF-32BE (12001)</li>\n<li>IBM EBCDIC International (500)</li>\n<li>IBM EBCDIC US-Canada (37)</li>\n<li>IBM EBCDIC Multilingual/ROECE (Latin 2) (870)</li>\n<li>IBM EBCDIC Greek Modern (875)</li>\n<li>IBM EBCDIC French (1010)</li>\n<li>IBM EBCDIC Turkish (Latin 5) (1026)</li>\n<li>IBM EBCDIC Latin 1/Open System (1047)</li>\n<li>IBM EBCDIC Lao (1132/1133/1341)</li>\n<li>IBM EBCDIC US-Canada (037 + Euro symbol) (1140)</li>\n<li>IBM EBCDIC Germany (20273 + Euro symbol) (1141)</li>\n<li>IBM EBCDIC Denmark-Norway (20277 + Euro symbol) (1142)</li>\n<li>IBM EBCDIC Finland-Sweden (20278 + Euro symbol) (1143)</li>\n<li>IBM EBCDIC Italy (20280 + Euro symbol) (1144)</li>\n<li>IBM EBCDIC Latin America-Spain (20284 + Euro symbol) (1145)</li>\n<li>IBM EBCDIC United Kingdom (20285 + Euro symbol) (1146)</li>\n<li>IBM EBCDIC France (20297 + Euro symbol) (1147)</li>\n<li>IBM EBCDIC International (500 + Euro symbol) (1148)</li>\n<li>IBM EBCDIC Icelandic (20871 + Euro symbol) (1149)</li>\n<li>IBM EBCDIC Germany (20273)</li>\n<li>IBM EBCDIC Denmark-Norway (20277)</li>\n<li>IBM EBCDIC Finland-Sweden (20278)</li>\n<li>IBM EBCDIC Italy (20280)</li>\n<li>IBM EBCDIC Latin America-Spain (20284)</li>\n<li>IBM EBCDIC United Kingdom (20285)</li>\n<li>IBM EBCDIC Japanese Katakana Extended (20290)</li>\n<li>IBM EBCDIC France (20297)</li>\n<li>IBM EBCDIC Arabic (20420)</li>\n<li>IBM EBCDIC Greek (20423)</li>\n<li>IBM EBCDIC Hebrew (20424)</li>\n<li>IBM EBCDIC Korean Extended (20833)</li>\n<li>IBM EBCDIC Thai (20838)</li>\n<li>IBM EBCDIC Icelandic (20871)</li>\n<li>IBM EBCDIC Cyrillic Russian (20880)</li>\n<li>IBM EBCDIC Turkish (20905)</li>\n<li>IBM EBCDIC Latin 1/Open System (1047 + Euro symbol) (20924)</li>\n<li>IBM EBCDIC Cyrillic Serbian-Bulgarian (21025)</li>\n<li>OEM United States (437)</li>\n<li>OEM Greek (formerly 437G); Greek (DOS) (737)</li>\n<li>OEM Baltic; Baltic (DOS) (775)</li>\n<li>OEM Russian; Cyrillic + Euro symbol (808)</li>\n<li>OEM Multilingual Latin 1; Western European (DOS) (850)</li>\n<li>OEM Latin 2; Central European (DOS) (852)</li>\n<li>OEM Cyrillic (primarily Russian) (855)</li>\n<li>OEM Turkish; Turkish (DOS) (857)</li>\n<li>OEM Multilingual Latin 1 + Euro symbol (858)</li>\n<li>OEM Portuguese; Portuguese (DOS) (860)</li>\n<li>OEM Icelandic; Icelandic (DOS) (861)</li>\n<li>OEM Hebrew; Hebrew (DOS) (862)</li>\n<li>OEM French Canadian; French Canadian (DOS) (863)</li>\n<li>OEM Arabic; Arabic (864) (864)</li>\n<li>OEM Nordic; Nordic (DOS) (865)</li>\n<li>OEM Russian; Cyrillic (DOS) (866)</li>\n<li>OEM Modern Greek; Greek, Modern (DOS) (869)</li>\n<li>OEM Cyrillic (primarily Russian) + Euro Symbol (872)</li>\n<li>Windows-874 Thai (874)</li>\n<li>Windows-1250 Central European (1250)</li>\n<li>Windows-1251 Cyrillic (1251)</li>\n<li>Windows-1252 Latin (1252)</li>\n<li>Windows-1253 Greek (1253)</li>\n<li>Windows-1254 Turkish (1254)</li>\n<li>Windows-1255 Hebrew (1255)</li>\n<li>Windows-1256 Arabic (1256)</li>\n<li>Windows-1257 Baltic (1257)</li>\n<li>Windows-1258 Vietnam (1258)</li>\n<li>ISO-8859-1 Latin 1 Western European (28591)</li>\n<li>ISO-8859-2 Latin 2 Central European (28592)</li>\n<li>ISO-8859-3 Latin 3 South European (28593)</li>\n<li>ISO-8859-4 Latin 4 North European (28594)</li>\n<li>ISO-8859-5 Latin/Cyrillic (28595)</li>\n<li>ISO-8859-6 Latin/Arabic (28596)</li>\n<li>ISO-8859-7 Latin/Greek (28597)</li>\n<li>ISO-8859-8 Latin/Hebrew (28598)</li>\n<li>ISO 8859-8 Hebrew (ISO-Logical) (38598)</li>\n<li>ISO-8859-9 Latin 5 Turkish (28599)</li>\n<li>ISO-8859-10 Latin 6 Nordic (28600)</li>\n<li>ISO-8859-11 Latin/Thai (28601)</li>\n<li>ISO-8859-13 Latin 7 Baltic Rim (28603)</li>\n<li>ISO-8859-14 Latin 8 Celtic (28604)</li>\n<li>ISO-8859-15 Latin 9 (28605)</li>\n<li>ISO-8859-16 Latin 10 (28606)</li>\n<li>ISO 2022 JIS Japanese with no halfwidth Katakana (50220)</li>\n<li>ISO 2022 JIS Japanese with halfwidth Katakana (50221)</li>\n<li>ISO 2022 Japanese JIS X 0201-1989 (1 byte Kana-SO/SI) (50222)</li>\n<li>ISO 2022 Korean (50225)</li>\n<li>ISO 2022 Simplified Chinese (50227)</li>\n<li>ISO 6937 Non-Spacing Accent (20269)</li>\n<li>EUC Japanese (51932)</li>\n<li>EUC Simplified Chinese (51936)</li>\n<li>EUC Korean (51949)</li>\n<li>ISCII Devanagari (57002)</li>\n<li>ISCII Bengali (57003)</li>\n<li>ISCII Tamil (57004)</li>\n<li>ISCII Telugu (57005)</li>\n<li>ISCII Assamese (57006)</li>\n<li>ISCII Oriya (57007)</li>\n<li>ISCII Kannada (57008)</li>\n<li>ISCII Malayalam (57009)</li>\n<li>ISCII Gujarati (57010)</li>\n<li>ISCII Punjabi (57011)</li>\n<li>Japanese Shift-JIS (932)</li>\n<li>Simplified Chinese GBK (936)</li>\n<li>Korean (949)</li>\n<li>Traditional Chinese Big5 (950)</li>\n<li>US-ASCII (7-bit) (20127)</li>\n<li>Simplified Chinese GB2312 (20936)</li>\n<li>KOI8-R Russian Cyrillic (20866)</li>\n<li>KOI8-U Ukrainian Cyrillic (21866)</li>\n<li>Mazovia (Polish) MS-DOS (620)</li>\n<li>Arabic (ASMO 708) (708)</li>\n<li>Arabic (Transparent ASMO); Arabic (DOS) (720)</li>\n<li>Kamenický (Czech) MS-DOS (895)</li>\n<li>Korean (Johab) (1361)</li>\n<li>MAC Roman (10000)</li>\n<li>Japanese (Mac) (10001)</li>\n<li>MAC Traditional Chinese (Big5) (10002)</li>\n<li>Korean (Mac) (10003)</li>\n<li>Arabic (Mac) (10004)</li>\n<li>Hebrew (Mac) (10005)</li>\n<li>Greek (Mac) (10006)</li>\n<li>Cyrillic (Mac) (10007)</li>\n<li>MAC Simplified Chinese (GB 2312) (10008)</li>\n<li>Romanian (Mac) (10010)</li>\n<li>Ukrainian (Mac) (10017)</li>\n<li>Thai (Mac) (10021)</li>\n<li>MAC Latin 2 (Central European) (10029)</li>\n<li>Icelandic (Mac) (10079)</li>\n<li>Turkish (Mac) (10081)</li>\n<li>Croatian (Mac) (10082)</li>\n<li>CNS Taiwan (Chinese Traditional) (20000)</li>\n<li>TCA Taiwan (20001)</li>\n<li>ETEN Taiwan (Chinese Traditional) (20002)</li>\n<li>IBM5550 Taiwan (20003)</li>\n<li>TeleText Taiwan (20004)</li>\n<li>Wang Taiwan (20005)</li>\n<li>Western European IA5 (IRV International Alphabet 5) (20105)</li>\n<li>IA5 German (7-bit) (20106)</li>\n<li>IA5 Swedish (7-bit) (20107)</li>\n<li>IA5 Norwegian (7-bit) (20108)</li>\n<li>T.61 (20261)</li>\n<li>Japanese (JIS 0208-1990 and 0212-1990) (20932)</li>\n<li>Korean Wansung (20949)</li>\n<li>Extended/Ext Alpha Lowercase (21027)</li>\n<li>Europa 3 (29001)</li>\n<li>Atari ST/TT (47451)</li>\n<li>HZ-GB2312 Simplified Chinese (52936)</li>\n<li>Simplified Chinese GB18030 (54936)</li>\n</ul>"
+  },
+  "Encode text": {
+   "name": "编码文本",
+   "desc": "将文本编码为所选字符编码。\n<br><br>\n支持的字符集有：\n<ul>\n<li>UTF-8 (65001)</li>\n<li>UTF-7 (65000)</li>\n<li>UTF-16LE (1200)</li>\n<li>UTF-16BE (1201)</li>\n<li>UTF-32LE (12000)</li>\n<li>UTF-32BE (12001)</li>\n<li>IBM EBCDIC International (500)</li>\n<li>IBM EBCDIC US-Canada (37)</li>\n<li>IBM EBCDIC Multilingual/ROECE (Latin 2) (870)</li>\n<li>IBM EBCDIC Greek Modern (875)</li>\n<li>IBM EBCDIC French (1010)</li>\n<li>IBM EBCDIC Turkish (Latin 5) (1026)</li>\n<li>IBM EBCDIC Latin 1/Open System (1047)</li>\n<li>IBM EBCDIC Lao (1132/1133/1341)</li>\n<li>IBM EBCDIC US-Canada (037 + Euro symbol) (1140)</li>\n<li>IBM EBCDIC Germany (20273 + Euro symbol) (1141)</li>\n<li>IBM EBCDIC Denmark-Norway (20277 + Euro symbol) (1142)</li>\n<li>IBM EBCDIC Finland-Sweden (20278 + Euro symbol) (1143)</li>\n<li>IBM EBCDIC Italy (20280 + Euro symbol) (1144)</li>\n<li>IBM EBCDIC Latin America-Spain (20284 + Euro symbol) (1145)</li>\n<li>IBM EBCDIC United Kingdom (20285 + Euro symbol) (1146)</li>\n<li>IBM EBCDIC France (20297 + Euro symbol) (1147)</li>\n<li>IBM EBCDIC International (500 + Euro symbol) (1148)</li>\n<li>IBM EBCDIC Icelandic (20871 + Euro symbol) (1149)</li>\n<li>IBM EBCDIC Germany (20273)</li>\n<li>IBM EBCDIC Denmark-Norway (20277)</li>\n<li>IBM EBCDIC Finland-Sweden (20278)</li>\n<li>IBM EBCDIC Italy (20280)</li>\n<li>IBM EBCDIC Latin America-Spain (20284)</li>\n<li>IBM EBCDIC United Kingdom (20285)</li>\n<li>IBM EBCDIC Japanese Katakana Extended (20290)</li>\n<li>IBM EBCDIC France (20297)</li>\n<li>IBM EBCDIC Arabic (20420)</li>\n<li>IBM EBCDIC Greek (20423)</li>\n<li>IBM EBCDIC Hebrew (20424)</li>\n<li>IBM EBCDIC Korean Extended (20833)</li>\n<li>IBM EBCDIC Thai (20838)</li>\n<li>IBM EBCDIC Icelandic (20871)</li>\n<li>IBM EBCDIC Cyrillic Russian (20880)</li>\n<li>IBM EBCDIC Turkish (20905)</li>\n<li>IBM EBCDIC Latin 1/Open System (1047 + Euro symbol) (20924)</li>\n<li>IBM EBCDIC Cyrillic Serbian-Bulgarian (21025)</li>\n<li>OEM United States (437)</li>\n<li>OEM Greek (formerly 437G); Greek (DOS) (737)</li>\n<li>OEM Baltic; Baltic (DOS) (775)</li>\n<li>OEM Russian; Cyrillic + Euro symbol (808)</li>\n<li>OEM Multilingual Latin 1; Western European (DOS) (850)</li>\n<li>OEM Latin 2; Central European (DOS) (852)</li>\n<li>OEM Cyrillic (primarily Russian) (855)</li>\n<li>OEM Turkish; Turkish (DOS) (857)</li>\n<li>OEM Multilingual Latin 1 + Euro symbol (858)</li>\n<li>OEM Portuguese; Portuguese (DOS) (860)</li>\n<li>OEM Icelandic; Icelandic (DOS) (861)</li>\n<li>OEM Hebrew; Hebrew (DOS) (862)</li>\n<li>OEM French Canadian; French Canadian (DOS) (863)</li>\n<li>OEM Arabic; Arabic (864) (864)</li>\n<li>OEM Nordic; Nordic (DOS) (865)</li>\n<li>OEM Russian; Cyrillic (DOS) (866)</li>\n<li>OEM Modern Greek; Greek, Modern (DOS) (869)</li>\n<li>OEM Cyrillic (primarily Russian) + Euro Symbol (872)</li>\n<li>Windows-874 Thai (874)</li>\n<li>Windows-1250 Central European (1250)</li>\n<li>Windows-1251 Cyrillic (1251)</li>\n<li>Windows-1252 Latin (1252)</li>\n<li>Windows-1253 Greek (1253)</li>\n<li>Windows-1254 Turkish (1254)</li>\n<li>Windows-1255 Hebrew (1255)</li>\n<li>Windows-1256 Arabic (1256)</li>\n<li>Windows-1257 Baltic (1257)</li>\n<li>Windows-1258 Vietnam (1258)</li>\n<li>ISO-8859-1 Latin 1 Western European (28591)</li>\n<li>ISO-8859-2 Latin 2 Central European (28592)</li>\n<li>ISO-8859-3 Latin 3 South European (28593)</li>\n<li>ISO-8859-4 Latin 4 North European (28594)</li>\n<li>ISO-8859-5 Latin/Cyrillic (28595)</li>\n<li>ISO-8859-6 Latin/Arabic (28596)</li>\n<li>ISO-8859-7 Latin/Greek (28597)</li>\n<li>ISO-8859-8 Latin/Hebrew (28598)</li>\n<li>ISO 8859-8 Hebrew (ISO-Logical) (38598)</li>\n<li>ISO-8859-9 Latin 5 Turkish (28599)</li>\n<li>ISO-8859-10 Latin 6 Nordic (28600)</li>\n<li>ISO-8859-11 Latin/Thai (28601)</li>\n<li>ISO-8859-13 Latin 7 Baltic Rim (28603)</li>\n<li>ISO-8859-14 Latin 8 Celtic (28604)</li>\n<li>ISO-8859-15 Latin 9 (28605)</li>\n<li>ISO-8859-16 Latin 10 (28606)</li>\n<li>ISO 2022 JIS Japanese with no halfwidth Katakana (50220)</li>\n<li>ISO 2022 JIS Japanese with halfwidth Katakana (50221)</li>\n<li>ISO 2022 Japanese JIS X 0201-1989 (1 byte Kana-SO/SI) (50222)</li>\n<li>ISO 2022 Korean (50225)</li>\n<li>ISO 2022 Simplified Chinese (50227)</li>\n<li>ISO 6937 Non-Spacing Accent (20269)</li>\n<li>EUC Japanese (51932)</li>\n<li>EUC Simplified Chinese (51936)</li>\n<li>EUC Korean (51949)</li>\n<li>ISCII Devanagari (57002)</li>\n<li>ISCII Bengali (57003)</li>\n<li>ISCII Tamil (57004)</li>\n<li>ISCII Telugu (57005)</li>\n<li>ISCII Assamese (57006)</li>\n<li>ISCII Oriya (57007)</li>\n<li>ISCII Kannada (57008)</li>\n<li>ISCII Malayalam (57009)</li>\n<li>ISCII Gujarati (57010)</li>\n<li>ISCII Punjabi (57011)</li>\n<li>Japanese Shift-JIS (932)</li>\n<li>Simplified Chinese GBK (936)</li>\n<li>Korean (949)</li>\n<li>Traditional Chinese Big5 (950)</li>\n<li>US-ASCII (7-bit) (20127)</li>\n<li>Simplified Chinese GB2312 (20936)</li>\n<li>KOI8-R Russian Cyrillic (20866)</li>\n<li>KOI8-U Ukrainian Cyrillic (21866)</li>\n<li>Mazovia (Polish) MS-DOS (620)</li>\n<li>Arabic (ASMO 708) (708)</li>\n<li>Arabic (Transparent ASMO); Arabic (DOS) (720)</li>\n<li>Kamenický (Czech) MS-DOS (895)</li>\n<li>Korean (Johab) (1361)</li>\n<li>MAC Roman (10000)</li>\n<li>Japanese (Mac) (10001)</li>\n<li>MAC Traditional Chinese (Big5) (10002)</li>\n<li>Korean (Mac) (10003)</li>\n<li>Arabic (Mac) (10004)</li>\n<li>Hebrew (Mac) (10005)</li>\n<li>Greek (Mac) (10006)</li>\n<li>Cyrillic (Mac) (10007)</li>\n<li>MAC Simplified Chinese (GB 2312) (10008)</li>\n<li>Romanian (Mac) (10010)</li>\n<li>Ukrainian (Mac) (10017)</li>\n<li>Thai (Mac) (10021)</li>\n<li>MAC Latin 2 (Central European) (10029)</li>\n<li>Icelandic (Mac) (10079)</li>\n<li>Turkish (Mac) (10081)</li>\n<li>Croatian (Mac) (10082)</li>\n<li>CNS Taiwan (Chinese Traditional) (20000)</li>\n<li>TCA Taiwan (20001)</li>\n<li>ETEN Taiwan (Chinese Traditional) (20002)</li>\n<li>IBM5550 Taiwan (20003)</li>\n<li>TeleText Taiwan (20004)</li>\n<li>Wang Taiwan (20005)</li>\n<li>Western European IA5 (IRV International Alphabet 5) (20105)</li>\n<li>IA5 German (7-bit) (20106)</li>\n<li>IA5 Swedish (7-bit) (20107)</li>\n<li>IA5 Norwegian (7-bit) (20108)</li>\n<li>T.61 (20261)</li>\n<li>Japanese (JIS 0208-1990 and 0212-1990) (20932)</li>\n<li>Korean Wansung (20949)</li>\n<li>Extended/Ext Alpha Lowercase (21027)</li>\n<li>Europa 3 (29001)</li>\n<li>Atari ST/TT (47451)</li>\n<li>HZ-GB2312 Simplified Chinese (52936)</li>\n<li>Simplified Chinese GB18030 (54936)</li>\n</ul>"
+  },
+  "Escape Smart Characters": {
+   "name": "转义智能字符",
+   "desc": "将智能（排版用）Unicode 字符——例如智能引号、长短破折号、省略号、©、®、™、箭头——转换为对应的普通 ASCII 字符。<br><br>没有 ASCII 映射的字符（例如 <code>☣</code>）按「无法映射的字符」选项处理。<br><br>例如 <code>“Hello” — world…</code> 变为 <code>\"Hello\" -- world...</code>"
+  },
+  "Escape Unicode Characters": {
+   "name": "转义 Unicode 字符",
+   "desc": "将字符转换为其 Unicode 转义记法。<br><br>支持以下前缀：<ul><li><code>\\u</code></li><li><code>%u</code></li><li><code>U+</code></li></ul>例如 <code>σου</code> 变为 <code>\\u03C3\\u03BF\\u03C5</code>"
+  },
+  "From BCD": {
+   "name": "BCD 转数字",
+   "desc": "二进制编码的十进制（Binary-Coded Decimal，BCD）是一类十进制数的二进制编码，其中每个十进制数字由固定数量的位表示，通常为四位或八位。有时会用特殊的位模式表示符号。"
+  },
+  "From Base": {
+   "name": "任意进制转十进制",
+   "desc": "将给定进制的数字转换为十进制。"
+  },
+  "From Base32": {
+   "name": "Base32 解码",
+   "desc": "Base32 是一种记法，用一组受限的符号编码任意字节数据，这些符号便于人类使用并可由计算机处理。它使用的字符集比 Base64 更小，通常是大写字母表和数字 2 到 7。"
+  },
+  "From Base45": {
+   "name": "Base45 解码",
+   "desc": "Base45 是一种记法，用一组受限的符号编码任意字节数据，这些符号便于人类使用并可由计算机处理。较大的进制使得字符串比十进制或十六进制更短。Base45 针对二维码的使用进行了优化。"
+  },
+  "From Base58": {
+   "name": "Base58 解码",
+   "desc": "Base58（与 Base64 类似）是一种编码任意字节数据的记法。它与 Base64 的区别在于去掉了容易误读的字符（即 l、I、0 和 O），以提高人类可读性。<br><br>本操作将数据从 ASCII 字符串（使用你选择的字符表，已提供预设）解码回其原始形式。<br><br>例如 <code>StV1DL6CwTryKyV</code> 变为 <code>hello world</code><br><br>Base58 常用于加密货币（Bitcoin、Ripple 等）。"
+  },
+  "From Base62": {
+   "name": "Base62 解码",
+   "desc": "Base62 是一种记法，用一组受限的符号编码任意字节数据，这些符号便于人类使用并可由计算机处理。较大的进制使得字符串比十进制或十六进制更短。"
+  },
+  "From Base64": {
+   "name": "Base64 解码",
+   "desc": "Base64 是一种记法，用一组受限的符号编码任意字节数据，这些符号便于人类使用并可由计算机处理。<br><br>本操作将数据从 ASCII Base64 字符串解码回其原始格式。<br><br>例如 <code>aGVsbG8=</code> 变为 <code>hello</code>"
+  },
+  "From Base85": {
+   "name": "Base85 解码",
+   "desc": "Base85（又称 Ascii85）是一种编码任意字节数据的记法。它通常比 Base64 更高效。<br><br>本操作将数据从 ASCII 字符串（使用你选择的字符表，已提供预设）解码。<br><br>例如 <code>BOu!rD]j7BEbo7</code> 变为 <code>hello world</code><br><br>Base85 常用于 Adobe 的 PostScript 和 PDF 文件格式。"
+  },
+  "From Base92": {
+   "name": "Base92 解码",
+   "desc": "Base92 是一种记法，用一组受限的符号编码任意字节数据，这些符号便于人类使用并可由计算机处理。"
+  },
+  "From Bech32": {
+   "name": "Bech32 解码",
+   "desc": "Bech32 是一种编码方案，主要用于 Bitcoin SegWit 地址（BIP-0173）。它使用 32 个字符的字符表，排除了容易混淆的字符（1、b、i、o），并包含用于检错的校验和。<br><br>Bech32m（BIP-0350）是用于 Bitcoin Taproot 地址的更新版本。<br><br>自动检测会先尝试 Bech32，若校验和失败再尝试 Bech32m。<br><br>输出格式选项可让你同时看到人类可读部分（HRP）与解码后的数据。"
+  },
+  "From Binary": {
+   "name": "二进制解码",
+   "desc": "将二进制字符串转换回其原始形式。<br><br>例如 <code>01001000 01101001</code> 变为 <code>Hi</code>"
+  },
+  "From Braille": {
+   "name": "盲文转文本",
+   "desc": "将六点盲文符号转换为文本。"
+  },
+  "From COBS": {
+   "name": "COBS 解码",
+   "desc": "解码 COBS 编码的字节"
+  },
+  "From Charcode": {
+   "name": "字符编码值转文本",
+   "desc": "将 Unicode 字符码转换回文本。<br><br>例如 <code>0393 03b5 03b9 03ac 20 03c3 03bf 03c5</code> 变为 <code>Γειά σου</code>"
+  },
+  "From Decimal": {
+   "name": "十进制转原始数据",
+   "desc": "将序数整数数组形式的数据转换回其原始形式。<br><br>例如 <code>72 101 108 108 111</code> 变为 <code>Hello</code>"
+  },
+  "From Float": {
+   "name": "IEEE754 解码",
+   "desc": "从 IEEE754 浮点数转换"
+  },
+  "From HTML Entity": {
+   "name": "HTML 实体解码",
+   "desc": "将 HTML 实体转换回字符<br><br>例如 <code>&amp;<span>amp;</span></code> 变为 <code>&amp;</code>"
+  },
+  "From Hex": {
+   "name": "Hex 解码",
+   "desc": "将十六进制字节字符串转换回其原始值。<br><br>例如 <code>ce 93 ce b5 ce b9 ce ac 20 cf 83 ce bf cf 85 0a</code> 变为 UTF-8 编码的字符串 <code>Γειά σου</code>"
+  },
+  "From Hex Content": {
+   "name": "Hex 内容解码",
+   "desc": "将文本中的十六进制字节还原为原始字节。SNORT 使用此格式在 ASCII 文本中表示十六进制。<br><br>例如 <code>foo|3d|bar</code> 变为 <code>foo=bar</code>。"
+  },
+  "From Hexdump": {
+   "name": "十六进制转储解码",
+   "desc": "尝试将十六进制转储还原为原始数据。本操作支持多种十六进制转储变体，但可能并不支持全部。继续分析前请务必确认它给出的数据是正确的。"
+  },
+  "From MessagePack": {
+   "name": "MessagePack 解码",
+   "desc": "将 MessagePack 编码的数据转换为 JSON。MessagePack 是一种计算机数据交换格式，是用于表示数组与关联数组等简单数据结构的二进制形式。"
+  },
+  "From Modhex": {
+   "name": "Modhex 解码",
+   "desc": "将 modhex 字节字符串转换回其原始值。"
+  },
+  "From Octal": {
+   "name": "八进制解码",
+   "desc": "将八进制字节字符串转换回其原始值。<br><br>例如 <code>316 223 316 265 316 271 316 254 40 317 203 316 277 317 205</code> 变为 UTF-8 编码的字符串 <code>Γειά σου</code>"
+  },
+  "From Punycode": {
+   "name": "Punycode 解码",
+   "desc": "Punycode 是一种用域名系统所支持的有限 ASCII 字符子集来表示 Unicode 的方式。<br><br>例如 <code>mnchen-3ya</code> 解码为 <code>münchen</code>"
+  },
+  "From Quoted Printable": {
+   "name": "Quoted-Printable 解码",
+   "desc": "将 QP 编码的文本转换回标准文本。此格式是电子邮件消息中常见的一种内容传输编码。<br><br>例如，quoted-printable 编码的字符串 <code>hello=20world</code> 变为 <code>hello world</code>"
+  },
+  "Hex to PEM": {
+   "name": "Hex 转 PEM",
+   "desc": "将十六进制的 DER（Distinguished Encoding Rules）字符串转换为 PEM（Privacy Enhanced Mail）格式。"
+  },
+  "JSON to CSV": {
+   "name": "JSON 转 CSV",
+   "desc": "根据 RFC 4180 中的定义将 JSON 数据转换为 CSV。"
+  },
+  "JSON to YAML": {
+   "name": "JSON 转 YAML",
+   "desc": "将 JSON 对象格式化为 YAML"
+  },
+  "MIME Decoding": {
+   "name": "MIME 解码",
+   "desc": "支持解码 MIME 消息头中针对非 ASCII 文本的扩展字段"
+  },
+  "Normalise Unicode": {
+   "name": "Unicode 规范化",
+   "desc": "将 Unicode 字符转换为某一规范化形式"
+  },
+  "PEM to Hex": {
+   "name": "PEM 转 Hex",
+   "desc": "将 PEM（Privacy Enhanced Mail）格式转换为十六进制的 DER（Distinguished Encoding Rules）字符串。"
+  },
+  "Parse ASN.1 hex string": {
+   "name": "解析 ASN.1 Hex",
+   "desc": "抽象语法记法一（ASN.1）是一种标准与记法，描述了电信与计算机网络中表示、编码、传输和解码数据的规则与结构。<br><br>本操作解析任意 ASN.1 数据（以十六进制字符串编码：如有需要请使用「To Hex」操作），并显示生成的树。"
+  },
+  "Parse TLV": {
+   "name": "解析 TLV",
+   "desc": "将类型-长度-值（TLV）编码的字符串转换为 JSON 对象。可选择包含 <code>Key</code> / <code>Type</code> 条目。 <br><br>标签：Key-Length-Value、KLV、Length-Value、LV"
+  },
+  "Rison Decode": {
+   "name": "Rison 解码",
+   "desc": "Rison 是一种为在 URI 中保持紧凑而优化的数据序列化格式。Rison 是 JSON 的轻微变体，经 URI 编码后看起来要好得多。Rison 表达的数据结构集合仍与 JSON 完全相同，因此数据可以来回转换，不会丢失，也无需猜测。"
+  },
+  "Rison Encode": {
+   "name": "Rison 编码",
+   "desc": "Rison 是一种为在 URI 中保持紧凑而优化的数据序列化格式。Rison 是 JSON 的轻微变体，经 URI 编码后看起来要好得多。Rison 表达的数据结构集合仍与 JSON 完全相同，因此数据可以来回转换，不会丢失，也无需猜测。"
+  },
+  "Show Base64 offsets": {
+   "name": "显示 Base64 偏移",
+   "desc": "当某个字符串位于一块数据之中、而整块数据都被 Base64 编码时，该字符串本身可能依据其在块内的偏移量，以三种不同的方式被表示为 Base64。<br><br>本操作显示给定字符串所有可能的偏移量，以便考虑每一种可能的编码。"
+  },
+  "Swap endianness": {
+   "name": "交换字节序",
+   "desc": "将数据从大端序切换为小端序，或反之。数据可以按十六进制或原始字节读入。输出将保持与输入相同的格式。"
+  },
+  "Text Encoding Brute Force": {
+   "name": "文本编码暴力枚举",
+   "desc": "枚举输入所支持的所有文本编码，让你能快速找出正确的那一个。\n<br><br>\n支持的字符集有：\n<ul>\n<li>UTF-8 (65001)</li>\n<li>UTF-7 (65000)</li>\n<li>UTF-16LE (1200)</li>\n<li>UTF-16BE (1201)</li>\n<li>UTF-32LE (12000)</li>\n<li>UTF-32BE (12001)</li>\n<li>IBM EBCDIC International (500)</li>\n<li>IBM EBCDIC US-Canada (37)</li>\n<li>IBM EBCDIC Multilingual/ROECE (Latin 2) (870)</li>\n<li>IBM EBCDIC Greek Modern (875)</li>\n<li>IBM EBCDIC French (1010)</li>\n<li>IBM EBCDIC Turkish (Latin 5) (1026)</li>\n<li>IBM EBCDIC Latin 1/Open System (1047)</li>\n<li>IBM EBCDIC Lao (1132/1133/1341)</li>\n<li>IBM EBCDIC US-Canada (037 + Euro symbol) (1140)</li>\n<li>IBM EBCDIC Germany (20273 + Euro symbol) (1141)</li>\n<li>IBM EBCDIC Denmark-Norway (20277 + Euro symbol) (1142)</li>\n<li>IBM EBCDIC Finland-Sweden (20278 + Euro symbol) (1143)</li>\n<li>IBM EBCDIC Italy (20280 + Euro symbol) (1144)</li>\n<li>IBM EBCDIC Latin America-Spain (20284 + Euro symbol) (1145)</li>\n<li>IBM EBCDIC United Kingdom (20285 + Euro symbol) (1146)</li>\n<li>IBM EBCDIC France (20297 + Euro symbol) (1147)</li>\n<li>IBM EBCDIC International (500 + Euro symbol) (1148)</li>\n<li>IBM EBCDIC Icelandic (20871 + Euro symbol) (1149)</li>\n<li>IBM EBCDIC Germany (20273)</li>\n<li>IBM EBCDIC Denmark-Norway (20277)</li>\n<li>IBM EBCDIC Finland-Sweden (20278)</li>\n<li>IBM EBCDIC Italy (20280)</li>\n<li>IBM EBCDIC Latin America-Spain (20284)</li>\n<li>IBM EBCDIC United Kingdom (20285)</li>\n<li>IBM EBCDIC Japanese Katakana Extended (20290)</li>\n<li>IBM EBCDIC France (20297)</li>\n<li>IBM EBCDIC Arabic (20420)</li>\n<li>IBM EBCDIC Greek (20423)</li>\n<li>IBM EBCDIC Hebrew (20424)</li>\n<li>IBM EBCDIC Korean Extended (20833)</li>\n<li>IBM EBCDIC Thai (20838)</li>\n<li>IBM EBCDIC Icelandic (20871)</li>\n<li>IBM EBCDIC Cyrillic Russian (20880)</li>\n<li>IBM EBCDIC Turkish (20905)</li>\n<li>IBM EBCDIC Latin 1/Open System (1047 + Euro symbol) (20924)</li>\n<li>IBM EBCDIC Cyrillic Serbian-Bulgarian (21025)</li>\n<li>OEM United States (437)</li>\n<li>OEM Greek (formerly 437G); Greek (DOS) (737)</li>\n<li>OEM Baltic; Baltic (DOS) (775)</li>\n<li>OEM Russian; Cyrillic + Euro symbol (808)</li>\n<li>OEM Multilingual Latin 1; Western European (DOS) (850)</li>\n<li>OEM Latin 2; Central European (DOS) (852)</li>\n<li>OEM Cyrillic (primarily Russian) (855)</li>\n<li>OEM Turkish; Turkish (DOS) (857)</li>\n<li>OEM Multilingual Latin 1 + Euro symbol (858)</li>\n<li>OEM Portuguese; Portuguese (DOS) (860)</li>\n<li>OEM Icelandic; Icelandic (DOS) (861)</li>\n<li>OEM Hebrew; Hebrew (DOS) (862)</li>\n<li>OEM French Canadian; French Canadian (DOS) (863)</li>\n<li>OEM Arabic; Arabic (864) (864)</li>\n<li>OEM Nordic; Nordic (DOS) (865)</li>\n<li>OEM Russian; Cyrillic (DOS) (866)</li>\n<li>OEM Modern Greek; Greek, Modern (DOS) (869)</li>\n<li>OEM Cyrillic (primarily Russian) + Euro Symbol (872)</li>\n<li>Windows-874 Thai (874)</li>\n<li>Windows-1250 Central European (1250)</li>\n<li>Windows-1251 Cyrillic (1251)</li>\n<li>Windows-1252 Latin (1252)</li>\n<li>Windows-1253 Greek (1253)</li>\n<li>Windows-1254 Turkish (1254)</li>\n<li>Windows-1255 Hebrew (1255)</li>\n<li>Windows-1256 Arabic (1256)</li>\n<li>Windows-1257 Baltic (1257)</li>\n<li>Windows-1258 Vietnam (1258)</li>\n<li>ISO-8859-1 Latin 1 Western European (28591)</li>\n<li>ISO-8859-2 Latin 2 Central European (28592)</li>\n<li>ISO-8859-3 Latin 3 South European (28593)</li>\n<li>ISO-8859-4 Latin 4 North European (28594)</li>\n<li>ISO-8859-5 Latin/Cyrillic (28595)</li>\n<li>ISO-8859-6 Latin/Arabic (28596)</li>\n<li>ISO-8859-7 Latin/Greek (28597)</li>\n<li>ISO-8859-8 Latin/Hebrew (28598)</li>\n<li>ISO 8859-8 Hebrew (ISO-Logical) (38598)</li>\n<li>ISO-8859-9 Latin 5 Turkish (28599)</li>\n<li>ISO-8859-10 Latin 6 Nordic (28600)</li>\n<li>ISO-8859-11 Latin/Thai (28601)</li>\n<li>ISO-8859-13 Latin 7 Baltic Rim (28603)</li>\n<li>ISO-8859-14 Latin 8 Celtic (28604)</li>\n<li>ISO-8859-15 Latin 9 (28605)</li>\n<li>ISO-8859-16 Latin 10 (28606)</li>\n<li>ISO 2022 JIS Japanese with no halfwidth Katakana (50220)</li>\n<li>ISO 2022 JIS Japanese with halfwidth Katakana (50221)</li>\n<li>ISO 2022 Japanese JIS X 0201-1989 (1 byte Kana-SO/SI) (50222)</li>\n<li>ISO 2022 Korean (50225)</li>\n<li>ISO 2022 Simplified Chinese (50227)</li>\n<li>ISO 6937 Non-Spacing Accent (20269)</li>\n<li>EUC Japanese (51932)</li>\n<li>EUC Simplified Chinese (51936)</li>\n<li>EUC Korean (51949)</li>\n<li>ISCII Devanagari (57002)</li>\n<li>ISCII Bengali (57003)</li>\n<li>ISCII Tamil (57004)</li>\n<li>ISCII Telugu (57005)</li>\n<li>ISCII Assamese (57006)</li>\n<li>ISCII Oriya (57007)</li>\n<li>ISCII Kannada (57008)</li>\n<li>ISCII Malayalam (57009)</li>\n<li>ISCII Gujarati (57010)</li>\n<li>ISCII Punjabi (57011)</li>\n<li>Japanese Shift-JIS (932)</li>\n<li>Simplified Chinese GBK (936)</li>\n<li>Korean (949)</li>\n<li>Traditional Chinese Big5 (950)</li>\n<li>US-ASCII (7-bit) (20127)</li>\n<li>Simplified Chinese GB2312 (20936)</li>\n<li>KOI8-R Russian Cyrillic (20866)</li>\n<li>KOI8-U Ukrainian Cyrillic (21866)</li>\n<li>Mazovia (Polish) MS-DOS (620)</li>\n<li>Arabic (ASMO 708) (708)</li>\n<li>Arabic (Transparent ASMO); Arabic (DOS) (720)</li>\n<li>Kamenický (Czech) MS-DOS (895)</li>\n<li>Korean (Johab) (1361)</li>\n<li>MAC Roman (10000)</li>\n<li>Japanese (Mac) (10001)</li>\n<li>MAC Traditional Chinese (Big5) (10002)</li>\n<li>Korean (Mac) (10003)</li>\n<li>Arabic (Mac) (10004)</li>\n<li>Hebrew (Mac) (10005)</li>\n<li>Greek (Mac) (10006)</li>\n<li>Cyrillic (Mac) (10007)</li>\n<li>MAC Simplified Chinese (GB 2312) (10008)</li>\n<li>Romanian (Mac) (10010)</li>\n<li>Ukrainian (Mac) (10017)</li>\n<li>Thai (Mac) (10021)</li>\n<li>MAC Latin 2 (Central European) (10029)</li>\n<li>Icelandic (Mac) (10079)</li>\n<li>Turkish (Mac) (10081)</li>\n<li>Croatian (Mac) (10082)</li>\n<li>CNS Taiwan (Chinese Traditional) (20000)</li>\n<li>TCA Taiwan (20001)</li>\n<li>ETEN Taiwan (Chinese Traditional) (20002)</li>\n<li>IBM5550 Taiwan (20003)</li>\n<li>TeleText Taiwan (20004)</li>\n<li>Wang Taiwan (20005)</li>\n<li>Western European IA5 (IRV International Alphabet 5) (20105)</li>\n<li>IA5 German (7-bit) (20106)</li>\n<li>IA5 Swedish (7-bit) (20107)</li>\n<li>IA5 Norwegian (7-bit) (20108)</li>\n<li>T.61 (20261)</li>\n<li>Japanese (JIS 0208-1990 and 0212-1990) (20932)</li>\n<li>Korean Wansung (20949)</li>\n<li>Extended/Ext Alpha Lowercase (21027)</li>\n<li>Europa 3 (29001)</li>\n<li>Atari ST/TT (47451)</li>\n<li>HZ-GB2312 Simplified Chinese (52936)</li>\n<li>Simplified Chinese GB18030 (54936)</li>\n</ul>"
+  },
+  "Text-Integer Conversion": {
+   "name": "文本与整数互转",
+   "desc": "在文本字符串与大整数（十进制或十六进制）之间转换。<br><br>文本被解释为字符编码值的大端序序列。例如：<br>ABC 为 0x414243（十六进制），即 4276803（十进制）<br><b>输入格式检测：</b><br>十进制：仅限数字 0-9<br>十六进制：0x... 前缀<br>带引号或不带引号的文本：按字符串处理<br><br><b>字符限制：</b><br>文本输入只能包含 ASCII 与 Latin-1 字符（码点 < 256）。<br>多字节 Unicode 字符将产生错误。<br><br>."
+  },
+  "To BCD": {
+   "name": "数字转 BCD",
+   "desc": "二进制编码的十进制（Binary-Coded Decimal，BCD）是一类十进制数的二进制编码，其中每个十进制数字由固定数量的位表示，通常为四位或八位。有时会用特殊的位模式表示符号。"
+  },
+  "To Base": {
+   "name": "十进制转任意进制",
+   "desc": "将十进制数字转换为给定的进制。"
+  },
+  "To Base32": {
+   "name": "Base32 编码",
+   "desc": "Base32 是一种记法，用一组受限的符号编码任意字节数据，这些符号便于人类使用并可由计算机处理。它使用的字符集比 Base64 更小，通常是大写字母表和数字 2 到 7。"
+  },
+  "To Base45": {
+   "name": "Base45 编码",
+   "desc": "Base45 是一种记法，用一组受限的符号编码任意字节数据，这些符号便于人类使用并可由计算机处理。较大的进制使得字符串比十进制或十六进制更短。Base45 针对二维码的使用进行了优化。"
+  },
+  "To Base58": {
+   "name": "Base58 编码",
+   "desc": "Base58（与 Base64 类似）是一种编码任意字节数据的记法。它与 Base64 的区别在于去掉了容易误读的字符（即 l、I、0 和 O），以提高人类可读性。<br><br>本操作将数据编码为 ASCII 字符串（使用你选择的字符表，已提供预设）。<br><br>例如 <code>hello world</code> 变为 <code>StV1DL6CwTryKyV</code><br><br>Base58 常用于加密货币（Bitcoin、Ripple 等）。"
+  },
+  "To Base62": {
+   "name": "Base62 编码",
+   "desc": "Base62 是一种记法，用一组受限的符号编码任意字节数据，这些符号便于人类使用并可由计算机处理。较大的进制使得字符串比十进制或十六进制更短。"
+  },
+  "To Base64": {
+   "name": "Base64 编码",
+   "desc": "Base64 是一种记法，用一组受限的符号编码任意字节数据，这些符号便于人类使用并可由计算机处理。<br><br>本操作将原始数据编码为 ASCII Base64 字符串。<br><br>例如 <code>hello</code> 变为 <code>aGVsbG8=</code>"
+  },
+  "To Base85": {
+   "name": "Base85 编码",
+   "desc": "Base85（又称 Ascii85）是一种编码任意字节数据的记法。它通常比 Base64 更高效。<br><br>本操作将数据编码为 ASCII 字符串（使用你选择的字符表，已提供预设）。<br><br>例如 <code>hello world</code> 变为 <code>BOu!rD]j7BEbo7</code><br><br>Base85 常用于 Adobe 的 PostScript 和 PDF 文件格式。<br><br><strong>选项</strong><br><u>字符表</u><ul><li>Standard——标准字符表，即 Ascii85</li><li>Z85 (ZeroMQ)——Base85 的字符串安全变体，避免使用引号和反斜杠字符</li><li>IPv6——适用于编码 IPv6 地址的 Base85 变体（RFC 1924）</li></ul><u>包含定界符</u><br>在数据开头和结尾添加 '<~' 和 '~>' 定界符。这是 Adobe 的 Base85 实现中的标准做法。"
+  },
+  "To Base92": {
+   "name": "Base92 编码",
+   "desc": "Base92 是一种记法，用一组受限的符号编码任意字节数据，这些符号便于人类使用并可由计算机处理。"
+  },
+  "To Bech32": {
+   "name": "Bech32 编码",
+   "desc": "Bech32 是一种编码方案，主要用于 Bitcoin SegWit 地址（BIP-0173）。它使用 32 个字符的字符表，排除了容易混淆的字符（1、b、i、o），并包含用于检错的校验和。<br><br>Bech32m（BIP-0350）是修定了原 Bech32 校验和中一处弱点的更新版本，用于 Bitcoin Taproot 地址。<br><br>人类可读部分（HRP）标识网络或用途（例如 Bitcoin 主网用 'bc'、测试网用 'tb'、AGE 加密密钥用 'age'）。<br><br>按规范，输出最大长度为 90 个字符。"
+  },
+  "To Binary": {
+   "name": "转二进制",
+   "desc": "将输入数据以二进制字符串显示。<br><br>例如 <code>Hi</code> 变为 <code>01001000 01101001</code>"
+  },
+  "To Braille": {
+   "name": "文本转盲文",
+   "desc": "将文本转换为六点盲文符号。"
+  },
+  "To COBS": {
+   "name": "COBS 编码",
+   "desc": "以 COBS 格式编码字节"
+  },
+  "To Charcode": {
+   "name": "转字符编码值",
+   "desc": "将文本转换为其对应的 Unicode 字符编码值。<br><br>例如 <code>Γειά σου</code> 会变成 <code>0393 03b5 03b9 03ac 20 03c3 03bf 03c5</code>"
+  },
+  "To Decimal": {
+   "name": "转十进制",
+   "desc": "将输入数据转换为序数整数数组。<br><br>例如 <code>Hello</code> 会变成 <code>72 101 108 108 111</code>"
+  },
+  "To Float": {
+   "name": "转浮点数",
+   "desc": "转换为 IEEE754 浮点数"
+  },
+  "To HTML Entity": {
+   "name": "转 HTML 实体",
+   "desc": "将字符转换为 HTML 实体<br><br>例如 <code>&amp;</code> 会变成 <code>&amp;<span>amp;</span></code>"
+  },
+  "To Hex": {
+   "name": "转十六进制",
+   "desc": "将输入字符串转换为十六进制字节，字节之间用指定的分隔符分隔。<br><br>例如 UTF-8 编码的字符串 <code>Γειά σου</code> 会变成 <code>ce 93 ce b5 ce b9 ce ac 20 cf 83 ce bf cf 85 0a</code>"
+  },
+  "To Hex Content": {
+   "name": "转十六进制内容",
+   "desc": "将字符串中的特殊字符转换为十六进制。SNORT 使用这种格式在 ASCII 文本中表示十六进制。<br><br>例如 <code>foo=bar</code> 会变成 <code>foo|3d|bar</code>。"
+  },
+  "To Hexdump": {
+   "name": "转十六进制转储",
+   "desc": "生成输入数据的十六进制转储，同时显示每个字节的十六进制值以及旁边的 ASCII 表示。<br><br>「UNIX 格式」参数定义预览列中显示哪些可打印字符子集。"
+  },
+  "To MessagePack": {
+   "name": "转 MessagePack",
+   "desc": "将 JSON 转换为 MessagePack 编码的字节缓冲区。MessagePack 是一种计算机数据交换格式，是用二进制形式表示数组和关联数组等简单数据结构的方式。"
+  },
+  "To Modhex": {
+   "name": "转 Modhex",
+   "desc": "将输入字符串转换为 modhex 字节，字节之间用指定的分隔符分隔。"
+  },
+  "To Octal": {
+   "name": "转八进制",
+   "desc": "将输入字符串转换为八进制字节，字节之间用指定的分隔符分隔。<br><br>例如 UTF-8 编码的字符串 <code>Γειά σου</code> 会变成 <code>316 223 316 265 316 271 316 254 40 317 203 316 277 317 205</code>"
+  },
+  "To Punycode": {
+   "name": "转 Punycode",
+   "desc": "Punycode 是一种用域名系统支持的有限 ASCII 字符子集来表示 Unicode 的方式。<br><br>例如 <code>münchen</code> 编码为 <code>mnchen-3ya</code>"
+  },
+  "To Quoted Printable": {
+   "name": "转 Quoted-Printable",
+   "desc": "Quoted-Printable（又称 QP 编码）是一种使用可打印 ASCII 字符（字母数字和等号「=」）的编码，用于在 7 位数据通道上、或一般而言在不支持 8 位透传的介质上传输 8 位数据。它被定义为用于电子邮件的 MIME 内容传输编码。<br><br>QP 使用等号「=」作为转义字符，同时把行长限制为 76，因为某些软件对行长有限制。"
+  },
+  "URL Decode": {
+   "name": "URL 解码",
+   "desc": "将 URI/URL 中的百分号编码字符还原为原始值。<br><br>例如 <code>%3d</code> 会变成 <code>=</code>"
+  },
+  "URL Encode": {
+   "name": "URL 编码",
+   "desc": "将问题字符编码为百分号编码，这是 URI/URL 支持的格式。<br><br>例如 <code>=</code> 会变成 <code>%3d</code>"
+  },
+  "Unescape Unicode Characters": {
+   "name": "反转义 Unicode 字符",
+   "desc": "将 Unicode 转义字符记法还原为原始字符。<br><br>支持以下前缀：<ul><li><code>\\u</code></li><li><code>%u</code></li><li><code>U+</code></li></ul>例如 <code>\\u03c3\\u03bf\\u03c5</code> 会变成 <code>σου</code>"
+  },
+  "YAML to JSON": {
+   "name": "YAML 转 JSON",
+   "desc": "将 YAML 转换为 JSON"
+  },
+  "A1Z26 Cipher Decode": {
+   "name": "A1Z26 密码解码",
+   "desc": "将字母序号转换为其对应的字母字符。<br><br>例如 <code>1</code> 会变成 <code>a</code>，<code>2</code> 会变成 <code>b</code>。"
+  },
+  "A1Z26 Cipher Encode": {
+   "name": "A1Z26 密码编码",
+   "desc": "将字母字符转换为其对应的字母序号。<br><br>例如 <code>a</code> 会变成 <code>1</code>，<code>b</code> 会变成 <code>2</code>。<br><br>非字母字符会被丢弃。"
+  },
+  "AES Decrypt": {
+   "name": "AES 解密",
+   "desc": "高级加密标准（AES）是美国联邦信息处理标准（FIPS）。它是在历时 5 年、评估了 15 种竞争设计的遴选过程后选定的。<br><br><b>密钥：</b> 将根据密钥长度使用以下算法：<ul><li>16 字节 = AES-128</li><li>24 字节 = AES-192</li><li>32 字节 = AES-256</li></ul><br><br><b>初始向量：</b> 初始向量应为 16 字节长；如果未填写，默认使用 16 个空字节。<br><br><b>填充：</b> 在 CBC 和 ECB 模式下，默认使用 PKCS#7 填充。<br><br><b>GCM 标签：</b> 除非使用「GCM」模式，否则此字段被忽略。"
+  },
+  "AES Encrypt": {
+   "name": "AES 加密",
+   "desc": "高级加密标准（AES）是美国联邦信息处理标准（FIPS）。它是在历时 5 年、评估了 15 种竞争设计的遴选过程后选定的。<br><br><b>密钥：</b> 将根据密钥长度使用以下算法：<ul><li>16 字节 = AES-128</li><li>24 字节 = AES-192</li><li>32 字节 = AES-256</li></ul>你可以使用任一 KDF 操作生成基于口令的密钥。<br><br><b>初始向量：</b> 初始向量应为 16 字节长；如果未填写，默认使用 16 个空字节。<br><br><b>填充：</b> 在 CBC 和 ECB 模式下，将使用 PKCS#7 填充。"
+  },
+  "AES Key Unwrap": {
+   "name": "AES 密钥解包",
+   "desc": "RFC3394 中定义的密钥封装算法的解密器，该算法使用 AES，用于在不被信任的存储或通信中保护密钥。<br><br>此算法使用一个 AES 密钥（KEK：密钥加密密钥）和 64 位初始向量来解密 64 位数据块。"
+  },
+  "AES Key Wrap": {
+   "name": "AES 密钥封装",
+   "desc": "RFC3394 中定义的密钥封装算法，该算法使用 AES，用于在不被信任的存储或通信中保护密钥。<br><br>此算法使用一个 AES 密钥（KEK：密钥加密密钥）和 64 位初始向量来加密 64 位数据块。"
+  },
+  "Affine Cipher Decode": {
+   "name": "仿射密码解码",
+   "desc": "仿射密码是一种单表代换密码。解密时，将字母表中的每个字母映射为其数值等价物，通过数学函数解密后再转换回字母。"
+  },
+  "Affine Cipher Encode": {
+   "name": "仿射密码编码",
+   "desc": "仿射密码是一种单表代换密码，其中将字母表中的每个字母映射为其数值等价物，用简单数学函数 <code>(ax + b) % 26</code> 加密后，再转换回字母。"
+  },
+  "Ascon Decrypt": {
+   "name": "Ascon 解密",
+   "desc": "按 NIST SP 800-232 标准化的 Ascon-AEAD128 认证解密。解密密文并验证认证标签。如果密文或关联数据被篡改，解密将失败。<br><br><b>密钥：</b> 必须正好 16 字节（128 位）。<br><br><b>Nonce：</b> 必须正好 16 字节（128 位），且必须与加密时使用的 nonce 一致。<br><br><b>关联数据：</b> 必须与加密时使用的关联数据一致，任何不一致都会导致认证失败。"
+  },
+  "Ascon Encrypt": {
+   "name": "Ascon 加密",
+   "desc": "按 NIST SP 800-232 标准化的 Ascon-AEAD128 认证加密。Ascon 是一系列为物联网传感器、嵌入式系统等受限设备设计的轻量级认证加密算法。<br><br><b>密钥：</b> 必须正好 16 字节（128 位）。<br><br><b>Nonce：</b> 必须正好 16 字节（128 位），在相同密钥下的每次加密中都应唯一，切勿在相同密钥下重复使用 nonce。<br><br><b>关联数据：</b> 可选的附加数据，会被认证但不加密，适合包含头部、时间戳等元数据。<br><br>输出同时包含密文和一个 128 位认证标签。"
+  },
+  "Atbash Cipher": {
+   "name": "Atbash 密码",
+   "desc": "Atbash 是一种单表代换密码，最初用于编码希伯来字母表。此处已修改为适用于拉丁字母表。"
+  },
+  "Bacon Cipher Decode": {
+   "name": "培根密码解码",
+   "desc": "培根密码（Bacon's cipher）是 Francis Bacon 于 1605 年设计的一种隐写术方法。消息被隐藏于文本的呈现方式之中，而非其内容之中。"
+  },
+  "Bacon Cipher Encode": {
+   "name": "培根密码编码",
+   "desc": "培根密码（Bacon's cipher）是 Francis Bacon 于 1605 年设计的一种隐写术方法。消息被隐藏于文本的呈现方式之中，而非其内容之中。"
+  },
+  "Bcrypt": {
+   "name": "bcrypt 哈希",
+   "desc": "bcrypt 是由 Niels Provos 和 David Mazières 设计的口令哈希函数，基于 Blowfish 密码，于 1999 年在 USENIX 上发表。除了加入盐以防御彩虹表攻击外，bcrypt 还是一个自适应函数：随着时间推移可以提高迭代次数（轮数）使其变慢，从而在不断增长的计算能力下仍能抵抗暴力搜索攻击。<br><br>在输入中输入口令以生成其哈希。"
+  },
+  "Bifid Cipher Decode": {
+   "name": "Bifid 密码解码",
+   "desc": "Bifid 密码是一种将波利比奥斯方阵与换位结合使用的密码，在不知道字母关键词的情况下相当难以破解。"
+  },
+  "Bifid Cipher Encode": {
+   "name": "Bifid 密码编码",
+   "desc": "Bifid 密码是一种将波利比奥斯方阵与换位结合使用的密码，在不知道字母关键词的情况下相当难以破解。"
+  },
+  "Blowfish Decrypt": {
+   "name": "Blowfish 解密",
+   "desc": "Blowfish 是由 Bruce Schneier 于 1993 年设计的对称密钥分组密码，被大量密码套件和加密产品采用。如今 AES 受到的关注更多。<br><br><b>初始向量：</b> 初始向量应为 8 字节长；如果未填写，默认使用 8 个空字节。"
+  },
+  "Blowfish Encrypt": {
+   "name": "Blowfish 加密",
+   "desc": "Blowfish 是由 Bruce Schneier 于 1993 年设计的对称密钥分组密码，被大量密码套件和加密产品采用。如今 AES 受到的关注更多。<br><br><b>初始向量：</b> 初始向量应为 8 字节长；如果未填写，默认使用 8 个空字节。"
+  },
+  "Bombe": {
+   "name": "Bombe 炸弹机",
+   "desc": "模拟布莱切利园（Bletchley Park）用于攻击 Enigma 的 Bombe 机，基于波兰和英国密码分析学家的工作。<br><br>运行此操作需要一个「crib」，即针对目标密文某一部分的已知明文，并且需要知道所用的转子。（如果不知道转子，请参阅「Bombe (multiple runs)」操作。）该机会给出 Enigma 的可能配置建议，每条建议包含转子起始位置（从左到右）和已知的接线板配对。<br><br>选择 crib：首先要注意，Enigma 无法把字母加密成它自身，这可以排除 crib 的某些可能位置。其次，Bombe 不模拟 Enigma 中间转子的步进。crib 越长，其中发生步进的可能性越大，从而导致攻击失败。不过除此之外，更长的 crib 通常更好。攻击会生成一个「menu」，将密文字母映射到明文字母，目标是产生「回路」：例如密文为 ABC、crib 为 CAB 时，我们得到映射 A&lt;-&gt;C、B&lt;-&gt;A 和 C&lt;-&gt;B，形成回路 A-B-C-A。回路越多，crib 越好。本操作会输出这些信息：如果你的 menu 回路太少或太短，通常会产生大量错误结果，请换一个 crib。如果 menu 看起来不错但没有产生正确答案，可能是 crib 有误，或者你的 crib 跨越了中间转子步进的位置——请换一个 crib。<br><br>输出不足以完全解密数据，你还需要通过人工检查恢复接线板的其余设置。此外，环位置未被考虑：它影响中间转子何时步进。如果输出在一小段内正确、随后出错，请同时调整右手转子的环位置和起始位置，直到输出改善；如有必要，对中间转子重复此过程。<br><br>默认情况下，本操作会对每个停止点运行校验机（checking machine）——一种人工验证 Bombe 停止点质量的过程——并丢弃未通过校验的停止点。如果你想查看给定输入下硬件实际停止了多少次，请禁用校验机。<br><br>关于 Enigma、Typex 和 Bombe 操作的更详细说明<a href='https://github.com/gchq/CyberChef/wiki/Enigma,-the-Bombe,-and-Typex'>可在此处找到</a>。"
+  },
+  "Caesar Box Cipher": {
+   "name": "凯撒方阵密码",
+   "desc": "凯撒方阵是一种曾在罗马帝国使用的换位密码：将消息的字母按行写入一个正方形（或矩形）中，然后按列读出。"
+  },
+  "Cetacean Cipher Decode": {
+   "name": "鲸语密码解码",
+   "desc": "解码 Cetacean Cipher 输入。 <br/><br/>例如 <code>EEEEEEEEEeeEeEEEEEEEEEEEEeeEeEEe</code> 会变成 <code>hi</code>"
+  },
+  "Cetacean Cipher Encode": {
+   "name": "鲸语密码编码",
+   "desc": "将任意输入转换为 Cetacean Cipher。 <br/><br/>例如 <code>hi</code> 会变成 <code>EEEEEEEEEeeEeEEEEEEEEEEEEeeEeEEe</code>"
+  },
+  "ChaCha": {
+   "name": "ChaCha 流密码",
+   "desc": "ChaCha 是由 Daniel J. Bernstein 设计的流密码，是 Salsa 流密码的变体。它存在多种参数化方式；「ChaCha」可指原始构造，也可指 RFC-8439 中描述的变体。ChaCha 常与 Poly1305 一起使用，构成 ChaCha20-Poly1305 AEAD 构造。<br><br><b>密钥：</b> ChaCha 使用 16 或 32 字节（128 或 256 位）的密钥。<br><br><b>Nonce：</b> ChaCha 使用 8 或 12 字节（64 或 96 位）的 nonce。<br><br><b>计数器：</b> ChaCha 使用 4 或 8 字节（32 或 64 位）的计数器；nonce 与计数器合计必须为 16 字节。计数器在密钥流开始时从零开始，每 64 字节递增一次。"
+  },
+  "CipherSaber2 Decrypt": {
+   "name": "CipherSaber2 解密",
+   "desc": "CipherSaber 是一种基于 RC4 流密码的简单对称加密协议。它为消息机密性提供了相当强的保护，同时又被设计得足够简单，即使是初学者也能记住算法并从头实现。"
+  },
+  "CipherSaber2 Encrypt": {
+   "name": "CipherSaber2 加密",
+   "desc": "CipherSaber 是一种基于 RC4 流密码的简单对称加密协议。它为消息机密性提供了相当强的保护，同时又被设计得足够简单，即使是初学者也能记住算法并从头实现。"
+  },
+  "Citrix CTX1 Decode": {
+   "name": "Citrix CTX1 解码",
+   "desc": "将以 Citrix CTX1 密码格式编码的字符串解码为明文。"
+  },
+  "Citrix CTX1 Encode": {
+   "name": "Citrix CTX1 编码",
+   "desc": "将字符串编码为 Citrix CTX1 密码格式。"
+  },
+  "Colossus": {
+   "name": "Colossus 计算机",
+   "desc": "Colossus 是世界上第一台电子计算机的名字。十台 Colossus 由 Tommy Flowers 设计，于 1943 年二战期间在 Dollis Hill 的邮政研究实验室建成。它们协助破译了德国 Lorenz 密码附件——一台用于加密希特勒与其前线将领之间通信的机器。<br><br>要了解更多，可访问 <a href='https://virtualcolossus.co.uk' target='_blank'>virtualcolossus.co.uk</a>，这是一个基于浏览器、在线运行的 Colossus 计算机模拟。<br><br>关于本操作更详细的说明<a href='https://github.com/gchq/CyberChef/wiki/Colossus' target='_blank'>可在此处找到</a>。"
+  },
+  "DES Decrypt": {
+   "name": "DES 解密",
+   "desc": "DES 是过去占主导地位的加密算法，曾作为美国联邦信息处理标准（FIPS）正式发布。由于密钥长度较短，现在被认为不安全。<br><br><b>密钥：</b> DES 使用 8 字节（64 位）的密钥长度。<br><br><b>初始向量：</b> 初始向量应为 8 字节长；如果未填写，默认使用 8 个空字节。<br><br><b>填充：</b> 在 CBC 和 ECB 模式下，默认使用 PKCS#7 填充。"
+  },
+  "DES Encrypt": {
+   "name": "DES 加密",
+   "desc": "DES 是过去占主导地位的加密算法，曾作为美国联邦信息处理标准（FIPS）正式发布。由于密钥长度较短，现在被认为不安全。<br><br><b>密钥：</b> DES 使用 8 字节（64 位）的密钥长度。<br><br>你可以使用任一 KDF 操作生成基于口令的密钥。<br><br><b>初始向量：</b> 初始向量应为 8 字节长；如果未填写，默认使用 8 个空字节。<br><br><b>填充：</b> 在 CBC 和 ECB 模式下，将使用 PKCS#7 填充。"
+  },
+  "Derive EVP key": {
+   "name": "派生 EVP 密钥",
+   "desc": "此操作执行 OpenSSL 中广泛使用的基于口令的密钥派生函数（PBKDF）。在密码学的许多应用中，用户的安全性最终取决于口令，而口令通常不能直接用作加密密钥，因此需要一些处理。<br><br>盐为任意给定口令提供大量密钥，迭代次数则增加从口令生成密钥的开销，从而提高攻击难度。<br><br>如果将盐参数留空，将生成随机盐。"
+  },
+  "Derive HKDF key": {
+   "name": "派生 HKDF 密钥",
+   "desc": "一种简单的基于哈希消息认证码（HMAC）的密钥派生函数（HKDF），定义于 RFC5869。"
+  },
+  "Derive PBKDF2 key": {
+   "name": "派生 PBKDF2 密钥",
+   "desc": "PBKDF2 是一种基于口令的密钥派生函数。它属于 RSA 实验室的公钥密码标准（PKCS）系列，具体为 PKCS #5 v2.0，同时也作为互联网工程任务组的 RFC 2898 发布。<br><br>在密码学的许多应用中，用户的安全性最终取决于口令，而口令通常不能直接用作加密密钥，因此需要一些处理。<br><br>盐为任意给定口令提供大量密钥，迭代次数则增加从口令生成密钥的开销，从而提高攻击难度。<br><br>如果将盐参数留空，将生成随机盐。"
+  },
+  "Enigma": {
+   "name": "Enigma 密码机",
+   "desc": "使用二战时期的 Enigma 密码机加密/解密。<br><br>二战前后，德国军方等机构使用 Enigma 作为便携式密码机，保护敏感的军事、外交和商业通信。<br><br>此处提供德国军用的标准转子和反射器组合。要配置接线板，请输入由相连字母对组成的字符串，例如 <code>AB CD EF</code> 将 A 连到 B、C 连到 D、E 连到 F。这也可用于创建你自己的反射器。要创建你自己的转子，请按 A 到 Z 的顺序输入该转子映射到的字母，之后可选跟 <code>&lt;</code> 以及一串步进点。<br>与真实的 Enigma 相比，本操作在转子放置等方面刻意相当宽松（例如真实的四转子 Enigma 在第四个槽位只使用薄反射器和 beta 或 gamma 转子）。<br><br>关于 Enigma、Typex 和 Bombe 操作的更详细说明<a href='https://github.com/gchq/CyberChef/wiki/Enigma,-the-Bombe,-and-Typex'>可在此处找到</a>。"
+  },
+  "Fernet Decrypt": {
+   "name": "Fernet 解密",
+   "desc": "Fernet 是一种对称加密方法，可确保加密后的消息在没有密钥的情况下无法被篡改/读取。它对密钥使用 URL 安全编码。Fernet 使用 CBC 模式、带 PKCS7 填充的 128 位 AES，并使用 SHA256 的 HMAC 进行认证。初始向量由 os.random() 生成。<br><br><b>密钥：</b> 密钥必须是经 Base64 编码的 32 字节（256 位）。"
+  },
+  "Fernet Encrypt": {
+   "name": "Fernet 加密",
+   "desc": "Fernet 是一种对称加密方法，可确保加密后的消息在没有密钥的情况下无法被篡改/读取。它对密钥使用 URL 安全编码。Fernet 使用 CBC 模式、带 PKCS7 填充的 128 位 AES，并使用 SHA256 的 HMAC 进行认证。初始向量由 os.random() 生成。<br><br><b>密钥：</b> 密钥必须是经 Base64 编码的 32 字节（256 位）。"
+  },
+  "Flask Session Decode": {
+   "name": "Flask 会话解码",
+   "desc": "将 Flask 会话 cookie 的载荷（itsdangerous）解码为 JSON。"
+  },
+  "Flask Session Sign": {
+   "name": "Flask 会话签名",
+   "desc": "对 JSON 载荷进行签名，以生成 Flask 会话 cookie（itsdangerous HMAC）。"
+  },
+  "Flask Session Verify": {
+   "name": "Flask 会话验证",
+   "desc": "验证生成的 Flask 会话 cookie（itsdangerous）的 HMAC 签名。"
+  },
+  "From Morse Code": {
+   "name": "Morse 码转文本",
+   "desc": "将 Morse 码转换为（大写）字母数字字符。"
+  },
+  "GOST Decrypt": {
+   "name": "GOST 解密",
+   "desc": "GOST 分组密码（Magma）定义于标准 GOST 28147-89（RFC 5830），是一种苏联和俄罗斯政府标准的对称密钥分组密码，分组大小为 64 位。原始标准于 1989 年发布，未给该密码任何名称，但标准的最新修订版 GOST R 34.12-2015（RFC 7801、RFC 8891）规定可称其为 Magma。GOST 哈希函数基于该密码。新标准还规定了一种新的 128 位分组密码，称为 Kuznyechik。<br><br>该标准开发于 1970 年代，曾被标记为「绝密」，1990 年降级为「机密」。苏联解体后不久它被解密，并于 1994 年向公众发布。GOST 28147 是苏联对美国标准算法 DES 的替代方案，因此两者在结构上非常相似。"
+  },
+  "GOST Encrypt": {
+   "name": "GOST 加密",
+   "desc": "GOST 分组密码（Magma）定义于标准 GOST 28147-89（RFC 5830），是一种苏联和俄罗斯政府标准的对称密钥分组密码，分组大小为 64 位。原始标准于 1989 年发布，未给该密码任何名称，但标准的最新修订版 GOST R 34.12-2015（RFC 7801、RFC 8891）规定可称其为 Magma。GOST 哈希函数基于该密码。新标准还规定了一种新的 128 位分组密码，称为 Kuznyechik。<br><br>该标准开发于 1970 年代，曾被标记为「绝密」，1990 年降级为「机密」。苏联解体后不久它被解密，并于 1994 年向公众发布。GOST 28147 是苏联对美国标准算法 DES 的替代方案，因此两者在结构上非常相似。"
+  },
+  "GOST Key Unwrap": {
+   "name": "GOST 密钥解包",
+   "desc": "用于解密使用某种 GOST 分组密码封装的密钥的解密器。"
+  },
+  "GOST Key Wrap": {
+   "name": "GOST 密钥封装",
+   "desc": "一种密钥封装算法，使用某种 GOST 分组密码在不被信任的存储中保护密钥。"
+  },
+  "GOST Sign": {
+   "name": "GOST 签名",
+   "desc": "使用某种 GOST 分组密码对明文消息进行签名。"
+  },
+  "GOST Verify": {
+   "name": "GOST 验证签名",
+   "desc": "使用某种 GOST 分组密码验证明文消息的签名。在 MAC 字段中输入签名。"
+  },
+  "JWT Decode": {
+   "name": "JWT 解码",
+   "desc": "解码 JSON Web Token，<b>不</b>检查所提供的密钥 / 私钥是否有效。如果还要检查签名是否有效，请使用「JWT Verify」。"
+  },
+  "JWT Sign": {
+   "name": "JWT 签名",
+   "desc": "使用提供的密钥 / 私钥将 JSON 对象签名为 JSON Web Token。<br><br>密钥应为 HMAC 算法所用的密钥，或 RSA 与 ECDSA 所用的 PEM 编码私钥。"
+  },
+  "JWT Verify": {
+   "name": "JWT 验证",
+   "desc": "验证 JSON Web Token 是否有效，以及是否已用提供的密钥 / 私钥签名。<br><br>该密钥应为 HMAC 算法的密钥，或 RSA 与 ECDSA 的 PEM 编码公钥。"
+  },
+  "LS47 Decrypt": {
+   "name": "LS47 解密",
+   "desc": "这是 Alan Kaminsky 所描述的 ElsieFour 密码的轻微改进版本。我们使用 7x7 字符而非原始（勉强够用）的 6x6，以便能加密一些结构化信息。我们还描述了一种简单的密钥扩展算法，因为记住口令很流行。安全性考量与 ElsieFour 相同。<br>LS47 字母表由以下字符组成：<code>_abcdefghijklmnopqrstuvwxyz.0123456789,-+*/:?!'()</code><br>LS47 密钥是字母表的一个排列，随后表示为用于加密或解密的 7x7 网格。"
+  },
+  "LS47 Encrypt": {
+   "name": "LS47 加密",
+   "desc": "这是 Alan Kaminsky 所描述的 ElsieFour 密码的轻微改进版本。我们使用 7x7 字符而非原始（勉强够用）的 6x6，以便能加密一些结构化信息。我们还描述了一种简单的密钥扩展算法，因为记住口令很流行。安全性考量与 ElsieFour 相同。<br>LS47 字母表由以下字符组成：<code>_abcdefghijklmnopqrstuvwxyz.0123456789,-+*/:?!'()</code><br>LS47 密钥是字母表的一个排列，随后表示为用于加密或解密的 7x7 网格。"
+  },
+  "Lorenz": {
+   "name": "Lorenz 加密机",
+   "desc": "Lorenz SZ40/42 密码附件是二战时期的德国轮转密码机，有十二个转子，串接在远程电传打字机之间。<br><br>它使用 Vernam 密码，由两组各五个转子（在布莱切利园称为 psi(ψ) 轮与 chi(χ) 轮）产生两路各五位的伪随机流，以 ITA2 编码，并与明文进行 XOR 相加。另外两个转子称为 mu(μ) 或马达轮，可以阻止 psi 轮的步进，使其间歇步进。<br><br>每个转子圆周上有不同数量的凸轮 / 凸销，可设为有效或无效以改变密钥流。<br><br>本操作模拟三种 Lorenz 型号：SZ40、SZ42a 与 SZ42b，并包含三组示例轮纹（凸销设置）（KH、ZMUG 与 BREAM），还可选择使用自定义设置，用字母 'x' 表示有效凸销、'.' 表示无效凸销。<br><br>发送时输入可以是明文或 ITA2，接收时为 ITA2。<br><br>要了解更多，可访问 Virtual Lorenz——一个在线、基于浏览器的 Lorenz SZ40/42 模拟器：<a href='https://lorenz.virtualcolossus.co.uk' target='_blank'>lorenz.virtualcolossus.co.uk</a>。<br><br>关于此操作的更详细说明见<a href='https://github.com/gchq/CyberChef/wiki/Lorenz-SZ' target='_blank'>此处</a>。"
+  },
+  "Multiple Bombe": {
+   "name": "多轮 Bombe",
+   "desc": "用于攻击 Enigma 的 Bombe 机的模拟。此版本会执行多次 Bombe 运行，以处理未知的转子配置。<br><br>在运行此操作之前，应先在单个 Bombe 操作上测试你的菜单。关于如何选择已知明文（crib）的说明，参见 Bombe 操作的描述。<br><br>关于 Enigma、Typex 与 Bombe 操作的更详细说明<a href='https://github.com/gchq/CyberChef/wiki/Enigma,-the-Bombe,-and-Typex'>见此处</a>。"
+  },
+  "PRESENT Decrypt": {
+   "name": "PRESENT 解密",
+   "desc": "PRESENT 是一种超轻量级分组密码，为 RFID 标签与传感器网络等受限环境设计。它处理 64 位分组，支持 80 位或 128 位密钥，共 31 轮。已于 ISO/IEC 29192-2:2019 标准化。<br><br>使用 CBC 模式时，采用 PKCS#7 填充方案。"
+  },
+  "PRESENT Encrypt": {
+   "name": "PRESENT 加密",
+   "desc": "PRESENT 是一种超轻量级分组密码，为 RFID 标签与传感器网络等受限环境设计。它处理 64 位分组，支持 80 位或 128 位密钥，共 31 轮。已于 ISO/IEC 29192-2:2019 标准化。<br><br>使用 CBC 模式时，采用 PKCS#7 填充方案。"
+  },
+  "Pseudo-Random Number Generator": {
+   "name": "伪随机数生成器",
+   "desc": "密码学安全的伪随机数生成器（PRNG）。<br><br>此操作在可用时使用浏览器内置的 <code>crypto.getRandomValues()</code> 方法。如果找不到该方法，则回退到基于 Fortuna 的 PRNG 算法。"
+  },
+  "Pseudo-Random Prime Generator": {
+   "name": "伪随机素数生成器",
+   "desc": "使用 Miller-Rabin 素性检测生成指定比特长度的随机概素数。<br><br><b>素性保证：</b><br>对于小于 3,317 的数，结果保证为素数（确定性检测）。<br>对于更大的数，使用概率性检测：<br>- <b>标准（7 轮）：</b>合数概率约为 1/16,000）<br><br>- <b>加密级（40 轮）：</b>合数概率（约为 1/10^24）<br>密码学应用（RSA、Diffie-Hellman 等）建议使用加密级。<br><br>"
+  },
+  "RC2 Decrypt": {
+   "name": "RC2 解密",
+   "desc": "RC2（又称 ARC2）是由 Ron Rivest 于 1987 年设计的对称密钥分组密码。'RC' 代表 'Rivest Cipher'。<br><br><b>密钥：</b>RC2 使用可变长度的密钥。<br><br><b>IV：</b>要以 CBC 模式运行该密码，初始向量应为 8 字节长。若 IV 留空，密码将以 ECB 模式运行。<br><br><b>填充：</b>在 CBC 与 ECB 模式下，均使用 PKCS#7 填充。"
+  },
+  "RC2 Encrypt": {
+   "name": "RC2 加密",
+   "desc": "RC2（又称 ARC2）是由 Ron Rivest 于 1987 年设计的对称密钥分组密码。'RC' 代表 'Rivest Cipher'。<br><br><b>密钥：</b>RC2 使用可变长度的密钥。<br><br>你可以使用任一 KDF 操作基于口令生成密钥。<br><br><b>IV：</b>要以 CBC 模式运行该密码，初始向量应为 8 字节长。若 IV 留空，密码将以 ECB 模式运行。<br><br><b>填充：</b>在 CBC 与 ECB 模式下，均使用 PKCS#7 填充。"
+  },
+  "RC4": {
+   "name": "RC4",
+   "desc": "RC4（又称 ARC4）是由 Ron Rivest 设计的广泛使用的流密码。它用于 SSL 与 WEP 等流行协议。尽管其简洁与快速令人瞩目，但该算法的历史并不能让人对其安全性有信心。"
+  },
+  "RC4 Drop": {
+   "name": "RC4 丢弃",
+   "desc": "人们发现 RC4 密钥流的前几个字节强烈非随机，会泄露关于密钥的信息。我们可以通过丢弃密钥流的起始部分来防御这种攻击。这种修改后的算法传统上称为 RC4-drop。"
+  },
+  "RC6 Decrypt": {
+   "name": "RC6 解密",
+   "desc": "RC6 是由 RC5 派生的对称密钥分组密码。它由 Ron Rivest、Matt Robshaw、Ray Sidney 与 Yiqun Lisa Yin 设计，以满足 AES 竞赛的要求，是五个入围算法之一。<br><br>RC6 参数化为 RC6-w/r/b，其中 w 为字长（以位计，8-256 之间任意 8 的倍数），r 为轮数（1-255），b 为密钥长度（以字节计）。标准 AES 提交方案使用 w=32、r=20。常见字长：8、16、32（标准）、64、128。<br><br><b>IV：</b>初始向量应为 4*w/8 字节（例如 w=32 时为 16 字节）。若不填写，默认使用空字节。<br><br><b>填充：</b>在 CBC 与 ECB 模式下，使用 PKCS#7 填充方案。"
+  },
+  "RC6 Encrypt": {
+   "name": "RC6 加密",
+   "desc": "RC6 是由 RC5 派生的对称密钥分组密码。它由 Ron Rivest、Matt Robshaw、Ray Sidney 与 Yiqun Lisa Yin 设计，以满足 AES 竞赛的要求，是五个入围算法之一。<br><br>RC6 参数化为 RC6-w/r/b，其中 w 为字长（以位计，8-256 之间任意 8 的倍数），r 为轮数（1-255），b 为密钥长度（以字节计）。标准 AES 提交方案使用 w=32、r=20。常见字长：8、16、32（标准）、64、128。<br><br><b>IV：</b>初始向量应为 4*w/8 字节（例如 w=32 时为 16 字节）。若不填写，默认使用空字节。<br><br><b>填充：</b>在 CBC 与 ECB 模式下，使用 PKCS#7 填充方案。"
+  },
+  "ROR13": {
+   "name": "ROR13 哈希",
+   "desc": "计算用于 API 哈希技术的 ROR13 哈希。"
+  },
+  "ROT13": {
+   "name": "ROT13",
+   "desc": "一种简单的凯撒替换密码，按指定数量（默认 13）轮转字母字符。"
+  },
+  "ROT13 Brute Force": {
+   "name": "ROT13 暴力破解",
+   "desc": "尝试 ROT13 的所有有意义数量。<br><br>可选择输入已知明文（crib）以过滤结果。"
+  },
+  "ROT47": {
+   "name": "ROT47",
+   "desc": "凯撒密码稍复杂的变体，涵盖从 33 '!' 到 126 '~' 的 ASCII 字符。默认轮转量：47。"
+  },
+  "ROT47 Brute Force": {
+   "name": "ROT47 暴力破解",
+   "desc": "尝试 ROT47 的所有有意义数量。<br><br>可选择输入已知明文（crib）以过滤结果。"
+  },
+  "ROT8000": {
+   "name": "ROT8000",
+   "desc": "一种简单的凯撒密码加密，将每个 Unicode 字符替换为沿字符表向前或向后 0x8000 位的字符。"
+  },
+  "Rabbit": {
+   "name": "Rabbit 加密",
+   "desc": "Rabbit 是 2003 年提出的高速流密码，定义于 RFC 4503。<br><br>该密码使用 128 位密钥和可选的 64 位初始向量（IV）。<br><br>big-endian：基于 RFC4503 与 RFC3447<br>little-endian：兼容 Crypto++"
+  },
+  "Rail Fence Cipher Decode": {
+   "name": "栅栏密码解码",
+   "desc": "在给定密钥与偏移量的情况下，解码用栅栏密码创建的字符串。"
+  },
+  "Rail Fence Cipher Encode": {
+   "name": "栅栏密码编码",
+   "desc": "在给定密钥与偏移量的情况下，使用栅栏密码编码字符串。"
+  },
+  "SIGABA": {
+   "name": "SIGABA 加密机",
+   "desc": "使用二战时期的 SIGABA 机进行加密 / 解密。<br><br>SIGABA 又称 ECM Mark II，在二战期间直至 1950 年代被美国用于报文加密。它由美国陆军与海军于 1930 年代研制，至今从未被破译。它由 15 个转子组成：5 个密码转子，以及 10 个控制密码转子步进的转子（5 个控制转子与 5 个索引转子）。SIGABA 的转子步进远比同时代其他轮转密码机（如 Enigma）复杂。所有示例转子接线均为随机示例集。<br><br>要配置转子接线，对密码转子与控制转子输入一串从 A 到 Z 映射的字母，对索引转子输入一串从 0 到 9 映射的数字。注意加密与解密并不相同，因此请先选择所需的模式。<br><br>注意：虽然已与其他软件模拟器做过对比测试，但尚未与硬件进行测试。"
+  },
+  "SM4 Decrypt": {
+   "name": "SM4 解密",
+   "desc": "SM4 是一种 128 位分组密码，目前是中国国家标准（GB/T 32907-2016）。"
+  },
+  "SM4 Encrypt": {
+   "name": "SM4 加密",
+   "desc": "SM4 是一种 128 位分组密码，目前是中国国家标准（GB/T 32907-2016）。支持多种分组密码模式。使用 CBC 或 ECB 模式时，采用 PKCS#7 填充方案。"
+  },
+  "Salsa20": {
+   "name": "Salsa20 加密",
+   "desc": "Salsa20 是由 Daniel J. Bernstein 设计并提交给 eSTREAM 项目的流密码；Salsa20/8 与 Salsa20/12 是减少轮数的变体。它与 ChaCha 流密码密切相关。<br><br><b>密钥：</b>Salsa20 使用 16 或 32 字节（128 或 256 位）的密钥。<br><br><b>Nonce：</b>Salsa20 使用 8 字节（64 位）的 nonce。<br><br><b>计数器：</b>Salsa 使用 8 字节（64 位）的计数器。计数器在密钥流开始时从零开始，每 64 字节递增一次。"
+  },
+  "Scrypt": {
+   "name": "Scrypt 哈希",
+   "desc": "scrypt 是由 Colin Percival 创建的基于口令的密钥派生函数（PBKDF）。该算法通过要求占用大量内存，专门使大规模定制硬件攻击的代价变得高昂。2016 年，scrypt 算法由 IETF 发布为 RFC 7914。<br><br>在输入中输入口令以生成其哈希。"
+  },
+  "Substitute": {
+   "name": "字节替换",
+   "desc": "一种替换密码，可指定要替换为其他字节值的字节。它可用于创建凯撒密码，但更强大：因为任何字节值都可被替换（不只是字母），且替换值不必按顺序排列。<br><br>在明文（Plaintext）字段中输入要替换的字节，在密文（Ciphertext）字段中输入用于替换它们的字节。<br><br>不可打印字节可用字符串转义表示法指定。例如，换行符可写作 <code>\\n</code> 或 <code>\\x0a</code>。<br><br>字节范围可用连字符指定。例如序列 <code>0123456789</code> 可写作 <code>0-9</code>。<br><br>注意，反斜杠字符用于转义特殊字符，因此若想单独使用它们，其本身也需要转义（例如<code>\\\\</code>）。"
+  },
+  "TEA Decrypt": {
+   "name": "TEA 解密",
+   "desc": "TEA（Tiny Encryption Algorithm）是由 David Wheeler 与 Roger Needham 于 1994 年设计的分组密码。它使用 128 位密钥处理 64 位分组，执行 32 个周期（64 轮 Feistel），DELTA 常量为由黄金比例导出的 0x9E3779B9。<br><br>TEA 以其简洁与紧凑的实现著称，因此在恶意软件分析与 CTF 挑战中经常遇到。尽管优雅，TEA 仍存在已知弱点，包括等价密钥以及对相关密钥攻击的脆弱性，这催生了后继者 XTEA 与 XXTEA。<br><br><b>密钥：</b>必须恰好为 16 字节（128 位）。<br><br><b>IV：</b>初始向量应为 8 字节（64 位）。若不填写，默认使用空字节。<br><br><b>填充：</b>在 CBC 与 ECB 模式下，使用 PKCS#5 填充方案。"
+  },
+  "TEA Encrypt": {
+   "name": "TEA 加密",
+   "desc": "TEA（Tiny Encryption Algorithm）是由 David Wheeler 与 Roger Needham 于 1994 年设计的分组密码。它使用 128 位密钥处理 64 位分组，执行 32 个周期（64 轮 Feistel），DELTA 常量为由黄金比例导出的 0x9E3779B9。<br><br>TEA 以其简洁与紧凑的实现著称，因此在恶意软件分析与 CTF 挑战中经常遇到。尽管优雅，TEA 仍存在已知弱点，包括等价密钥以及对相关密钥攻击的脆弱性，这催生了后继者 XTEA 与 XXTEA。<br><br><b>密钥：</b>必须恰好为 16 字节（128 位）。<br><br><b>IV：</b>初始向量应为 8 字节（64 位）。若不填写，默认使用空字节。<br><br><b>填充：</b>在 CBC 与 ECB 模式下，使用 PKCS#5 填充方案。"
+  },
+  "To Morse Code": {
+   "name": "转 Morse 码",
+   "desc": "将字母数字字符转换为国际 Morse 码。<br><br>忽略非 Morse 字符。<br><br>例如 <code>SOS</code> 变为 <code>... --- ...</code>"
+  },
+  "Triple DES Decrypt": {
+   "name": "Triple DES 解密",
+   "desc": "Triple DES 对每个分组应用三次 DES，以增加密钥长度。<br><br><b>密钥：</b>Triple DES 使用 24 字节（192 位）的密钥长度。<br><br><b>IV：</b>初始向量应为 8 字节长。若不填写，默认使用 8 个空字节。<br><br><b>填充：</b>在 CBC 与 ECB 模式下，默认使用 PKCS#7 填充。"
+  },
+  "Triple DES Encrypt": {
+   "name": "Triple DES 加密",
+   "desc": "Triple DES 对每个分组应用三次 DES，以增加密钥长度。<br><br><b>密钥：</b>Triple DES 使用 24 字节（192 位）的密钥长度。<br><br>你可以使用任一 KDF 操作基于口令生成密钥。<br><br><b>IV：</b>初始向量应为 8 字节长。若不填写，默认使用 8 个空字节。<br><br><b>填充：</b>在 CBC 与 ECB 模式下，将使用 PKCS#7 填充。"
+  },
+  "Twofish Decrypt": {
+   "name": "Twofish 解密",
+   "desc": "Twofish 是由 Bruce Schneier 设计的对称密钥分组密码。它是五个 AES 入围算法之一。Twofish 处理 128 位分组，支持 128、192 或 256 位的密钥长度，采用 16 轮 Feistel 网络。<br><br>使用 CBC 或 ECB 模式时，采用 PKCS#7 填充方案。"
+  },
+  "Twofish Encrypt": {
+   "name": "Twofish 加密",
+   "desc": "Twofish 是由 Bruce Schneier 设计的对称密钥分组密码。它是五个 AES 入围算法之一。Twofish 处理 128 位分组，支持 128、192 或 256 位的密钥长度，采用 16 轮 Feistel 网络。<br><br>使用 CBC 或 ECB 模式时，采用 PKCS#7 填充方案。"
+  },
+  "Typex": {
+   "name": "Typex 加密机",
+   "desc": "使用二战时期的 Typex 机进行加密 / 解密。<br><br>Typex 最初由英国皇家空军在二战前制造，基于 Enigma 机并做了一些改进，包括使用五个具有更多步进点的转子以及可互换的接线芯。它被英国与英联邦军队广泛使用。之后还生产了许多变体；这里我们模拟二战时期的 Mark 22 Typex，其反射器与输入配有插线板。Typex 的转子定期更换且均未公开：此处提供一组随机示例。<br><br>要配置反射器插线板，在反射器框中输入一串成对相连的字母，例如 <code>AB CD EF</code> 将 A 连到 B、C 连到 D、E 连到 F（你需要连接每个字母）。还有一个输入插线板：与 Enigma 的插线板不同，它不限于成对，因此像转子一样输入（但不步进）。要创建你自己的转子，请按顺序输入该转子将 A 到 Z 映射到的字母，之后可选择跟 <code>&lt;</code> 再跟一串步进点。<br><br>关于 Enigma、Typex 与 Bombe 操作的更详细说明<a href='https://github.com/gchq/CyberChef/wiki/Enigma,-the-Bombe,-and-Typex'>见此处</a>。"
+  },
+  "Vigenère Decode": {
+   "name": "Vigenère 解码",
+   "desc": "Vigenère 密码是一种加密字母文本的方法，基于关键词的字母使用一系列不同的凯撒密码。它是一种简单的多表替换密码。"
+  },
+  "Vigenère Encode": {
+   "name": "Vigenère 编码",
+   "desc": "Vigenère 密码是一种加密字母文本的方法，基于关键词的字母使用一系列不同的凯撒密码。它是一种简单的多表替换密码。"
+  },
+  "XOR": {
+   "name": "XOR",
+   "desc": "将输入与给定密钥进行 XOR。<br>例如 <code>fe023da5</code><br><br><strong>选项</strong><br><u>保留空字节：</u>若当前字节为 0x00 或与密钥相同，则跳过。<br><br><u>方案：</u><ul><li>标准 - 每轮后密钥不变</li><li>输入差分 - 密钥设为前一个未处理字节的值</li><li>输出差分 - 密钥设为前一个已处理字节的值</li><li>级联 - 密钥设为输入字节移位一位</li></ul>"
+  },
+  "XOR Brute Force": {
+   "name": "XOR 暴力破解",
+   "desc": "枚举所有可能的 XOR 解。受浏览器性能限制，当前最大密钥长度为 2。<br><br>可选择输入你期望在明文中出现的字符串以过滤结果（crib）。"
+  },
+  "XSalsa20": {
+   "name": "XSalsa20 加密",
+   "desc": "XSalsa20 是由 Daniel J. Bernstein 设计的 Salsa20 流密码变体；XSalsa 使用更长的 nonce。<br><br><b>密钥：</b>XSalsa20 使用 16 或 32 字节（128 或 256 位）的密钥。<br><br><b>Nonce：</b>XSalsa20 使用 24 字节（192 位）的 nonce。<br><br><b>计数器：</b>XSalsa 使用 8 字节（64 位）的计数器。计数器在密钥流开始时从零开始，每 64 字节递增一次。"
+  },
+  "XTEA Decrypt": {
+   "name": "XTEA 解密",
+   "desc": "XTEA（eXtended Tiny Encryption Algorithm）是由 David Wheeler 与 Roger Needham 于 1997 年设计的分组密码，作为 TEA 的后继者，修正了原算法中发现的若干弱点。它使用 128 位密钥处理 64 位分组，并采用改进的密钥编排，通过依赖 sum 的密钥字选择来抵御相关密钥攻击。<br><br>XTEA 保留了 TEA 的简洁与紧凑实现，同时显著提升了安全性。由于其实现直截了当，在恶意软件分析与 CTF 挑战中经常遇到。<br><br><b>密钥：</b>必须恰好为 16 字节（128 位）。<br><br><b>IV：</b>初始向量应为 8 字节（64 位）。若不填写，默认使用空字节。<br><br><b>轮数：</b>推荐轮数为 32（默认）。Wheeler &amp; Needham 的参考实现接受可配置的轮数。<br><br><b>填充：</b>在 CBC 与 ECB 模式下，使用 PKCS#5 填充方案。"
+  },
+  "XTEA Encrypt": {
+   "name": "XTEA 加密",
+   "desc": "XTEA（eXtended Tiny Encryption Algorithm）是由 David Wheeler 与 Roger Needham 于 1997 年设计的分组密码，作为 TEA 的后继者，修正了原算法中发现的若干弱点。它使用 128 位密钥处理 64 位分组，并采用改进的密钥编排，通过依赖 sum 的密钥字选择来抵御相关密钥攻击。<br><br>XTEA 保留了 TEA 的简洁与紧凑实现，同时显著提升了安全性。由于其实现直截了当，在恶意软件分析与 CTF 挑战中经常遇到。<br><br><b>密钥：</b>必须恰好为 16 字节（128 位）。<br><br><b>IV：</b>初始向量应为 8 字节（64 位）。若不填写，默认使用空字节。<br><br><b>轮数：</b>推荐轮数为 32（默认）。Wheeler &amp; Needham 的参考实现接受可配置的轮数。<br><br><b>填充：</b>在 CBC 与 ECB 模式下，使用 PKCS#5 填充方案。"
+  },
+  "XXTEA Decrypt": {
+   "name": "XXTEA 解密",
+   "desc": "Corrected Block TEA（常称为 XXTEA）是为修正原始 Block TEA 的弱点而设计的分组密码。XXTEA 处理可变长度分组，其大小为 32 位的任意倍数（最小 64 位）。完整周期数取决于分组大小，但至少有六次（小分组时增至 32 次）。原始 Block TEA 对分组中的每个字应用 XTEA 轮函数，并与最左邻字进行加性组合。解密过程扩散速度慢的问题立即被利用来破解该密码。Corrected Block TEA 使用更复杂的轮函数，在处理分组中每个字时同时利用左右两个相邻字。"
+  },
+  "XXTEA Encrypt": {
+   "name": "XXTEA 加密",
+   "desc": "Corrected Block TEA（常称为 XXTEA）是为修正原始 Block TEA 的弱点而设计的分组密码。XXTEA 处理可变长度分组，其大小为 32 位的任意倍数（最小 64 位）。完整周期数取决于分组大小，但至少有六次（小分组时增至 32 次）。原始 Block TEA 对分组中的每个字应用 XTEA 轮函数，并与最左邻字进行加性组合。解密过程扩散速度慢的问题立即被利用来破解该密码。Corrected Block TEA 使用更复杂的轮函数，在处理分组中每个字时同时利用左右两个相邻字。"
+  },
+  "ECDSA Sign": {
+   "name": "ECDSA 签名",
+   "desc": "使用 PEM 编码的 EC 密钥对明文报文签名。"
+  },
+  "ECDSA Signature Conversion": {
+   "name": "ECDSA 签名转换",
+   "desc": "在 hex、asn1 与 json 之间转换 ECDSA 签名。"
+  },
+  "ECDSA Verify": {
+   "name": "ECDSA 验证",
+   "desc": "用签名与 PEM 编码的 EC 公钥验证报文。"
+  },
+  "Generate ECDSA Key Pair": {
+   "name": "生成 ECDSA 密钥对",
+   "desc": "生成具有给定曲线的 ECDSA 密钥对。<br><br>警告：在任何情况下都不应依赖 CyberChef 中的密码学操作来提供安全性。不保证其正确性。我们建议不要在实际业务场景中使用 CyberChef 生成的密钥。"
+  },
+  "Generate PGP Key Pair": {
+   "name": "生成 PGP 密钥对",
+   "desc": "生成新的 PGP 公 / 私钥对。支持 RSA 与椭圆曲线（EC）密钥。<br><br>警告：在任何情况下都不应依赖 CyberChef 中的密码学操作来提供安全性。不保证其正确性。我们建议不要在实际业务场景中使用 CyberChef 生成的密钥。"
+  },
+  "Generate RSA Key Pair": {
+   "name": "生成 RSA 密钥对",
+   "desc": "生成具有给定位数的 RSA 密钥对。<br><br>警告：在任何情况下都不应依赖 CyberChef 中的密码学操作来提供安全性。不保证其正确性。我们建议不要在实际业务场景中使用 CyberChef 生成的密钥。"
+  },
+  "Hex to Object Identifier": {
+   "name": "Hex 转对象标识符",
+   "desc": "将十六进制字符串转换为对象标识符（OID）。"
+  },
+  "JWK to PEM": {
+   "name": "JWK 转 PEM",
+   "desc": "将 JSON Web Key 格式的密钥转换为 PEM 格式（PKCS#8）。"
+  },
+  "Object Identifier to Hex": {
+   "name": "对象标识符转 Hex",
+   "desc": "将对象标识符（OID）转换为十六进制字符串。"
+  },
+  "PEM to JWK": {
+   "name": "PEM 转 JWK",
+   "desc": "将 PEM 格式的密钥转换为 JSON Web Key 格式。"
+  },
+  "PGP Decrypt": {
+   "name": "PGP 解密",
+   "desc": "输入：你想要解密的 ASCII 装甲 PGP 报文。\n<br><br>\n参数：接收方的 ASCII 装甲 PGP 私钥（必要时还有私钥口令）。\n<br><br>\nPretty Good Privacy 是一种加密标准（OpenPGP），用于加密、解密与签名报文。\n<br><br>\n此功能使用 Keybase 的 PGP 实现。"
+  },
+  "PGP Decrypt and Verify": {
+   "name": "PGP 解密并验证",
+   "desc": "输入：你想要验证的 ASCII 装甲加密 PGP 报文。\n<br><br>\n参数：签名者的 ASCII 装甲 PGP 公钥、接收方的 ASCII 装甲私钥（必要时还有私钥口令）。\n<br><br>\n此操作使用 PGP 解密并验证加密的数字签名。\n<br><br>\nPretty Good Privacy 是一种加密标准（OpenPGP），用于加密、解密与签名报文。\n<br><br>\n此功能使用 Keybase 的 PGP 实现。"
+  },
+  "PGP Encrypt": {
+   "name": "PGP 加密",
+   "desc": "输入：你想要加密的报文。\n<br><br>\n参数：接收方的 ASCII 装甲 PGP 公钥。\n<br><br>\nPretty Good Privacy 是一种加密标准（OpenPGP），用于加密、解密与签名报文。\n<br><br>\n此功能使用 Keybase 的 PGP 实现。"
+  },
+  "PGP Encrypt and Sign": {
+   "name": "PGP 加密并签名",
+   "desc": "输入：你想要签名的明文。\n<br><br>\n参数：签名者的 ASCII 装甲私钥（必要时还有私钥口令）以及接收方的 ASCII 装甲 PGP 公钥。\n<br><br>\n此操作使用 PGP 生成加密的数字签名。\n<br><br>\nPretty Good Privacy 是一种加密标准（OpenPGP），用于加密、解密与签名报文。\n<br><br>\n此功能使用 Keybase 的 PGP 实现。"
+  },
+  "PGP Sign": {
+   "name": "PGP 签名",
+   "desc": "输入：你想要签名的报文\n<br><br>\n参数：发送者的 ASCII 装甲 PGP 私钥。\n<br><br>\nPretty Good Privacy 是一种加密标准（OpenPGP），用于加密、解密与签名报文。\n<br><br>\n此功能使用 Keybase 的 PGP 实现。"
+  },
+  "PGP Verify": {
+   "name": "PGP 验证",
+   "desc": "输入：你想要验证的 ASCII 装甲加密 PGP 报文。\n<br><br>\n参数：签名者的 ASCII 装甲 PGP 公钥\n<br><br>\n此操作使用 PGP 解密明文签名的报文。\n<br><br>\nPretty Good Privacy 是一种加密标准（OpenPGP），用于加密、解密与签名报文。\n<br><br>\n此功能使用 Keybase 的 PGP 实现。"
+  },
+  "Parse CSR": {
+   "name": "解析 CSR",
+   "desc": "解析 X.509 证书的证书签名请求（CSR）。"
+  },
+  "Parse PGP Key": {
+   "name": "解析 PGP 密钥",
+   "desc": "解析 PGP（v4 或 v6）密钥的内容"
+  },
+  "Parse SSH Host Key": {
+   "name": "解析 SSH 主机密钥",
+   "desc": "解析 SSH 主机密钥并从中提取字段。<br>密钥类型可以是：<ul><li>ssh-rsa</li><li>ssh-dss</li><li>ecdsa-sha2</li><li>ssh-ed25519</li></ul>密钥格式可以是 Hex 或 Base64。"
+  },
+  "Parse X.509 CRL": {
+   "name": "解析 X.509 CRL",
+   "desc": "解析证书吊销列表（CRL）"
+  },
+  "Parse X.509 certificate": {
+   "name": "解析 X.509 证书",
+   "desc": "X.509 是 ITU-T 关于公钥基础设施（PKI）与特权管理基础设施（PMI）的标准，通常与 SSL/TLS 安全相关。<br><br>本操作以人类可读的格式显示证书内容，类似于 openssl 命令行工具。<br><br>标签：X509、server hello、handshake"
+  },
+  "Parse X.509 certificate bundles": {
+   "name": "解析 X.509 证书包",
+   "desc": "解析包含一个或多个 X.509 证书的 PEM 文件，并按顺序显示每个证书的有效期、颁发者、主体、扩展及其他细节。"
+  },
+  "Public Key from Certificate": {
+   "name": "从证书提取公钥",
+   "desc": "从证书中提取公钥。"
+  },
+  "Public Key from Private Key": {
+   "name": "从私钥提取公钥",
+   "desc": "从私钥中提取公钥。"
+  },
+  "RSA Decrypt": {
+   "name": "RSA 解密",
+   "desc": "使用 PEM 编码的私钥解密 RSA 加密的消息。"
+  },
+  "RSA Encrypt": {
+   "name": "RSA 加密",
+   "desc": "使用 PEM 编码的 RSA 公钥加密消息。"
+  },
+  "RSA Sign": {
+   "name": "RSA 签名",
+   "desc": "使用 PEM 编码的 RSA 密钥对明文消息签名。"
+  },
+  "RSA Verify": {
+   "name": "RSA 验证",
+   "desc": "使用签名与 PEM 编码的 RSA 公钥验证消息。"
+  },
+  "SM2 Decrypt": {
+   "name": "SM2 解密",
+   "desc": "使用 SM2 标准解密消息。"
+  },
+  "SM2 Encrypt": {
+   "name": "SM2 加密",
+   "desc": "使用 SM2 标准加密消息。"
+  },
+  "ADD": {
+   "name": "ADD",
+   "desc": "将输入与给定的密钥相加（例如 <code>fe023da5</code>），MOD 255"
+  },
+  "AND": {
+   "name": "AND",
+   "desc": "将输入与给定的密钥进行 AND 运算。<br>例如 <code>fe023da5</code>"
+  },
+  "Bit shift left": {
+   "name": "按位左移",
+   "desc": "将每个字节中的比特向左移动指定的位数。"
+  },
+  "Bit shift right": {
+   "name": "按位右移",
+   "desc": "将每个字节中的比特向右移动指定的位数。<br><br><i>逻辑移位</i>用零填充最左侧的比特。<br><i>算术移位</i>保留原始字节的最高有效位（MSB），使符号（正或负）保持不变。"
+  },
+  "Cartesian Product": {
+   "name": "笛卡尔积",
+   "desc": "计算多组数据的笛卡尔积，返回所有可能的组合。"
+  },
+  "Divide": {
+   "name": "除法",
+   "desc": "对一组数字执行除法。若字符串中的某项不是数字，则将其从列表中排除。<br><br>例如 <code>0x0a 8 .5</code> 变为 <code>2.5</code>"
+  },
+  "Extended GCD": {
+   "name": "扩展欧几里得算法",
+   "desc": "计算整数 <i>a</i> 与 <i>b</i> 的扩展欧几里得算法。<br><br>求出整数 <i>x</i> 与 <i>y</i>（贝祖系数），使下式成立：<br>a*x + b*y = gcd(a, b)<br><br>这是许多数论算法的基础，包括模逆元、求解线性丢番图方程以及密码学运算。<br><br><b>输入处理：</b>若 <i>a</i> 或 <i>b</i> 留空，则其值取自输入字段。"
+  },
+  "MOD": {
+   "name": "MOD",
+   "desc": "计算列表中每个数字对给定模数值的取模。数字按分隔符从输入中提取，非数值项将被忽略。<br><br>例如 <code>15 4 7</code> 在模数 <code>3</code> 下变为 <code>0 1 1</code>"
+  },
+  "Mean": {
+   "name": "平均值",
+   "desc": "计算一组数字的平均值。若字符串中的某项不是数字，则将其从列表中排除。<br><br>例如 <code>0x0a 8 .5 .5</code> 变为 <code>4.75</code>"
+  },
+  "Median": {
+   "name": "中位数",
+   "desc": "计算一组数字的中位数。若字符串中的某项不是数字，则将其从列表中排除。<br><br>例如 <code>0x0a 8 1 .5</code> 变为 <code>4.5</code>"
+  },
+  "Modular Exponentiation": {
+   "name": "模幂",
+   "desc": "执行模幂运算，常用于 Diffie-Hellman 与 RSA。<br><br>计算 Base ^ Exponent mod Modulus。<br><br><b>输入处理：</b>若 <i>Base</i> 或 <i>Exponent</i> 留空，则其值取自输入字段。"
+  },
+  "Modular Inverse": {
+   "name": "模逆元",
+   "desc": "计算 <i>a</i> 模 <i>m</i> 的模乘法逆元。<br><br>求出 <i>x</i>，使 a*x = 1 (mod m)。<br><br><b>输入处理：</b>若 <i>a</i> 或 <i>m</i> 留空，则其值取自输入字段。"
+  },
+  "Multiply": {
+   "name": "乘法",
+   "desc": "对一组数字执行乘法。若字符串中的某项不是数字，则将其从列表中排除。<br><br>例如 <code>0x0a 8 .5</code> 变为 <code>40</code>"
+  },
+  "NOT": {
+   "name": "NOT",
+   "desc": "返回每个字节的反码。"
+  },
+  "OR": {
+   "name": "OR",
+   "desc": "将输入与给定的密钥进行 OR 运算。<br>例如 <code>fe023da5</code>"
+  },
+  "Power Set": {
+   "name": "幂集",
+   "desc": "计算一个集合的所有子集。"
+  },
+  "Rotate left": {
+   "name": "循环左移",
+   "desc": "将每个字节向左循环移动指定的比特数，可选择将溢出的比特进位到下一字节。目前仅支持 8 位值。"
+  },
+  "Rotate right": {
+   "name": "循环右移",
+   "desc": "将每个字节向右循环移动指定的比特数，可选择将溢出的比特进位到下一字节。目前仅支持 8 位值。"
+  },
+  "SUB": {
+   "name": "SUB",
+   "desc": "将输入减去给定的密钥（例如 <code>fe023da5</code>），MOD 255"
+  },
+  "Set Difference": {
+   "name": "集合差集",
+   "desc": "计算两个集合的差集，即相对补集。"
+  },
+  "Set Intersection": {
+   "name": "集合交集",
+   "desc": "计算两个集合的交集。"
+  },
+  "Set Union": {
+   "name": "集合并集",
+   "desc": "计算两个集合的并集。"
+  },
+  "Standard Deviation": {
+   "name": "标准差",
+   "desc": "计算一组数字的标准差。若字符串中的某项不是数字，则将其从列表中排除。<br><br>例如 <code>0x0a 8 .5</code> 变为 <code>4.089281382128433</code>"
+  },
+  "Subtract": {
+   "name": "减法",
+   "desc": "对一组数字执行减法。若字符串中的某项不是数字，则将其从列表中排除。<br><br>例如 <code>0x0a 8 .5</code> 变为 <code>1.5</code>"
+  },
+  "Sum": {
+   "name": "求和",
+   "desc": "将一组数字相加。若字符串中的某项不是数字，则将其从列表中排除。<br><br>例如 <code>0x0a 8 .5</code> 变为 <code>18.5</code>"
+  },
+  "Symmetric Difference": {
+   "name": "对称差集",
+   "desc": "计算两个集合的对称差集。"
+  },
+  "DNS over HTTPS": {
+   "name": "DNS over HTTPS",
+   "desc": "接收单个域名，并使用 DNS over HTTPS 执行 DNS 查询。\n<br><br>\n默认支持 <a href='https://developers.cloudflare.com/1.1.1.1/dns-over-https/'>Cloudflare</a> 与 <a href='https://developers.google.com/speed/public-dns/docs/dns-over-https'>Google</a> 的 DNS over HTTPS 服务。\n<br><br>\n可用于任何支持 GET 参数 <code>name</code> 与 <code>type</code> 的服务。"
+  },
+  "Dechunk HTTP response": {
+   "name": "HTTP 响应分块解码",
+   "desc": "解析使用 Transfer-Encoding: Chunked 传输的 HTTP 响应"
+  },
+  "Decode NetBIOS Name": {
+   "name": "解码 NetBIOS 名称",
+   "desc": "在 NetBIOS 客户端接口中所见的 NetBIOS 名称恰好为 16 字节长。而在基于 TCP 的 NetBIOS 协议中，使用了更长的表示形式。<br><br>编码分为两级：第一级将 NetBIOS 名称映射为域名系统名称；第二级将域名系统名称映射为与域名系统交互所需的「压缩」表示形式。<br><br>本操作解码第一级编码。完整细节参见 RFC 1001。"
+  },
+  "Defang IP Addresses": {
+   "name": "IP 地址去毒化",
+   "desc": "接收 IPv4 或 IPv6 地址并对其进行「去毒化」，即让该 IP 变得无效，从而消除被误当作 IP 地址使用的风险。"
+  },
+  "Defang URL": {
+   "name": "URL 去毒化",
+   "desc": "接收统一资源定位符（URL）并对其进行「去毒化」，即让该 URL 变得无效，从而消除误点恶意链接的风险。<br><br>在处理恶意链接或 IOC 时经常使用。<br><br>与「提取 URL」操作配合使用时效果很好。"
+  },
+  "Encode NetBIOS Name": {
+   "name": "编码 NetBIOS 名称",
+   "desc": "在 NetBIOS 客户端接口中所见的 NetBIOS 名称恰好为 16 字节长。而在基于 TCP 的 NetBIOS 协议中，使用了更长的表示形式。<br><br>编码分为两级：第一级将 NetBIOS 名称映射为域名系统名称；第二级将域名系统名称映射为与域名系统交互所需的「压缩」表示形式。<br><br>本操作执行第一级编码。完整细节参见 RFC 1001。"
+  },
+  "Fang URL": {
+   "name": "URL 还原",
+   "desc": "接收一个「已去毒化」的统一资源定位符（URL）并对其进行「还原」，即去除那些使其失效的改动，使其可以再次使用。"
+  },
+  "Format MAC addresses": {
+   "name": "格式化 MAC 地址",
+   "desc": "以多种不同格式显示给定的 MAC 地址。<br><br>期望地址以换行符、空格或逗号分隔成列表。<br><br>警告：不做任何有效性检查。"
+  },
+  "Group IP addresses": {
+   "name": "IP 地址分组",
+   "desc": "将 IP 地址列表按子网分组。同时支持 IPv4 与 IPv6 地址。"
+  },
+  "HASSH Client Fingerprint": {
+   "name": "HASSH 客户端指纹",
+   "desc": "生成 HASSH 指纹，通过对 Client Key Exchange Init 消息中的各个值一起哈希，帮助识别 SSH 客户端。<br><br>输入：从客户端到服务端的 SSH_MSG_KEXINIT 数据包应用层十六进制数据流。"
+  },
+  "HASSH Server Fingerprint": {
+   "name": "HASSH 服务端指纹",
+   "desc": "生成 HASSH 指纹，通过对 Server Key Exchange Init 消息中的各个值一起哈希，帮助识别 SSH 服务端。<br><br>输入：从服务端到客户端的 SSH_MSG_KEXINIT 数据包应用层十六进制数据流。"
+  },
+  "HTTP request": {
+   "name": "HTTP 请求",
+   "desc": "发起一个 HTTP 请求并返回响应。\n<br><br>\n本操作支持 GET、POST、PUT 等不同的 HTTP 动词。\n<br><br>\n可以按 <code>Key: Value</code> 的格式逐行添加请求头。\n<br><br>\n勾选「显示响应元数据」选项可查看响应的状态码以及一组有限的已公开响应头。出于安全原因，浏览器只会暴露有限的响应头。"
+  },
+  "IPv6 Transition Addresses": {
+   "name": "IPv6 过渡地址",
+   "desc": "将 IPv4 地址转换为其 IPv6 过渡地址。IPv6 过渡地址也可以转换回原始的 IPv4 地址。MAC 地址也可以转换为 EUI-64 格式，之后再附加到你的 IPv6 /64 网段上，得到完整的 /128 地址。<br><br>过渡技术可在 IPv4 与 IPv6 地址之间进行转换，或通过隧道让流量穿过不兼容的网络，从而使两种标准得以共存。<br><br>目前仅处理 /24 网段。移除表头即可轻松复制出结果。"
+  },
+  "JA3 Fingerprint": {
+   "name": "JA3 指纹",
+   "desc": "生成 JA3 指纹，通过对 Client Hello 中的各个值一起哈希，帮助识别 TLS 客户端。<br><br>输入：TLS Client Hello 数据包应用层的十六进制数据流。"
+  },
+  "JA3S Fingerprint": {
+   "name": "JA3S 指纹",
+   "desc": "生成 JA3S 指纹，通过对 Server Hello 中的各个值一起哈希，帮助识别 TLS 服务端。<br><br>输入：TLS Server Hello 记录应用层的十六进制数据流。"
+  },
+  "JA4 Fingerprint": {
+   "name": "JA4 指纹",
+   "desc": "生成 JA4 指纹，通过对 Client Hello 中的各个值一起哈希，帮助识别 TLS 客户端。<br><br>输入：TLS 或 QUIC Client Hello 数据包应用层的十六进制数据流。"
+  },
+  "JA4Server Fingerprint": {
+   "name": "JA4Server 指纹",
+   "desc": "生成 JA4Server 指纹（JA4S），通过对 Server Hello 中的各个值一起哈希，帮助识别 TLS 服务端或会话。<br><br>输入：TLS 或 QUIC Server Hello 数据包应用层的十六进制数据流。"
+  },
+  "Parse Ethernet frame": {
+   "name": "解析以太网帧",
+   "desc": "解析以太网帧，显示推导出的值（源与目的 MAC、VLAN），或返回数据包数据。<br /><br />适合与解析 IPv4、解析 TCP/UDP 配方结合使用。"
+  },
+  "Parse IP range": {
+   "name": "解析 IP 范围",
+   "desc": "给定 CIDR 范围（例如 <code>10.0.0.0/24</code>）、连字符范围（例如 <code>10.0.0.0 - 10.0.1.0</code>），或由 IP 和/或 CIDR 范围组成的列表（以换行分隔），本操作会提供网络信息并枚举该范围内的所有 IP 地址。<br><br>支持 IPv6，但不会枚举。"
+  },
+  "Parse IPv4 header": {
+   "name": "解析 IPv4 头部",
+   "desc": "给定 IPv4 头部，本操作会解析并以易于阅读的格式显示其中的每个字段。"
+  },
+  "Parse IPv6 address": {
+   "name": "解析 IPv6 地址",
+   "desc": "显示有效 IPv6 地址的长写与简写形式。<br><br>可识别所有保留范围，并解析封装或隧道地址，包括 Teredo 与 6to4。"
+  },
+  "Parse TCP": {
+   "name": "解析 TCP",
+   "desc": "解析 TCP 头部与载荷（如果存在）。"
+  },
+  "Parse TLS record": {
+   "name": "解析 TLS 记录",
+   "desc": "解析一条或多条 TLS 记录"
+  },
+  "Parse UDP": {
+   "name": "解析 UDP",
+   "desc": "解析 UDP 头部与载荷（如果存在）。"
+  },
+  "Parse URI": {
+   "name": "解析 URI",
+   "desc": "以美观的格式打印复杂的统一资源标识符（URI）字符串，便于阅读。对于带大量参数的统一资源定位符（URL）尤其有用。"
+  },
+  "Parse User Agent": {
+   "name": "解析用户代理",
+   "desc": "尝试识别并归类 user-agent 字符串中所包含的信息。"
+  },
+  "Protobuf Decode": {
+   "name": "Protobuf 解码",
+   "desc": "将任意 Protobuf 编码数据解码为数据的 JSON 表示，使用字段编号作为字段键。<br><br>若定义了 .proto schema，则编码数据将参照该 schema 进行解码。只会解码一个消息实例。<br><br><u>显示未知字段</u><br>使用 schema 时，此选项显示输入数据中存在但未在 schema 中定义的字段。<br><br><u>显示类型</u><br>在字段名旁显示字段的类型。对于未定义的字段，则显示 wiretype 和示例类型。"
+  },
+  "Protobuf Encode": {
+   "name": "Protobuf 编码",
+   "desc": "使用输入的 .proto schema 将合法的 JSON 对象编码为 protobuf 字节数组。"
+  },
+  "Strip HTTP headers": {
+   "name": "去除 HTTP 头",
+   "desc": "通过查找第一个连续双换行的位置，从请求或响应中移除 HTTP 头。"
+  },
+  "Strip IPv4 header": {
+   "name": "去除 IPv4 头",
+   "desc": "从 IPv4 数据包中剥离 IPv4 头，输出载荷。"
+  },
+  "Strip TCP header": {
+   "name": "去除 TCP 头",
+   "desc": "从 TCP 段中剥离 TCP 头，输出载荷。"
+  },
+  "Strip UDP header": {
+   "name": "去除 UDP 头",
+   "desc": "从 UDP 数据报中剥离 UDP 头，输出载荷。"
+  },
+  "VarInt Decode": {
+   "name": "VarInt 解码",
+   "desc": "解码 VarInt 编码的整数。VarInt 是一种高效的可变长度整数编码方式，常用于 Protobuf。"
+  },
+  "VarInt Encode": {
+   "name": "VarInt 编码",
+   "desc": "将整数编码为 VarInt。VarInt 是一种高效的可变长度整数编码方式，常用于 Protobuf。"
+  },
+  "Convert Leet Speak": {
+   "name": "转换 Leet Speak",
+   "desc": "在 Leet Speak 之间互转。"
+  },
+  "Convert to NATO alphabet": {
+   "name": "转 NATO 字母表",
+   "desc": "将字符转换为其在 NATO 音标字母表中的表示。"
+  },
+  "Remove Diacritics": {
+   "name": "去除变音符号",
+   "desc": "用对应的拉丁字符替换带重音的字符。带重音的字符由 Unicode 组合字符构成，因此删除线、下划线等 Unicode 文本格式也会被移除。"
+  },
+  "Unicode Text Format": {
+   "name": "Unicode 文本格式",
+   "desc": "添加 Unicode 组合字符以改变纯文本的格式。"
+  },
+  "Add line numbers": {
+   "name": "添加行号",
+   "desc": "为输出添加行号。"
+  },
+  "Alternating Caps": {
+   "name": "交替大小写",
+   "desc": "交替大小写，又称 studly caps、sticky caps 或 spongecase，是一种文本记法，其中字母的大小写按某种模式或任意变化。例如把 'alternative caps' 拼成 'aLtErNaTiNg CaPs'。"
+  },
+  "Convert area": {
+   "name": "转换面积",
+   "desc": "将面积单位转换为另一种格式。"
+  },
+  "Convert co-ordinate format": {
+   "name": "转换坐标格式",
+   "desc": "在地理坐标的不同格式之间转换。<br><br>支持的格式：<ul><li>度分秒（DMS）</li><li>度十进制分（DDM）</li><li>十进制度（DD）</li><li>Geohash</li><li>军用网格参考系统（MGRS）</li><li>英国国家网格（OSNG）</li><li>通用横轴墨卡托（UTM）</li></ul><br>该操作可以尝试自动检测输入的坐标格式与分隔符，但这并不总是正确。"
+  },
+  "Convert data units": {
+   "name": "转换数据单位",
+   "desc": "将数据单位转换为另一种格式。"
+  },
+  "Convert distance": {
+   "name": "转换距离",
+   "desc": "将距离单位转换为另一种格式。"
+  },
+  "Convert mass": {
+   "name": "转换质量",
+   "desc": "将质量单位转换为另一种格式。"
+  },
+  "Convert speed": {
+   "name": "转换速度",
+   "desc": "将速度单位转换为另一种格式。"
+  },
+  "Count occurrences": {
+   "name": "统计出现次数",
+   "desc": "统计所给字符串在输入中出现的次数。"
+  },
+  "Diff": {
+   "name": "差异比较",
+   "desc": "比较两个输入（由指定分隔符分隔）并高亮它们之间的差异。"
+  },
+  "Drop bytes": {
+   "name": "丢弃字节",
+   "desc": "从数据中切出并丢弃指定字节数的片段。允许负值。"
+  },
+  "Drop nth bytes": {
+   "name": "丢弃第 n 个字节",
+   "desc": "从给定字节开始，每隔 n 个字节丢弃一个字节。"
+  },
+  "Escape string": {
+   "name": "转义字符串",
+   "desc": "转义字符串中的特殊字符，使其不会引发冲突。例如 <code>Don't stop me now</code> 变为 <code>Don\\'t stop me now</code>。<br><br>支持以下转义序列：<ul><li><code>\\n</code>（换行/新行）</li><li><code>\\r</code>（回车）</li><li><code>\\t</code>（水平制表符）</li><li><code>\\b</code>（退格）</li><li><code>\\f</code>（换页）</li><li><code>\\xnn</code>（十六进制，n 为 0-f）</li><li><code>\\\\</code>（反斜杠）</li><li><code>\\'</code>（单引号）</li><li><code>\\&quot;</code>（双引号）</li><li><code>\\unnnn</code>（Unicode 字符）</li><li><code>\\u{nnnnnn}</code>（Unicode 码点）</li></ul>"
+  },
+  "Expand alphabet range": {
+   "name": "展开字母范围",
+   "desc": "将字母范围字符串展开为该范围内的字符列表。<br><br>例如 <code>a-z</code> 变为 <code>abcdefghijklmnopqrstuvwxyz</code>。"
+  },
+  "File Tree": {
+   "name": "文件树",
+   "desc": "根据文件路径列表创建文件树（类似于 Linux 中的 tree 命令）"
+  },
+  "Filter": {
+   "name": "过滤",
+   "desc": "使用指定分隔符拆分输入，然后根据正则表达式过滤每个分支。"
+  },
+  "Find / Replace": {
+   "name": "查找 / 替换",
+   "desc": "将第一个字符串的所有出现替换为第二个字符串。<br><br>支持正则表达式（regex）、普通字符串和扩展字符串（支持 \\n、\\r、\\t、\\b、\\f 以及使用 \\x 记法的转义十六进制字节，例如 \\x00 表示空字节）。"
+  },
+  "From Case Insensitive Regex": {
+   "name": "从不区分大小写正则还原",
+   "desc": "将不区分大小写的正则字符串转换为区分大小写的正则字符串（不保证还原为正确的原始大小写），适用于当时没有 i 标志而现在有了，或者你需要它重新区分大小写的情况。<br><br>例如 <code>[mM][oO][zZ][iI][lL][lL][aA]/[0-9].[0-9] .*</code> 变为 <code>Mozilla/[0-9].[0-9] .*</code>"
+  },
+  "Fuzzy Match": {
+   "name": "模糊匹配",
+   "desc": "基于加权条件在输入中执行模糊搜索以查找模式。<br><br>例如搜索 <code>dpan</code> 会匹配 <code><b>D</b>on't <b>Pan</b>ic</code>"
+  },
+  "Get All Casings": {
+   "name": "获取所有大小写",
+   "desc": "输出字符串所有可能的大小写变体。"
+  },
+  "Hamming Distance": {
+   "name": "汉明距离",
+   "desc": "在信息论中，两个等长字符串之间的汉明距离是相应符号不同的位置数。换句话说，它衡量将一个字符串变为另一个字符串所需的最少替换次数，或可能将一个字符串变为另一个字符串的最少错误数。在更一般的语境中，汉明距离是衡量两个序列之间编辑距离的若干字符串度量之一。"
+  },
+  "Head": {
+   "name": "取前 n 行",
+   "desc": "类似于 UNIX 的 head 工具。<br>获取前 n 行。<br>为 n 输入负值可选择除最后 n 行之外的所有行。<br>可以更改分隔符，从而选择字段（例如逗号）而不是行。"
+  },
+  "Levenshtein Distance": {
+   "name": "Levenshtein 距离",
+   "desc": "Levenshtein 距离（又称编辑距离）是一种字符串度量，用于衡量两个字符串之间的差异，它统计将一个字符串变为另一个字符串所需的单字符操作（插入、删除和替换）次数。"
+  },
+  "Offset checker": {
+   "name": "偏移量检查",
+   "desc": "比较多个输入（由指定分隔符分隔），并高亮在所有样本中出现在同一位置的匹配字符。"
+  },
+  "Pad lines": {
+   "name": "填充行",
+   "desc": "在每行的开头或结尾添加指定数量的指定字符"
+  },
+  "Parse ObjectID timestamp": {
+   "name": "解析 ObjectID 时间戳",
+   "desc": "从 MongoDB/BSON ObjectID 十六进制字符串中解析时间戳。"
+  },
+  "Parse UNIX file permissions": {
+   "name": "解析 UNIX 权限",
+   "desc": "给定八进制或文本格式的 UNIX/Linux 文件权限字符串，此操作说明哪些用户组被授予哪些权限。<br><br>输入应为八进制（例如 <code>755</code>）或文本（例如 <code>drwxr-xr-x</code>）格式。"
+  },
+  "Parse colour code": {
+   "name": "解析颜色代码",
+   "desc": "将标准格式的颜色代码转换为其他标准格式，并显示颜色本身。<br><br><strong>输入示例</strong><ul><li><code>#d9edf7</code></li><li><code>rgba(217,237,247,1)</code></li><li><code>hsla(200,65%,91%,1)</code></li><li><code>cmyk(0.12, 0.04, 0.00, 0.03)</code></li></ul>"
+  },
+  "Regular expression": {
+   "name": "正则表达式",
+   "desc": "定义自己的正则表达式（regex）来搜索输入数据，可选地从预定义模式列表中选择。<br><br>支持扩展正则语法，包括「点匹配所有」标志、命名捕获组、完整的 Unicode 支持（包括 <code>\\p{}</code> 类别与文字系统以及星形平面码位）以及递归匹配。"
+  },
+  "Remove ANSI Escape Codes": {
+   "name": "去除 ANSI 转义码",
+   "desc": "去除 ANSI 转义码。"
+  },
+  "Remove line numbers": {
+   "name": "去除行号",
+   "desc": "如果可以轻易检测到行号，则从输出中去除行号。"
+  },
+  "Remove null bytes": {
+   "name": "去除空字节",
+   "desc": "从输入中移除所有空字节（<code>0x00</code>）。"
+  },
+  "Remove whitespace": {
+   "name": "去除空白",
+   "desc": "可选择性地从输入数据中移除所有空格、回车、换行、制表符和换页符。<br><br>此操作还支持移除句点，句点在 ASCII 输出中有时用于表示不可打印字节。"
+  },
+  "Reverse": {
+   "name": "反转",
+   "desc": "反转输入字符串。"
+  },
+  "Show on map": {
+   "name": "在地图上显示",
+   "desc": "在可缩放地图上显示坐标。<br><br>坐标在显示到地图之前会先转换为十进制度。<br><br>支持的格式：<ul><li>度分秒（DMS）</li><li>度十进制分（DDM）</li><li>十进制度（DD）</li><li>Geohash</li><li>军用网格参考系统（MGRS）</li><li>英国国家网格（OSNG）</li><li>通用横轴墨卡托（UTM）</li></ul><br>此操作无法离线工作。"
+  },
+  "Shuffle": {
+   "name": "随机打乱",
+   "desc": "随机重排输入元素。"
+  },
+  "Sleep": {
+   "name": "休眠",
+   "desc": "Sleep 使配方在继续执行前等待指定的毫秒数。"
+  },
+  "Sort": {
+   "name": "排序",
+   "desc": "按字母顺序对以指定分隔符分隔的字符串排序。<br><br>IP 地址选项仅支持 IPv4。"
+  },
+  "Split": {
+   "name": "分割",
+   "desc": "围绕给定分隔符将字符串拆分为多个部分。"
+  },
+  "Swap case": {
+   "name": "交换大小写",
+   "desc": "将大写字母转为小写，将小写字母转为大写。"
+  },
+  "Tail": {
+   "name": "取后 n 行",
+   "desc": "类似于 UNIX 的 tail 工具。<br>获取最后 n 行。<br>可选地为 n 输入负值，以选择第 n 行之后的所有行。<br>可以更改分隔符，从而选择字段（例如逗号）而不是行。"
+  },
+  "Take bytes": {
+   "name": "提取字节",
+   "desc": "从数据中取出指定字节数的片段。允许负值。"
+  },
+  "Take nth bytes": {
+   "name": "提取第 n 个字节",
+   "desc": "从给定字节开始，每隔 n 个字节取出一个字节。"
+  },
+  "To Case Insensitive Regex": {
+   "name": "转为不区分大小写正则",
+   "desc": "将区分大小写的正则字符串转换为不区分大小写的正则字符串，以防你无法使用 i 标志。<br><br>例如 <code>Mozilla/[0-9].[0-9] .*</code> 变为 <code>[mM][oO][zZ][iI][lL][lL][aA]/[0-9].[0-9] .*</code>"
+  },
+  "To Lower case": {
+   "name": "转为小写",
+   "desc": "将输入中的每个字符转换为小写。"
+  },
+  "To Table": {
+   "name": "转为表格",
+   "desc": "数据可以按不同字符拆分，并渲染为 HTML、ASCII 或 Markdown 表格，可带头部行。<br><br>默认支持 CSV（逗号分隔值）文件格式。将单元格分隔符参数改为 <code>\\t</code> 可支持 TSV（制表符分隔值），或改为 <code>|</code> 支持 PSV（竖线分隔值）。<br><br>可以输入任意多个分隔符。每个字符都会被视为一个可能的分隔符。"
+  },
+  "To Upper case": {
+   "name": "转为大写",
+   "desc": "将输入字符串转换为大写，可选地仅限每个单词、句子或段落的首个字符。"
+  },
+  "Unescape string": {
+   "name": "反转义字符串",
+   "desc": "反转义字符串中已被转义的字符。例如 <code>Don\\'t stop me now</code> 变为 <code>Don't stop me now</code>。<br><br>支持以下转义序列：<ul><li><code>\\n</code>（换行/新行）</li><li><code>\\r</code>（回车）</li><li><code>\\t</code>（水平制表符）</li><li><code>\\b</code>（退格）</li><li><code>\\f</code>（换页）</li><li><code>\\nnn</code>（八进制，n 为 0-7）</li><li><code>\\xnn</code>（十六进制，n 为 0-f）</li><li><code>\\\\</code>（反斜杠）</li><li><code>\\'</code>（单引号）</li><li><code>\\&quot;</code>（双引号）</li><li><code>\\unnnn</code>（Unicode 字符）</li><li><code>\\u{nnnnnn}</code>（Unicode 码点）</li></ul>"
+  },
+  "Unique": {
+   "name": "去重",
+   "desc": "从输入中移除重复的字符串。"
+  },
+  "Wrap": {
+   "name": "折行",
+   "desc": "将输入文本按每行指定字符数折行。"
+  },
+  "DateTime Delta": {
+   "name": "日期时间增量",
+   "desc": "给定输入的 DateTime 值以及相对该值的时差（delta），计算新的 DateTime 值。"
+  },
+  "Extract dates": {
+   "name": "提取日期",
+   "desc": "提取以下格式的日期<ul><li><code>yyyy-mm-dd</code></li><li><code>dd/mm/yyyy</code></li><li><code>mm/dd/yyyy</code></li></ul>分隔符可以是 /、-、. 或空格"
+  },
+  "From UNIX Timestamp": {
+   "name": "UNIX 时间戳转日期",
+   "desc": "将 UNIX 时间戳转换为日期时间字符串。<br><br>例如 <code>978346800</code> 变为 <code>Mon 1 January 2001 11:00:00 UTC</code><br><br>UNIX 时间戳是一个 32 位数值，表示自 1970 年 1 月 1 日 UTC（UNIX 纪元）以来的秒数。"
+  },
+  "Get Time": {
+   "name": "获取时间",
+   "desc": "生成一个时间戳，显示自 UNIX 纪元（1970-01-01 00:00:00 UTC）以来经过的时间。使用 W3C 高精度时间 API。"
+  },
+  "Parse DateTime": {
+   "name": "解析日期时间",
+   "desc": "按你指定的格式解析日期时间字符串，并以所选时区显示以下信息：<ul><li>日期</li><li>时间</li><li>时段（AM/PM）</li><li>时区</li><li>UTC 偏移</li><li>夏令时</li><li>闰年</li><li>本月天数</li><li>一年中的第几天</li><li>周数</li><li>季度</li></ul>如需查看格式字符串示例，可无输入运行。"
+  },
+  "To UNIX Timestamp": {
+   "name": "日期转 UNIX 时间戳",
+   "desc": "按 UTC 解析日期时间字符串并返回对应的 UNIX 时间戳。<br><br>例如 <code>Mon 1 January 2001 11:00:00</code> 变为 <code>978346800</code><br><br>UNIX 时间戳是一个 32 位数值，表示自 1970 年 1 月 1 日 UTC（UNIX 纪元）以来的秒数。"
+  },
+  "Translate DateTime Format": {
+   "name": "转换日期时间格式",
+   "desc": "按一种格式解析日期时间字符串，并以另一种格式重新写出。<br><br>无输入运行可查看相关的格式字符串示例。"
+  },
+  "UNIX Timestamp to Windows Filetime": {
+   "name": "UNIX 时间戳转 Filetime",
+   "desc": "将 UNIX 时间戳转换为 Windows Filetime 值。<br><br>Windows Filetime 是一个 64 位数值，表示自 1601 年 1 月 1 日 UTC 以来的 100 纳秒间隔数。<br><br>UNIX 时间戳是一个 32 位数值，表示自 1970 年 1 月 1 日 UTC（UNIX 纪元）以来的秒数。<br><br>此操作还支持以毫秒、微秒和纳秒为单位的 UNIX 时间戳。"
+  },
+  "Windows Filetime to UNIX Timestamp": {
+   "name": "Filetime 转 UNIX 时间戳",
+   "desc": "将 Windows Filetime 值转换为 UNIX 时间戳。<br><br>Windows Filetime 是一个 64 位数值，表示自 1601 年 1 月 1 日 UTC 以来的 100 纳秒间隔数。<br><br>UNIX 时间戳是一个 32 位数值，表示自 1970 年 1 月 1 日 UTC（UNIX 纪元）以来的秒数。<br><br>此操作还支持以毫秒、微秒和纳秒为单位的 UNIX 时间戳。"
+  },
+  "CSS selector": {
+   "name": "CSS 选择器",
+   "desc": "使用 CSS 选择器从 HTML 文档中提取信息"
+  },
+  "Extract Audio Metadata": {
+   "name": "提取音频元数据",
+   "desc": "从 MP3（ID3v2/ID3v1/GEOB）、WAV/BWF/BW64（INFO/bext/iXML/axml）、FLAC（Vorbis Comment/Picture）、OGG（Vorbis/OpusTags）、AAC（ADTS）、AC3（Dolby Digital）、WMA（ASF）中提取常见音频元数据，并尽力扫描 MP4/M4A 与 AIFF。输出规范化 JSON。"
+  },
+  "Extract EXIF": {
+   "name": "提取 EXIF",
+   "desc": "从图像中提取 EXIF 数据。\n<br><br>\nEXIF 数据是嵌入在图像（JPEG、JPG、TIFF）和音频文件中的元数据。\n<br><br>\n照片中的 EXIF 数据通常包含关于图像文件本身以及用于创建它的设备的信息。"
+  },
+  "Extract Files": {
+   "name": "提取文件",
+   "desc": "执行文件雕复，尝试从输入中提取文件。<br><br>此操作目前能够雕复出以下格式：\n            <ul>\n                <li>\n                JPG,JPEG,JPE,THM,MPO</li><li>GIF</li><li>PNG</li><li>WEBP</li><li>BMP</li><li>ICO</li><li>TGA</li><li>FLV</li><li>WAV</li><li>MP3</li><li>PDF</li><li>RTF</li><li>DOCX,XLSX,PPTX</li><li>EPUB</li><li>EXE,DLL,DRV,VXD,SYS,OCX,VBX,COM,FON,SCR</li><li>ELF,BIN,AXF,O,PRX,SO</li><li>DYLIB</li><li>ZIP</li><li>TAR</li><li>GZ</li><li>BZ2</li><li>ZLIB</li><li>XZ</li><li>JAR</li><li>LZOP,LZO</li><li>DEB</li><li>SQLITE</li><li>EVT</li><li>EVTX</li><li>DMP</li><li>PF</li><li>PLIST</li><li>KEYCHAIN</li><li>LNK\n                </li>\n            </ul>最小文件大小可用于过滤掉较小的误报。"
+  },
+  "Extract ID3": {
+   "name": "提取 ID3",
+   "desc": "此操作从 MP3 文件中提取 ID3 元数据。<br><br>ID3 是一种元数据容器，最常与 MP3 音频文件格式配合使用。它允许将标题、艺术家、专辑、曲目编号以及关于文件的其他信息存储在文件自身之中。"
+  },
+  "Extract IP addresses": {
+   "name": "提取 IP 地址",
+   "desc": "提取所有 IPv4 和 IPv6 地址。<br><br>警告：给定字符串 <code>1.2.3.4.5.6.7.8</code>，会匹配出 <code>1.2.3.4 and 5.6.7.8</code>，因此务必核对原始输入！"
+  },
+  "Extract MAC addresses": {
+   "name": "提取 MAC 地址",
+   "desc": "从输入中提取所有媒体访问控制（MAC）地址。"
+  },
+  "Extract URLs": {
+   "name": "提取 URL",
+   "desc": "从输入中提取统一资源定位符（URL）。必须包含协议（http、ftp 等），否则误报会过多。"
+  },
+  "Extract domains": {
+   "name": "提取域名",
+   "desc": "提取完全限定域名。<br>注意这不包含路径。要查找完整 URL，请使用 <strong>提取 URL</strong>。"
+  },
+  "Extract email addresses": {
+   "name": "提取邮箱地址",
+   "desc": "从输入中提取所有邮箱地址。"
+  },
+  "Extract file paths": {
+   "name": "提取文件路径",
+   "desc": "提取任何看起来像 Windows 或 UNIX 文件路径的内容。<br><br>注意，如果选择 UNIX，很可能会出现大量误报。"
+  },
+  "Extract hashes": {
+   "name": "提取哈希",
+   "desc": "根据哈希字符长度提取可能的哈希"
+  },
+  "JPath expression": {
+   "name": "JPath 表达式",
+   "desc": "使用 JPath 查询从 JSON 对象中提取信息。"
+  },
+  "Jsonata Query": {
+   "name": "Jsonata 查询",
+   "desc": "使用 jsonata 查询来查询和转换 JSON 数据。"
+  },
+  "RAKE": {
+   "name": "RAKE",
+   "desc": "快速关键词提取（RAKE）\n<br><br>\nRAKE 是自然语言处理中一种与领域无关的关键词提取算法。\n<br><br>\n停用词表来自 NLTK Python 包"
+  },
+  "Strings": {
+   "name": "提取字符串",
+   "desc": "从输入中提取所有字符串。"
+  },
+  "Template": {
+   "name": "模板",
+   "desc": "使用 Handlebars/Mustache 以 JSON 输入替换变量来渲染模板。为防止 XSS，模板只会渲染为纯文本。"
+  },
+  "XPath expression": {
+   "name": "XPath 表达式",
+   "desc": "使用 XPath 查询从 XML 文档中提取信息"
+  },
+  "Bzip2 Compress": {
+   "name": "Bzip2 压缩",
+   "desc": "Bzip2 是由 Julian Seward（以 GHC 闻名）开发的压缩库，使用 Burrows-Wheeler 算法。它仅支持压缩单个文件，压缩速度较慢，但比 Deflate（.gz 与 .zip）更有效。"
+  },
+  "Bzip2 Decompress": {
+   "name": "Bzip2 解压",
+   "desc": "使用 Bzip2 算法解压数据。"
+  },
+  "Gunzip": {
+   "name": "Gunzip 解压",
+   "desc": "解压使用带 gzip 头的 deflate 算法压缩的数据。"
+  },
+  "Gzip": {
+   "name": "Gzip 压缩",
+   "desc": "使用带 gzip 头的 deflate 算法压缩数据。"
+  },
+  "LZ4 Compress": {
+   "name": "LZ4 压缩",
+   "desc": "LZ4 是一种无损数据压缩算法，专注于压缩与解压速度。它属于面向字节的 LZ77 系列压缩方案。"
+  },
+  "LZ4 Decompress": {
+   "name": "LZ4 解压",
+   "desc": "LZ4 是一种无损数据压缩算法，专注于压缩与解压速度。它属于面向字节的 LZ77 系列压缩方案。"
+  },
+  "LZMA Compress": {
+   "name": "LZMA 压缩",
+   "desc": "使用 Lempel–Ziv–Markov 链算法压缩数据。压缩模式决定压缩的速度和效果：1 最快且效果较差，9 最慢且效果最好"
+  },
+  "LZMA Decompress": {
+   "name": "LZMA 解压",
+   "desc": "使用 Lempel-Ziv-Markov 链算法解压数据。"
+  },
+  "LZNT1 Decompress": {
+   "name": "LZNT1 解压",
+   "desc": "使用 LZNT1 算法解压数据。<br><br>类似于 Windows API <code>RtlDecompressBuffer</code>。"
+  },
+  "LZString Compress": {
+   "name": "LZString 压缩",
+   "desc": "使用 lz-string 压缩输入。"
+  },
+  "LZString Decompress": {
+   "name": "LZString 解压",
+   "desc": "解压使用 lz-string 压缩的数据。"
+  },
+  "Raw Deflate": {
+   "name": "Raw Deflate 压缩",
+   "desc": "使用不带头的 deflate 算法压缩数据。"
+  },
+  "Raw Inflate": {
+   "name": "Raw Inflate 解压",
+   "desc": "解压使用不带头的 deflate 算法压缩的数据。"
+  },
+  "Tar": {
+   "name": "Tar 打包",
+   "desc": "将输入打包成 tar 包。<br><br>目前不支持多个文件。"
+  },
+  "Untar": {
+   "name": "Tar 解包",
+   "desc": "解包 tar 包并按文件分别显示。"
+  },
+  "Unzip": {
+   "name": "ZIP 解压",
+   "desc": "使用 PKZIP 算法解压数据并按文件分别显示，支持密码。"
+  },
+  "XPRESS Decompress": {
+   "name": "XPRESS 解压",
+   "desc": "使用 XPRESS 纯 LZ77 算法（MS-XCA 第 2.1 节）解压数据。<br><br>类似于使用 <code>COMPRESSION_FORMAT_XPRESS</code> 的 Windows API <code>RtlDecompressBuffer</code>。"
+  },
+  "XPRESS LZ77+Huffman Decompress": {
+   "name": "XPRESS LZ77+Huffman 解压",
+   "desc": "使用 XPRESS LZ77+Huffman 算法（MS-XCA 第 2.2 节）解压数据。<br><br>未压缩大小必须事先已知，它来自 WOF 块表或 WIM 头，因此作为参数传入。"
+  },
+  "Zip": {
+   "name": "ZIP 压缩",
+   "desc": "使用 PKZIP 算法以给定文件名压缩数据。<br><br>目前不支持多个文件。"
+  },
+  "Zlib Deflate": {
+   "name": "Zlib Deflate 压缩",
+   "desc": "使用添加 zlib 头的 deflate 算法压缩数据。"
+  },
+  "Zlib Inflate": {
+   "name": "Zlib Inflate 解压",
+   "desc": "解压使用带 zlib 头的 deflate 算法压缩的数据。"
+  },
+  "Adler-32 Checksum": {
+   "name": "Adler-32 校验和",
+   "desc": "Adler-32 是一种校验和算法，由 Mark Adler 于 1995 年发明，是 Fletcher 校验和的变体。与相同长度的循环冗余校验相比，它以可靠性换取速度（更倾向于后者）。<br><br>Adler-32 比 Fletcher-16 更可靠，比 Fletcher-32 稍差。"
+  },
+  "Analyse hash": {
+   "name": "分析哈希",
+   "desc": "尝试确定给定哈希的信息，并根据其长度推测可能用于生成它的算法。"
+  },
+  "Argon2": {
+   "name": "Argon2",
+   "desc": "Argon2 是一种密钥派生函数，于 2015 年 7 月被选为密码哈希竞赛的获胜者。它由卢森堡大学的 Alex Biryukov、Daniel Dinu 和 Dmitry Khovratovich 设计。<br><br>在输入中输入密码以生成其哈希。"
+  },
+  "Argon2 compare": {
+   "name": "Argon2 比对",
+   "desc": "测试输入是否与给定的 Argon2 哈希匹配。要测试多个可能的密码，请使用「分叉」操作。"
+  },
+  "Ascon Hash": {
+   "name": "Ascon 哈希",
+   "desc": "Ascon-Hash256 生成固定的 256 位（32 字节）密码学哈希，符合 NIST SP 800-232 标准。Ascon 是一族轻量级认证加密与哈希算法，专为 IoT 传感器和嵌入式系统等受限设备设计。<br><br>经过多年竞赛后，该算法于 2023 年被 NIST 选为轻量级密码学的新标准。"
+  },
+  "Ascon MAC": {
+   "name": "Ascon MAC",
+   "desc": "Ascon-Mac 生成 128 位（16 字节）的消息认证码，属于 NIST 在 SP 800-232 中标准化的 Ascon 系列。它使用秘密密钥为消息提供认证，确保数据完整性与真实性。<br><br>Ascon 专为 IoT 传感器和嵌入式系统等受限设备上的轻量级密码学设计。"
+  },
+  "BLAKE2b": {
+   "name": "BLAKE2b",
+   "desc": "对输入执行 BLAKE2b 哈希。<br><br>BLAKE2b 是 BLAKE 密码学哈希函数的一个变体，针对 64 位平台优化，可生成 1 到 64 字节之间任意长度的摘要。<br><br>支持使用可选密钥。"
+  },
+  "BLAKE2s": {
+   "name": "BLAKE2s",
+   "desc": "对输入执行 BLAKE2s 哈希。<br><br>BLAKE2s 是 BLAKE 密码学哈希函数的一个变体，针对 8 位至 32 位平台优化，可生成 1 到 32 字节之间任意长度的摘要。<br><br>支持使用可选密钥。"
+  },
+  "BLAKE3": {
+   "name": "BLAKE3",
+   "desc": "使用 BLAKE3（UTF-8 编码）对输入进行哈希，可使用密钥（同样为 UTF-8），并以十六进制格式输出结果。"
+  },
+  "Bcrypt compare": {
+   "name": "Bcrypt 比对",
+   "desc": "测试输入是否与给定的 bcrypt 哈希匹配。要测试多个可能的密码，请使用「分叉」操作。"
+  },
+  "Bcrypt parse": {
+   "name": "Bcrypt 解析",
+   "desc": "解析 bcrypt 哈希以确定所用的轮数、盐和密码哈希。"
+  },
+  "CMAC": {
+   "name": "CMAC",
+   "desc": "CMAC 是一种基于分组密码的消息认证码算法。<br><br>RFC4493 定义了 AES-CMAC，使用 128 位密钥的 AES 加密。<br>NIST SP 800-38B 建议将 AES 用于其他密钥长度以及 Triple DES。"
+  },
+  "CRC Checksum": {
+   "name": "CRC 校验和",
+   "desc": "循环冗余校验（<b>CRC</b>）是一种错误检测码，常用于数字网络和存储设备中检测原始数据的意外变化。"
+  },
+  "CTPH": {
+   "name": "CTPH",
+   "desc": "上下文触发分段哈希（Context Triggered Piecewise Hashing），也称为模糊哈希，可以匹配具有同源性的输入。这类输入在同一顺序上具有相同的字节序列，尽管这些序列之间的字节在内容和长度上可能不同。<br><br>CTPH 最初基于 Andrew Tridgell 博士的工作以及一个名为 SpamSum 的垃圾邮件检测器。该方法由 Jesse Kornblum 改编，并于 2006 年在 DFRWS 会议上发表为论文《Identifying Almost Identical Files Using Context Triggered Piecewise Hashing》。"
+  },
+  "Compare CTPH hashes": {
+   "name": "比对 CTPH 哈希",
+   "desc": "比较两个上下文触发分段哈希（CTPH）模糊哈希，以 0 到 100 的标度确定它们之间的相似度。"
+  },
+  "Compare SSDEEP hashes": {
+   "name": "比对 SSDEEP 哈希",
+   "desc": "比较两个 SSDEEP 模糊哈希，以 0 到 100 的标度确定它们之间的相似度。"
+  },
+  "Fletcher-16 Checksum": {
+   "name": "Fletcher-16 校验和",
+   "desc": "Fletcher 校验和是一种计算位置相关校验和的算法，由 John Gould Fletcher 于 20 世纪 70 年代末在劳伦斯利弗莫尔实验室设计。<br><br>Fletcher 校验和的目标是提供接近循环冗余校验的错误检测能力，同时具有求和类技术更低的计算开销。"
+  },
+  "Fletcher-32 Checksum": {
+   "name": "Fletcher-32 校验和",
+   "desc": "Fletcher 校验和是一种计算与位置相关的校验和的算法，由 John Gould Fletcher 于 1970 年代末在劳伦斯利弗莫尔实验室提出。<br><br>Fletcher 校验和的目标是在差错检测能力上接近循环冗余校验（CRC），同时保持求和类方法较低的运算开销。"
+  },
+  "Fletcher-64 Checksum": {
+   "name": "Fletcher-64 校验和",
+   "desc": "Fletcher 校验和是一种计算与位置相关的校验和的算法，由 John Gould Fletcher 于 1970 年代末在劳伦斯利弗莫尔实验室提出。<br><br>Fletcher 校验和的目标是在差错检测能力上接近循环冗余校验（CRC），同时保持求和类方法较低的运算开销。"
+  },
+  "Fletcher-8 Checksum": {
+   "name": "Fletcher-8 校验和",
+   "desc": "Fletcher 校验和是一种计算与位置相关的校验和的算法，由 John Gould Fletcher 于 1970 年代末在劳伦斯利弗莫尔实验室提出。<br><br>Fletcher 校验和的目标是在差错检测能力上接近循环冗余校验（CRC），同时保持求和类方法较低的运算开销。"
+  },
+  "GOST Hash": {
+   "name": "GOST 哈希",
+   "desc": "GOST 哈希函数定义于标准 GOST R 34.11-94 与 GOST 34.311-95 中，是一种 256 位密码学哈希函数。它最初定义于俄罗斯国家标准 GOST R 34.11-94 <i>Information Technology – Cryptographic Information Security – Hash Function</i>。独联体其他成员国采用的等效标准为 GOST 34.311-95。<br><br>切勿将此函数与另一种 Streebog 哈希函数混淆，后者定义于标准 GOST R 34.11-2012 的新修订版中。<br><br>GOST 哈希函数基于 GOST 分组密码。"
+  },
+  "Generate all checksums": {
+   "name": "生成全部校验和",
+   "desc": "为输入生成所有可用的校验和。"
+  },
+  "Generate all hashes": {
+   "name": "生成全部哈希",
+   "desc": "为输入生成所有可用的哈希与校验和。"
+  },
+  "HAS-160": {
+   "name": "HAS-160",
+   "desc": "HAS-160 是一种为韩国的 KCDSA 数字签名算法设计的密码学哈希函数。它由 SHA-1 派生而来，并做了若干旨在提升其安全性的改动。它产生 160 位输出。<br><br>HAS-160 的用法与 SHA-1 相同。它首先将输入划分为每块 512 位，并对最后一块进行填充。摘要函数依次处理各输入块，更新中间哈希值。<br><br>该消息摘要算法默认由 80 轮组成。"
+  },
+  "HMAC": {
+   "name": "HMAC",
+   "desc": "基于密钥的哈希消息认证码（HMAC）是一种使用密码学哈希函数进行消息认证的机制。"
+  },
+  "Keccak": {
+   "name": "Keccak",
+   "desc": "Keccak 哈希算法由 Guido Bertoni、Joan Daemen、Michaël Peeters 和 Gilles Van Assche 在 RadioGatún 的基础上设计。它被选为 SHA-3 设计竞赛的获胜者。<br><br>本版本的算法为 Keccak[c=2d]，与 SHA-3 规范有所不同。"
+  },
+  "LM Hash": {
+   "name": "LM 哈希",
+   "desc": "LM 哈希，即 LAN Manager 哈希，是旧版 Microsoft 操作系统上存储密码的一种已废弃方式。它尤其脆弱，在现代硬件上使用彩虹表可在数秒内破解。"
+  },
+  "Luhn Checksum": {
+   "name": "Luhn 校验和",
+   "desc": "使用英文字母表的 Luhn mod N 算法。Luhn mod N 算法是 Luhn 算法（又称 mod 10 算法）的扩展，使其能够处理任意偶数进制下的数值序列。当需要对由字母、字母与数字的组合或任意 N 个字符（N 可被 2 整除）组成的标识串进行校验位验证时，这很有用。"
+  },
+  "MD2": {
+   "name": "MD2",
+   "desc": "MD2（Message-Digest 2）算法是 Ronald Rivest 于 1989 年开发的密码学哈希函数。该算法针对 8 位计算机进行了优化。<br><br>尽管 MD2 已不再被视为安全，但即使到 2014 年，它仍作为使用 MD2 与 RSA 生成的证书的一部分用于公钥基础设施中。该消息摘要算法默认由 18 轮组成。"
+  },
+  "MD4": {
+   "name": "MD4",
+   "desc": "MD4（Message-Digest 4）算法是 Ronald Rivest 于 1990 年开发的密码学哈希函数。摘要长度为 128 位。该算法影响了后来的设计，如 MD5、SHA-1 和 RIPEMD 算法。<br><br>MD4 的安全性已严重受损。"
+  },
+  "MD5": {
+   "name": "MD5",
+   "desc": "MD5（Message-Digest 5）是一种广泛使用的哈希函数。它已被用于多种安全应用，也常用于校验文件的完整性。<br><br>然而，MD5 不抗碰撞，因此不适合用于 SSL/TLS 证书或数字签名等依赖该特性的应用。"
+  },
+  "MD6": {
+   "name": "MD6",
+   "desc": "MD6（Message-Digest 6）算法是一种密码学哈希函数。它采用类似 Merkle 树的结构，使得对于非常长的输入也能进行大规模的哈希并行计算。"
+  },
+  "MurmurHash3": {
+   "name": "MurmurHash3",
+   "desc": "为字符串输入和可选的种子输入生成 MurmurHash v3。"
+  },
+  "NT Hash": {
+   "name": "NT 哈希",
+   "desc": "NT 哈希，有时称为 NTLM 哈希，是 Windows 系统上存储密码的一种方式。它对以 UTF-16LE 编码的输入运行 MD4。NTLM 哈希被认为很弱，因为使用现代硬件可以非常容易地暴力破解。"
+  },
+  "Parity Bit": {
+   "name": "奇偶校验位",
+   "desc": "奇偶校验位（校验位）是最简单的错误检测形式。它是添加到比特串中的一个位，表示该二进制串中 1 的个数是偶数还是奇数。<br><br>如果指定了分隔符，则会针对输入数据的每个「块」分别计算奇偶校验位，这些块由在分隔符字符每次出现处切分输入而得到。"
+  },
+  "RIPEMD": {
+   "name": "RIPEMD",
+   "desc": "RIPEMD（RACE Integrity Primitives Evaluation Message Digest）是一族密码学哈希函数，由 Hans Dobbertin、Antoon Bosselaers 和 Bart Preneel 在比利时鲁汶的鲁汶天主教大学 COSIC 研究组开发，并于 1996 年首次发表。<br><br>RIPEMD 基于 MD4 中所用的设计原则，性能与更流行的 SHA-1 相近。<br><br>"
+  },
+  "SHA0": {
+   "name": "SHA0",
+   "desc": "SHA-0 是对 1993 年以「SHA」之名发布的 160 位哈希函数原始版本的事后称呼。由于一个未公开的「重大缺陷」，它在发布后不久即被撤回，并由稍作修订的 SHA-1 取代。该消息摘要算法默认由 80 轮组成。"
+  },
+  "SHA1": {
+   "name": "SHA1",
+   "desc": "SHA（Secure Hash Algorithm）哈希函数由 NSA 设计。SHA-1 是现有 SHA 系列哈希函数中最为成熟的一种，被用于多种安全应用与协议。<br><br>然而，随着新攻击的发现与改进，SHA-1 的抗碰撞性一直在减弱。该消息摘要算法默认由 80 轮组成。"
+  },
+  "SHA2": {
+   "name": "SHA2",
+   "desc": "SHA-2（Secure Hash Algorithm 2）哈希函数由 NSA 设计。SHA-2 相较其前身 SHA-1 有重大改变。SHA-2 家族由摘要（哈希值）为 224、256、384 或 512 位的哈希函数组成：SHA224、SHA256、SHA384、SHA512。<br><br><ul><li>SHA-512 以 64 位字为单位运算。</li><li>SHA-256 以 32 位字为单位运算。</li><li>SHA-384 与 SHA-512 大体相同，但被截断为 384 位。</li><li>SHA-224 与 SHA-256 大体相同，但被截断为 224 位。</li><li>SHA-512/224 与 SHA-512/256 是 SHA-512 的截断版本，但其初始值按 Federal Information Processing Standards (FIPS) PUB 180-4 中描述的方法生成。</li></ul> SHA256 各变体的消息摘要算法默认由 64 轮组成，SHA512 各变体默认则为 160 轮。"
+  },
+  "SHA3": {
+   "name": "SHA3",
+   "desc": "SHA-3（Secure Hash Algorithm 3）哈希函数由 NIST 于 2015 年 8 月 5 日发布。虽然同属一个标准系列，但 SHA-3 的内部结构与 SHA-1、SHA-2 类似 MD5 的结构大不相同。<br><br>SHA-3 是更广泛的密码学原语家族 Keccak 的一个子集，该家族由 Guido Bertoni、Joan Daemen、Michaël Peeters 和 Gilles Van Assche 在 RadioGatún 的基础上设计。"
+  },
+  "SM3": {
+   "name": "SM3",
+   "desc": "SM3 是中国国家标准中使用的密码学哈希函数。SM3 主要用于数字签名、消息认证码和伪随机数发生器。该消息摘要算法默认由 64 轮组成，长度为 256 位。"
+  },
+  "SSDEEP": {
+   "name": "SSDEEP",
+   "desc": "SSDEEP 是一个计算上下文触发分段哈希（CTPH）的程序。CTPH 又称模糊哈希，它能匹配具有同源性的输入。这类输入含有按相同顺序排列的相同字节序列，尽管这些序列之间的字节在内容和长度上可能都有所不同。<br><br>SSDEEP 哈希如今被广泛用于简单的识别用途（例如 VirusTotal 中的「Basic Properties」部分）。尽管已有「更好」的模糊哈希，SSDEEP 凭借其速度与事实标准地位，仍是主要选择之一。<br><br>本操作与 CTPH 操作在本质上相同，但两者的输出格式不同。"
+  },
+  "Shake": {
+   "name": "Shake",
+   "desc": "Shake 是 SHA-3 哈希算法的可扩展输出函数（XOF），属于 Keccak 家族，允许可变的输出长度/大小。"
+  },
+  "Snefru": {
+   "name": "Snefru",
+   "desc": "Snefru 是 Ralph Merkle 于 1990 年在 Xerox PARC 工作期间发明的密码学哈希函数。该函数支持 128 位和 256 位输出。它得名于埃及法老 Sneferu，延续了 Khufu 与 Khafre 分组密码的命名传统。<br><br>Eli Biham 与 Adi Shamir 用差分密码分析找到了哈希碰撞，表明 Snefru 的原始设计并不安全。此后该设计经过修改，将算法主通道的迭代次数从两次增加到八次。"
+  },
+  "Streebog": {
+   "name": "Streebog",
+   "desc": "Streebog 是俄罗斯国家标准 GOST R 34.11-2012 <i>Information Technology – Cryptographic Information Security – Hash Function</i> 中定义的密码学哈希函数。它用于替代旧标准 GOST R 34.11-94 中已过时的 GOST 哈希函数，并作为对美国国家标准与技术研究院（NIST）SHA-3 竞赛的非对称式回应而创建。"
+  },
+  "TCP/IP Checksum": {
+   "name": "TCP/IP 校验和",
+   "desc": "根据原始字节输入，计算 TCP（传输控制协议）或 IP（网际协议）头部的校验和。"
+  },
+  "Whirlpool": {
+   "name": "Whirlpool",
+   "desc": "Whirlpool 是由 Vincent Rijmen（AES 的共同设计者）和 Paulo S. L. M. Barreto 设计的密码学哈希函数，两人于 2000 年首次对其进行了描述。<br><br>它存在若干变体：<ul><li>Whirlpool-0 是 2000 年发布的原始版本。</li><li>Whirlpool-T 是 2001 年发布的第一次修订，改进了 s-box 的生成。</li><li>Whirlpool 是最新修订版，于 2003 年发布，修复了扩散矩阵中的一个缺陷。</li></ul>"
+  },
+  "XOR Checksum": {
+   "name": "XOR 校验和",
+   "desc": "XOR 校验和将输入切分为可配置大小的块，并对这些块执行 XOR 运算。"
+  },
+  "BSON deserialise": {
+   "name": "BSON 反序列化",
+   "desc": "BSON 是一种计算机数据交换格式，主要用作 MongoDB 数据库中的数据存储与网络传输格式。它是一种二进制形式，用于表示简单的数据结构、关联数组（在 MongoDB 中称为对象或文档）以及 MongoDB 特别关注的各种数据类型。名称「BSON」源于 JSON 一词，代表「Binary JSON」。<br><br>输入数据应为原始字节格式。"
+  },
+  "BSON serialise": {
+   "name": "BSON 序列化",
+   "desc": "BSON 是一种计算机数据交换格式，主要用作 MongoDB 数据库中的数据存储与网络传输格式。它是一种二进制形式，用于表示简单的数据结构、关联数组（在 MongoDB 中称为对象或文档）以及 MongoDB 特别关注的各种数据类型。名称「BSON」源于 JSON 一词，代表「Binary JSON」。<br><br>输入数据应为有效的 JSON。"
+  },
+  "CSS Beautify": {
+   "name": "CSS 美化",
+   "desc": "缩进并美化层叠样式表（CSS）代码。"
+  },
+  "CSS Minify": {
+   "name": "CSS 压缩",
+   "desc": "压缩层叠样式表（CSS）代码。"
+  },
+  "Generic Code Beautify": {
+   "name": "通用代码美化",
+   "desc": "尝试美化打印 C 风格语言，如 C、C++、C#、Java、PHP、JavaScript 等。<br><br>这不会做得完美，生成的代码可能已无法运行。本操作纯粹是为了让混淆或压缩过的代码更易阅读与理解。<br><br>以下情况无法正确处理：<ul><li>For 循环格式化</li><li>Do-While 循环格式化</li><li>Switch/Case 缩进</li><li>某些位移运算符</li></ul>"
+  },
+  "JSON Beautify": {
+   "name": "JSON 美化",
+   "desc": "缩进并美化打印 JavaScript 对象表示法（JSON）代码。<br><br>标签：JSON 查看器、美化、语法高亮"
+  },
+  "JSON Minify": {
+   "name": "JSON 压缩",
+   "desc": "压缩 JavaScript 对象表示法（JSON）代码。"
+  },
+  "JavaScript Beautify": {
+   "name": "JavaScript 美化",
+   "desc": "解析并美化打印有效的 JavaScript 代码。也可用于 JavaScript 对象表示法（JSON）。"
+  },
+  "JavaScript Minify": {
+   "name": "JavaScript 压缩",
+   "desc": "压缩 JavaScript 代码。"
+  },
+  "JavaScript Parser": {
+   "name": "JavaScript 解析器",
+   "desc": "为有效的 JavaScript 代码返回抽象语法树。"
+  },
+  "Jq": {
+   "name": "jq",
+   "desc": "jq 是一个轻量而灵活的命令行 JSON 处理器。"
+  },
+  "Microsoft Script Decoder": {
+   "name": "Microsoft 脚本解码",
+   "desc": "解码使用 Microsoft 自定义编码方式编码的 Microsoft Encoded Script 文件。这些通常是经过编码并以 '.vbe' 扩展名重命名的 VBS（Visual Basic Script）文件，或以 '.jse' 扩展名重命名的 JS（JScript）文件。<br><br><b>示例</b><br><br>编码后：<br><code>#@~^RQAAAA==-mD~sX|:/TP{~J:+dYbxL~@!F@*@!+@*@!&amp;@*eEI@#@&amp;@#@&amp;.jm.raY 214Wv:zms/obI0xEAAA==^#~@</code><br><br>解码后：<br><code>var my_msg = &#34;Testing <1><2><3>!&#34;;\n\nVScript.Echo(my_msg);</code>"
+  },
+  "PHP Deserialize": {
+   "name": "PHP 反序列化",
+   "desc": "反序列化 PHP 序列化数据，将带键数组以 JSON 形式输出。<br><br>此函数不支持 <code>object</code> 标签。<br><br>示例：<br><code>a:2:{s:1:&quot;a&quot;;i:10;i:0;a:1:{s:2:&quot;ab&quot;;b:1;}}</code><br>变为<br><code>{&quot;a&quot;: 10,0: {&quot;ab&quot;: true}}</code><br><br><u>输出有效 JSON：</u> JSON 不支持整数作为键，而 PHP 序列化支持。启用此项会将这些整数转换为字符串。这同时也会转义反斜杠。"
+  },
+  "PHP Serialize": {
+   "name": "PHP 序列化",
+   "desc": "对 JSON 数据执行 PHP 序列化。<br><br>此函数不支持 <code>object</code> 标签。<br><br>由于 PHP 不区分字典与数组，本操作与 <code>PHP Deserialize</code> 并不总是互逆。<br><br>示例：<br><code>[5,&quot;abc&quot;,true]</code><br>变为<br><code>a:3:{i:0;i:5;i:1;s:3:&quot;abc&quot;;i:2;b:1;}<code>"
+  },
+  "Render Markdown": {
+   "name": "渲染 Markdown",
+   "desc": "将输入的 Markdown 渲染为 HTML。为避免 XSS，HTML 渲染已禁用。"
+  },
+  "SQL Beautify": {
+   "name": "SQL 美化",
+   "desc": "缩进并美化结构化查询语言（SQL）代码。"
+  },
+  "SQL Minify": {
+   "name": "SQL 压缩",
+   "desc": "压缩结构化查询语言（SQL）代码。"
+  },
+  "Strip HTML tags": {
+   "name": "去除 HTML 标签",
+   "desc": "移除输入中的所有 HTML 标签。"
+  },
+  "Syntax highlighter": {
+   "name": "语法高亮",
+   "desc": "为多种源代码语言添加语法高亮。请注意这不会缩进代码，缩进请使用某个「美化」操作。"
+  },
+  "To Camel case": {
+   "name": "转为驼峰命名",
+   "desc": "将输入字符串转换为驼峰命名。<br><br>驼峰命名中除词边界之后的字母为大写外，其余均为小写。<br><br>例如：thisIsCamelCase<br><br>「尝试考虑上下文」会让操作尝试更好地转换变量名与函数名。"
+  },
+  "To Kebab case": {
+   "name": "转为短横线命名",
+   "desc": "将输入字符串转换为短横线命名（kebab case）。<br><br>短横线命名全为小写，以连字符作为词边界。<br><br>例如：this-is-kebab-case<br><br>「尝试考虑上下文」会让操作尝试更好地转换变量名与函数名。"
+  },
+  "To Snake case": {
+   "name": "转为下划线命名",
+   "desc": "将输入字符串转换为下划线命名（snake case）。<br><br>下划线命名全为小写，以下划线作为词边界。<br><br>例如：this_is_snake_case<br><br>「尝试考虑上下文」会让操作尝试更好地转换变量名与函数名。"
+  },
+  "XML Beautify": {
+   "name": "XML 美化",
+   "desc": "缩进并美化可扩展标记语言（XML）代码。"
+  },
+  "XML Minify": {
+   "name": "XML 压缩",
+   "desc": "压缩可扩展标记语言（XML）代码。"
+  },
+  "Detect File Type": {
+   "name": "检测文件类型",
+   "desc": "根据「magic bytes」尝试推测数据的 MIME（多用途互联网邮件扩展）类型。<br><br>目前支持以下文件类型：123d, 7z, B64, abcdp, accda, accdb, accde, accdu, ace, ai, aif, aifc, alz, amr, arj, arw, au, auf, avi, axf, bash, bct, bin, bitlocker, bk!, bmp, bplist, bz2, cab, cat, cer, chi, chm, chw, class, com, cr2, crl, crt, crw, crx, db, dbx, deb, der, dex, dll, dmf, dmg, dmp, doc, docx, dot, drv, dwg, dwt, dylib, edb, elf, eot, eps, epub, evt, evtx, exe, f4v, fdb, flac, flv, fon, gif, gpg, gz, hbin, hdr, heic, heif, hqx, ichat, ico, ipmeta, iso, jar, job, jpe, jpeg, jpg, jxr, keychain, kgb, lnk, luac, lzo, lzop, m4a, m4v, mda, mdb, mdbackup, mde, mdi, mdinfo, mdt, midi, mkv, mov, mp3, mp4, mpg, mpo, mrw, msg, msi, nib, o, ocx, ogg, ogm, ogv, ogx, ole2, one, opus, ost, otf, p7b, p7c, p7m, p7s, pab, pdf, pf, pfa, pgd, phar, php, php-s, php3, php4, php5, php7, phps, pht, phtml, pkr, pl, plist, pm, png, pod, pot, ppa, pps, ppt, pptx, prx, ps, psa, psb, psd, psp, pst, pwl, py, pyc, pyd, pyo, pyw, pyz, qtz, raf, rar, rb, registry, rgs, rsa, rtf, scr, sdw, sh, skr, sml, so, sqlite, strings, swf, swz, sys, t, tar, tar.z, tcp, tga, thm, tif, torrent, ttf, txt, udp, utf16le, utf32le, vbx, vhd, vmdk, vsd, vxd, wallet, wasm, wav, wcm, webbookmark, webhistory, webm, webp, wmv, woff, woff2, wp, wp5, wp6, wpd, wpp, xcf, xla, xls, xlsx, xz, zip, zlib."
+  },
+  "ELF Info": {
+   "name": "ELF 信息",
+   "desc": "实现类似 readelf 的功能。本操作会提取 ELF 文件的 ELF 头、程序头、节头以及符号表。"
+  },
+  "Extract LSB": {
+   "name": "提取 LSB",
+   "desc": "从图像的每个像素中提取最低有效位（LSB）数据。这是隐写术中隐藏数据的常见方式。"
+  },
+  "Extract RGBA": {
+   "name": "提取 RGBA",
+   "desc": "提取图像中每个像素的 RGBA 值。这些值有时在隐写术中用于隐藏文本或数据。"
+  },
+  "Randomize Colour Palette": {
+   "name": "随机化调色板",
+   "desc": "随机化图像调色板中的每种颜色。这常常能让原本与周围颜色极为相近的文字或符号显露出来，这是隐写术中有时使用的一种手法。"
+  },
+  "Remove EXIF": {
+   "name": "移除 EXIF",
+   "desc": "从 JPEG 图像中移除 EXIF 数据。<br><br>照片中嵌入的 EXIF 数据通常包含图像文件本身的信息以及拍摄所用设备的信息。"
+  },
+  "Scan for Embedded Files": {
+   "name": "扫描嵌入文件",
+   "desc": "通过在所有偏移处查找 magic bytes 来扫描数据中可能嵌入的文件。本操作容易产生误报。<br><br>警告：大小超过约 100KB 的文件处理起来会非常非常久。"
+  },
+  "View Bit Plane": {
+   "name": "查看位平面",
+   "desc": "提取并显示任意给定图像的位平面。位平面只展示每个像素中的单个位，可用于在隐写术中隐藏信息。"
+  },
+  "YARA Rules": {
+   "name": "YARA 规则",
+   "desc": "YARA 是 VirusTotal 开发的一款工具，主要旨在帮助恶意软件研究人员识别与分类恶意软件样本。它根据用户指定的规则进行匹配，规则包含文本或二进制模式以及一个布尔表达式。有关编写规则的帮助，请参见 <a href='https://yara.readthedocs.io/en/latest/writingrules.html'>YARA 文档。</a>"
+  },
+  "Add Text To Image": {
+   "name": "添加文字到图像",
+   "desc": "在图像上添加文字。<br><br>文字可水平或垂直对齐，也可手动指定位置。<br>可使用 Roboto 字体的各种变体，字号和颜色不限。"
+  },
+  "Blur Image": {
+   "name": "图像模糊",
+   "desc": "对图像应用模糊效果。<br><br>高斯模糊比快速模糊慢得多，但效果更好。"
+  },
+  "Contain Image": {
+   "name": "等比包含图像",
+   "desc": "将图像缩放至指定的宽度和高度，同时保持宽高比。图像可能出现留白。"
+  },
+  "Convert Image Format": {
+   "name": "转换图像格式",
+   "desc": "在不同格式之间转换图像。支持的格式：<br><ul><li>Joint Photographic Experts Group (JPEG)</li><li>Portable Network Graphics (PNG)</li><li>Bitmap (BMP)</li><li>Tagged Image File Format (TIFF)</li></ul><br>注意：GIF 文件可作为输入，但无法输出。"
+  },
+  "Cover Image": {
+   "name": "等比覆盖图像",
+   "desc": "将图像缩放至给定的宽度和高度，保持宽高比。图像可能被裁剪。"
+  },
+  "Crop Image": {
+   "name": "裁剪图像",
+   "desc": "将图像裁剪到指定区域，或自动裁剪边缘。<br><br><b><u>自动裁剪</u></b><br>自动裁剪掉图像中同色的边框。<br><br><u>自动裁剪容差</u><br>像素之间颜色差异的容差百分比。<br><br><u>仅自动裁剪边框</u><br>只裁剪真正的边框（四边必须具有相同的边框）<br><br><u>对称自动裁剪</u><br>强制自动裁剪对称（上/下与左/右裁剪相同的量）<br><br><u>自动裁剪保留边框</u><br>在图像周围保留的边框像素数。"
+  },
+  "Dither Image": {
+   "name": "抖动图像",
+   "desc": "对图像应用抖动效果。"
+  },
+  "Flip Image": {
+   "name": "翻转图像",
+   "desc": "沿 X 轴或 Y 轴翻转图像。"
+  },
+  "Generate Image": {
+   "name": "生成图像",
+   "desc": "使用输入作为像素值生成图像。"
+  },
+  "Heatmap chart": {
+   "name": "热力图",
+   "desc": "热力图是数据的图形化表示，其中矩阵内的各个数值以颜色呈现。"
+  },
+  "Hex Density chart": {
+   "name": "六边形密度图",
+   "desc": "六边形密度图的使用方式与散点图类似，但它不是渲染数万个点，而是将点分组成数百个六边形来显示分布。"
+  },
+  "Image Brightness / Contrast": {
+   "name": "图像亮度 / 对比度",
+   "desc": "调整图像的亮度或对比度。"
+  },
+  "Image Filter": {
+   "name": "图像滤镜",
+   "desc": "对图像应用灰度或棕褐色滤镜。"
+  },
+  "Image Hue/Saturation/Lightness": {
+   "name": "图像色相 / 饱和度 / 亮度",
+   "desc": "调整图像的色相 / 饱和度 / 亮度（HSL）值。"
+  },
+  "Image Opacity": {
+   "name": "图像不透明度",
+   "desc": "调整图像的不透明度。"
+  },
+  "Invert Image": {
+   "name": "图像反色",
+   "desc": "反转图像的颜色。"
+  },
+  "Normalise Image": {
+   "name": "归一化图像颜色",
+   "desc": "归一化图像的颜色。"
+  },
+  "Optical Character Recognition": {
+   "name": "光学字符识别",
+   "desc": "光学字符识别（OCR）是将打字、手写或印刷文字的图像通过机械或电子方式转换为机器编码文本的过程。<br><br>支持的图像格式：png、jpg、bmp、pbm。"
+  },
+  "Play Media": {
+   "name": "播放媒体",
+   "desc": "根据类型将输入作为音频或视频播放。<br><br>标签：sound、movie、mp3、mp4、mov、webm、wav、ogg"
+  },
+  "Render Image": {
+   "name": "渲染图像",
+   "desc": "将输入显示为图像。支持以下格式：<br><br><ul><li>jpg/jpeg</li><li>png</li><li>gif</li><li>webp</li><li>bmp</li><li>ico</li></ul>"
+  },
+  "Render PDF": {
+   "name": "渲染 PDF",
+   "desc": "将输入显示为 PDF 预览。支持 Raw 和 Base64 输入格式。"
+  },
+  "Resize Image": {
+   "name": "调整图像尺寸",
+   "desc": "将图像调整为指定的宽度和高度值。"
+  },
+  "Rotate Image": {
+   "name": "旋转图像",
+   "desc": "将图像旋转指定的度数。"
+  },
+  "Scatter chart": {
+   "name": "散点图",
+   "desc": "将双变量数据绘制为图上的单个点。"
+  },
+  "Series chart": {
+   "name": "时序图",
+   "desc": "时间序列图是对按固定时间间隔重复测量所得数据绘制的折线图。"
+  },
+  "Sharpen Image": {
+   "name": "锐化图像",
+   "desc": "锐化图像（反锐化掩模）"
+  },
+  "Split Colour Channels": {
+   "name": "拆分颜色通道",
+   "desc": "将给定图像拆分为红、绿、蓝三个颜色通道。"
+  },
+  "Analyse UUID": {
+   "name": "分析 UUID",
+   "desc": "用于提取元数据并检测给定 UUID 版本的操作。"
+  },
+  "Automated Validation Test Op": {
+   "name": "参数校验测试",
+   "desc": "专门用于测试自动参数校验的操作。"
+  },
+  "Chi Square": {
+   "name": "卡方",
+   "desc": "计算数值的卡方分布。"
+  },
+  "Disassemble ARM": {
+   "name": "反汇编 ARM",
+   "desc": "将 ARM 机器码反汇编为汇编语言。<br><br>使用 Capstone 反汇编框架，支持 ARM（32 位）、Thumb 和 ARM64（AArch64）架构。<br><br>输入应为十六进制。"
+  },
+  "Disassemble x86": {
+   "name": "反汇编 x86",
+   "desc": "反汇编是将机器语言翻译为汇编语言的过程。<br><br>此操作支持为 Intel 或 AMD x86 处理器编写的 64 位、32 位和 16 位代码。它对于 shellcode 的逆向工程特别有用。<br><br>输入应为十六进制。"
+  },
+  "Entropy": {
+   "name": "熵",
+   "desc": "香农熵在信息论中是衡量数据源产生信息速率的指标。从广义上讲，它可用于检测数据可能是有结构的还是无结构的。最大值为 8，代表高度无结构的「随机」数据。英语文本通常落在 3.5 到 5 之间。经过正确加密或压缩的数据，其熵应超过 7.5。"
+  },
+  "Frequency distribution": {
+   "name": "频率分布",
+   "desc": "以图表形式显示数据中字节的分布。"
+  },
+  "Generate De Bruijn Sequence": {
+   "name": "生成 De Bruijn 序列",
+   "desc": "在给定字母表大小和密钥长度的情况下，生成滚动的键码组合。"
+  },
+  "Generate HOTP": {
+   "name": "生成 HOTP",
+   "desc": "基于 HMAC 的一次性密码算法（HOTP）是一种根据共享密钥和递增计数器计算一次性密码的算法。它已被采纳为互联网工程任务组标准 RFC 4226，是开放认证计划（OAUTH）的基石，并用于多种双因素认证系统。<br><br>将密钥作为输入，或留空以生成随机密钥。密钥必须是有效的 Base32 字符串（字符 A–Z 和 2–7）。"
+  },
+  "Generate Lorem Ipsum": {
+   "name": "生成 Lorem Ipsum",
+   "desc": "生成不同长度的 lorem ipsum 占位文本。"
+  },
+  "Generate QR Code": {
+   "name": "生成二维码",
+   "desc": "从输入文本生成快速响应（QR）码。<br><br>QR 码是一种矩阵条码（或二维条码），1994 年最初为日本的汽车工业设计。条码是一种机器可读的光学标签，包含其所附着物品的信息。"
+  },
+  "Generate TOTP": {
+   "name": "生成 TOTP",
+   "desc": "基于时间的一次性密码算法（TOTP）是一种根据共享密钥和当前时间计算一次性密码的算法。它已被采纳为互联网工程任务组标准 RFC 6238，是开放认证计划（OAUTH）的基石，并用于多种双因素认证系统。TOTP 是计数器为当前时间的 HOTP。<br><br>将密钥作为输入，或留空以生成随机密钥。密钥必须是有效的 Base32 字符串（字符 A–Z 和 2–7）。T0 和 T1 以秒为单位。"
+  },
+  "Generate UUID": {
+   "name": "生成 UUID",
+   "desc": "生成符合 RFC 9562（原 RFC 4122）的通用唯一标识符（UUID），也称为全局唯一标识符（GUID）。<br><br>目前支持生成以下 UUID 版本：<br><ul><li><strong>v1</strong>：基于时间戳</li><li><strong>v3</strong>：命名空间 + MD5</li><li><strong>v4</strong>：随机（默认）</li><li><strong>v5</strong>：命名空间 + SHA-1</li><li><strong>v6</strong>：时间戳，重排序</li><li><strong>v7</strong>：基于 Unix 纪元时间</li></ul>UUID 使用 <a href='https://npmjs.org/uuid/'><code>uuid</code><a> 包生成。<br>"
+  },
+  "HTML To Text": {
+   "name": "HTML 转文本",
+   "desc": "将操作的 HTML 输出转换为可读字符串，而不是在 DOM 中渲染。"
+  },
+  "Haversine distance": {
+   "name": "Haversine 距离",
+   "desc": "返回两对 GPS 纬度和经度坐标之间的距离，单位为米。<br><br>例如：<code>51.487263,-0.124323, 38.9517,-77.1467</code>"
+  },
+  "Index of Coincidence": {
+   "name": "重合指数",
+   "desc": "重合指数（IC）是两个随机选取的字符相同的概率。它可用于判断文本是可读的还是随机的，英语文本的 IC 约为 0.066。因此，IC 可以是一种可靠的自动化频率分析方法。"
+  },
+  "Numberwang": {
+   "name": "Numberwang",
+   "desc": "改编自 Mitchell 和 Webb 的热门游戏节目。"
+  },
+  "P-list Viewer": {
+   "name": "P-list 查看器",
+   "desc": "在 macOS、iOS、NeXTSTEP 和 GNUstep 编程框架中，属性列表文件是存储序列化对象的文件。属性列表文件使用扩展名 .plist，因此常被称为 p-list 文件。<br><br>此操作以人类可读的格式显示 plist 文件。"
+  },
+  "Parse QR Code": {
+   "name": "解析二维码",
+   "desc": "读取图像文件，并尝试从图像中检测和读取快速响应（QR）码。<br><br><u>归一化图像</u><br>在解析之前尝试归一化图像，以提高 QR 码的检测效果。"
+  },
+  "Pseudo-Random Integer Generator": {
+   "name": "伪随机整数生成器",
+   "desc": "一种密码学安全的伪随机数生成器（PRNG）。<br><br>使用浏览器内置的 <code>crypto.getRandomValues()</code> 方法（如果可用）在指定范围内生成随机整数。<br><br>支持的整数范围为 <code>-(2^53 - 1)</code> 到 <code>(2^53 - 1)</code>。"
+  },
+  "XKCD Random Number": {
+   "name": "XKCD 随机数",
+   "desc": "RFC 1149.5 规定 4 是 IEEE 认可的标准随机数。"
+  },
+  "Comment": {
+   "name": "注释",
+   "desc": "提供在配方流程中编写注释的位置。此操作没有计算效果。"
+  },
+  "Conditional Jump": {
+   "name": "条件跳转",
+   "desc": "根据数据是否匹配指定的正则表达式，有条件地向前或向后跳转到指定的标签。"
+  },
+  "Fork": {
+   "name": "分叉",
+   "desc": "根据指定的分隔符拆分输入数据，并对每个分支分别运行后续所有操作。<br><br>例如，要解码多个 Base64 字符串，将它们全部按行输入，然后在配方中添加 'Fork' 和 'From Base64' 操作。每个字符串将被分别解码。"
+  },
+  "Jump": {
+   "name": "跳转",
+   "desc": "向前或向后跳转到指定的标签"
+  },
+  "Label": {
+   "name": "标签",
+   "desc": "为条件跳转和固定跳转提供重定向执行的位置。"
+  },
+  "Magic": {
+   "name": "魔术",
+   "desc": "魔术操作会尝试检测输入数据的各种属性，并建议哪些操作可能有助于更好地理解它。<br><br><b>选项</b><br><u>深度：</u>如果某个操作似乎与数据匹配，就会运行它并进一步分析结果。此参数控制最大递归层数。<br><br><u>深入模式：</u>开启后，会对 XOR、位旋转和字符编码等各种操作进行暴力尝试，以探测底层是否有有效数据。为提高性能，只对数据的前 100 个字节进行暴力尝试。<br><br><u>扩展语言支持：</u>在每个阶段，都会将数据的相对字节频率与多种语言的平均频率进行比较。默认集合包含互联网上最常用的约 40 种语言。扩展列表包含 284 种语言，如果字节频率相似，可能导致多种语言都与数据匹配。<br><br>可选地输入一个正则表达式来匹配你期望找到的字符串，以过滤结果（crib）。"
+  },
+  "Merge": {
+   "name": "合并",
+   "desc": "将所有分支合并回单一主干。与分叉相反。取消勾选「全部合并」复选框将只合并到最近的 Fork/Subsection 为止。"
+  },
+  "Register": {
+   "name": "寄存器",
+   "desc": "从输入中提取数据并存入寄存器，随后可作为参数传入后续操作。使用正则表达式的捕获组来选择要提取的数据。<br><br>要在参数中使用寄存器，请使用 <code>$Rn</code> 表示法引用它们，其中 n 是寄存器编号，从 0 开始。<br><br>例如：<br>输入：<code>Test</code><br>提取器：<code>(.*)</code><br>参数：<code>$R0</code> 变为 <code>Test</code><br><br>可以在参数中使用反斜杠转义寄存器。例如 <code>\\$R0</code> 将变为 <code>$R0</code> 而不是 <code>Test</code>。"
+  },
+  "Return": {
+   "name": "返回",
+   "desc": "在此处结束配方的操作执行。"
+  },
+  "Subsection": {
+   "name": "子节",
+   "desc": "使用正则表达式（regex）选择输入数据的一部分，并对每个匹配分别运行后续所有操作。<br><br>最多可使用一个捕获组，此时配方只对捕获组中的数据运行。如果有多个捕获组，只有第一个会被处理。<br><br>使用合并操作来重置子节的效果。"
+  }
+ },
+ "args": {
+  "Format": "格式",
+  "Force Valid JSON": "强制有效 JSON",
+  "Cell delimiters": "单元格分隔符",
+  "Row delimiters": "行分隔符",
+  "Input format": "输入格式",
+  "Output format": "输出格式",
+  "Encoding": "编码",
+  "Unmappable characters": "无法映射字符",
+  "Prefix": "前缀",
+  "Encode all chars": "编码所有字符",
+  "Padding": "填充",
+  "Uppercase hex": "大写 Hex",
+  "Scheme": "方案",
+  "Packed": "紧凑",
+  "Signed": "有符号",
+  "Radix": "基数",
+  "Alphabet": "字符集",
+  "Remove non-alphabet chars": "移除非字符集字符",
+  "Strict mode": "严格模式",
+  "All-zero group char": "全零组字符",
+  "Output Format": "输出格式",
+  "Delimiter": "分隔符",
+  "Byte Length": "字节长度",
+  "Base": "进制",
+  "Support signed values": "支持有符号值",
+  "Endianness": "字节序",
+  "Size": "大小",
+  "Internationalised domain name": "国际化域名",
+  "Header string": "头部字符串",
+  "Cell delimiter": "单元格分隔符",
+  "Row delimiter": "行分隔符",
+  "Normal Form": "规范形式",
+  "Starting index": "起始索引",
+  "Truncate octet strings longer than": "截断超长八位组",
+  "Type/Key size": "类型/密钥长度",
+  "Length size": "长度字段长度",
+  "Use BER": "使用 BER",
+  "Decode Option": "解码选项",
+  "Encode Option": "编码选项",
+  "Show variable chars and padding": "显示可变字符与填充",
+  "Data format": "数据格式",
+  "Word length (bytes)": "字长（字节）",
+  "Pad incomplete words": "补齐不完整的字",
+  "Mode": "模式",
+  "Include delimiter": "包含分隔符",
+  "Human-Readable Part (HRP)": "可读部分（HRP）",
+  "Input Format": "输入格式",
+  "Witness Version": "见证版本",
+  "Convert all characters": "转换所有字符",
+  "Convert to": "转换为",
+  "Bytes per line": "每行字节数",
+  "Convert": "转换",
+  "Print spaces between bytes": "字节间加空格",
+  "Width": "宽度",
+  "Upper case hex": "大写 Hex",
+  "Include final length": "包含最终长度",
+  "UNIX format": "UNIX 格式",
+  "Treat \"+\" as space": "将「+」视为空格",
+  "Encode all special chars": "编码所有特殊字符",
+  "Key": "密钥",
+  "IV": "IV",
+  "IV Length": "IV 长度",
+  "Input": "输入",
+  "Output": "输出",
+  "GCM Tag": "GCM 标签",
+  "Additional Authenticated Data": "附加认证数据",
+  "IV from input": "IV 取自输入",
+  "Include IV in output": "输出中包含 IV",
+  "Key (KEK)": "密钥（KEK）",
+  "a": "a",
+  "b": "b",
+  "Nonce": "Nonce",
+  "Associated Data": "关联数据",
+  "Translation": "替换表",
+  "Invert Translation": "反转替换表",
+  "Keep extra characters": "保留多余字符",
+  "Rounds": "轮数",
+  "Keyword": "关键词",
+  "Model": "型号",
+  "Left-most (4th) rotor": "最左（第 4）转子",
+  "Left-hand rotor": "左手转子",
+  "Middle rotor": "中间转子",
+  "Right-hand rotor": "右手转子",
+  "Reflector": "反射器",
+  "Crib": "线索词",
+  "Crib offset": "线索词偏移量",
+  "Use checking machine": "使用校验机",
+  "Box Height": "框高度",
+  "Counter": "计数器",
+  "Pattern": "图案",
+  "QBusZ": "QBusZ",
+  "QBusΧ": "QBusΧ",
+  "QBusΨ": "QBusΨ",
+  "Limitation": "限制",
+  "K Rack Option": "K 机架选项",
+  "Program to run": "运行程序",
+  "K Rack: Conditional": "K 机架：条件",
+  "R1-Q1": "R1-Q1",
+  "R1-Q2": "R1-Q2",
+  "R1-Q3": "R1-Q3",
+  "R1-Q4": "R1-Q4",
+  "R1-Q5": "R1-Q5",
+  "R1-Negate": "R1-Negate",
+  "R1-Counter": "R1-Counter",
+  "R2-Q1": "R2-Q1",
+  "R2-Q2": "R2-Q2",
+  "R2-Q3": "R2-Q3",
+  "R2-Q4": "R2-Q4",
+  "R2-Q5": "R2-Q5",
+  "R2-Negate": "R2-Negate",
+  "R2-Counter": "R2-Counter",
+  "R3-Q1": "R3-Q1",
+  "R3-Q2": "R3-Q2",
+  "R3-Q3": "R3-Q3",
+  "R3-Q4": "R3-Q4",
+  "R3-Q5": "R3-Q5",
+  "R3-Negate": "R3-Negate",
+  "R3-Counter": "R3-Counter",
+  "Negate All": "全部取反",
+  "K Rack: Addition": "K 机架：加法",
+  "Add-Q1": "Add-Q1",
+  "Add-Q2": "Add-Q2",
+  "Add-Q3": "Add-Q3",
+  "Add-Q4": "Add-Q4",
+  "Add-Q5": "Add-Q5",
+  "Add-Equals": "Add-Equals",
+  "Add-Counter1": "Add-Counter1",
+  "Add Negate All": "加法全部取反",
+  "Total Motor": "总电机",
+  "Master Control Panel": "主控制面板",
+  "Set Total": "设置总数",
+  "Fast Step": "快速步进",
+  "Slow Step": "慢速步进",
+  "Start Χ1": "Start Χ1",
+  "Start Χ2": "Start Χ2",
+  "Start Χ3": "Start Χ3",
+  "Start Χ4": "Start Χ4",
+  "Start Χ5": "Start Χ5",
+  "Start M61": "Start M61",
+  "Start M37": "Start M37",
+  "Start Ψ1": "Start Ψ1",
+  "Start Ψ2": "Start Ψ2",
+  "Start Ψ3": "Start Ψ3",
+  "Start Ψ4": "Start Ψ4",
+  "Start Ψ5": "Start Ψ5",
+  "Passphrase": "口令短语",
+  "Key size": "密钥长度",
+  "Iterations": "迭代次数",
+  "Hashing function": "哈希函数",
+  "Salt": "盐值",
+  "Info": "信息",
+  "Extract mode": "提取模式",
+  "L (number of output octets)": "L（输出八位组数）",
+  "Left-most rotor ring setting": "最左转子环设置",
+  "Left-most rotor initial value": "最左转子初始值",
+  "Left-hand rotor ring setting": "左手转子环设置",
+  "Left-hand rotor initial value": "左手转子初始值",
+  "Middle rotor ring setting": "中间转子环设置",
+  "Middle rotor initial value": "中间转子初始值",
+  "Right-hand rotor ring setting": "右手转子环设置",
+  "Right-hand rotor initial value": "右手转子初始值",
+  "Plugboard": "接线板",
+  "Strict output": "严格输出",
+  "View TimeStamp": "查看时间戳",
+  "Algorithm": "算法",
+  "Letter delimiter": "字母分隔符",
+  "Word delimiter": "单词分隔符",
+  "Input type": "输入类型",
+  "Output type": "输出类型",
+  "sBox": "sBox",
+  "Block mode": "分组模式",
+  "Key meshing mode": "密钥混合模式",
+  "User Key Material": "用户密钥材料",
+  "Key wrapping": "密钥封装",
+  "MAC length": "MAC 长度",
+  "MAC": "MAC",
+  "Private/Secret Key": "私钥/密钥",
+  "Signing algorithm": "签名算法",
+  "Header": "头部",
+  "Public/Secret Key": "公钥/密钥",
+  "Password": "密码",
+  "Signature": "签名",
+  "Wheel Pattern": "轮盘图案",
+  "KT-Schalter": "KT-Schalter",
+  "Input Type": "输入类型",
+  "Output Type": "输出类型",
+  "ITA2 Format": "ITA2 格式",
+  "Ψ1 start (1-43)": "Ψ1 起始（1-43）",
+  "Ψ2 start (1-47)": "Ψ2 起始（1-47）",
+  "Ψ3 start (1-51)": "Ψ3 起始（1-51）",
+  "Ψ4 start (1-53)": "Ψ4 起始（1-53）",
+  "Ψ5 start (1-59)": "Ψ5 起始（1-59）",
+  "Μ37 start (1-37)": "Μ37 起始（1-37）",
+  "Μ61 start (1-61)": "Μ61 起始（1-61）",
+  "Χ1 start (1-41)": "Χ1 起始（1-41）",
+  "Χ2 start (1-31)": "Χ2 起始（1-31）",
+  "Χ3 start (1-29)": "Χ3 起始（1-29）",
+  "Χ4 start (1-26)": "Χ4 起始（1-26）",
+  "Χ5 start (1-23)": "Χ5 起始（1-23）",
+  "Ψ1 lugs (43)": "Ψ1 触点（43）",
+  "Ψ2 lugs (47)": "Ψ2 触点（47）",
+  "Ψ3 lugs (51)": "Ψ3 触点（51）",
+  "Ψ4 lugs (53)": "Ψ4 触点（53）",
+  "Ψ5 lugs (59)": "Ψ5 触点（59）",
+  "Μ37 lugs (37)": "Μ37 触点（37）",
+  "Μ61 lugs (61)": "Μ61 触点（61）",
+  "Χ1 lugs (41)": "Χ1 触点（41）",
+  "Χ2 lugs (31)": "Χ2 触点（31）",
+  "Χ3 lugs (29)": "Χ3 触点（29）",
+  "Χ4 lugs (26)": "Χ4 触点（26）",
+  "Χ5 lugs (23)": "Χ5 触点（23）",
+  "Standard Enigmas": "标准 Enigma",
+  "Main rotors": "主转子",
+  "4th rotor": "第 4 转子",
+  "Reflectors": "反射器",
+  "Number of bytes": "字节数",
+  "Output as": "输出为",
+  "Bit length": "位长度",
+  "Crypto grade": "密码学强度",
+  "Number of dwords to drop": "丢弃的双字数",
+  "Word Size": "字大小",
+  "Rotate lower case chars": "轮转小写字母",
+  "Rotate upper case chars": "轮转大写字母",
+  "Rotate numbers": "轮转数字",
+  "Amount": "数量",
+  "Sample length": "采样长度",
+  "Sample offset": "采样偏移量",
+  "Print amount": "打印数量",
+  "Crib (known plaintext string)": "线索词（已知明文）",
+  "Offset": "偏移量",
+  "1st (left-hand) cipher rotor": "第 1（左）密码转子",
+  "1st cipher rotor reversed": "第 1 密码转子反转",
+  "1st cipher rotor initial value": "第 1 密码转子初始值",
+  "2nd cipher rotor": "第 2 密码转子",
+  "2nd cipher rotor reversed": "第 2 密码转子反转",
+  "2nd cipher rotor initial value": "第 2 密码转子初始值",
+  "3rd (middle) cipher rotor": "第 3（中）密码转子",
+  "3rd cipher rotor reversed": "第 3 密码转子反转",
+  "3rd cipher rotor initial value": "第 3 密码转子初始值",
+  "4th cipher rotor": "第 4 密码转子",
+  "4th cipher rotor reversed": "第 4 密码转子反转",
+  "4th cipher rotor initial value": "第 4 密码转子初始值",
+  "5th (right-hand) cipher rotor": "第 5（右）密码转子",
+  "5th cipher rotor reversed": "第 5 密码转子反转",
+  "5th cipher rotor initial value": "第 5 密码转子初始值",
+  "1st (left-hand) control rotor": "第 1（左）控制转子",
+  "1st control rotor reversed": "第 1 控制转子反转",
+  "1st control rotor initial value": "第 1 控制转子初始值",
+  "2nd control rotor": "第 2 控制转子",
+  "2nd control rotor reversed": "第 2 控制转子反转",
+  "2nd control rotor initial value": "第 2 控制转子初始值",
+  "3rd (middle) control rotor": "第 3（中）控制转子",
+  "3rd control rotor reversed": "第 3 控制转子反转",
+  "3rd control rotor initial value": "第 3 控制转子初始值",
+  "4th control rotor": "第 4 控制转子",
+  "4th control rotor reversed": "第 4 控制转子反转",
+  "4th control rotor initial value": "第 4 控制转子初始值",
+  "5th (right-hand) control rotor": "第 5（右）控制转子",
+  "5th control rotor reversed": "第 5 控制转子反转",
+  "5th control rotor initial value": "第 5 控制转子初始值",
+  "1st (left-hand) index rotor": "第 1（左）索引转子",
+  "1st index rotor initial value": "第 1 索引转子初始值",
+  "2nd index rotor": "第 2 索引转子",
+  "2nd index rotor initial value": "第 2 索引转子初始值",
+  "3rd (middle) index rotor": "第 3（中）索引转子",
+  "3rd index rotor initial value": "第 3 索引转子初始值",
+  "4th index rotor": "第 4 索引转子",
+  "4th index rotor initial value": "第 4 索引转子初始值",
+  "5th (right-hand) index rotor": "第 5（右）索引转子",
+  "5th index rotor initial value": "第 5 索引转子初始值",
+  "SIGABA mode": "SIGABA 模式",
+  "Iterations (N)": "迭代次数（N）",
+  "Memory factor (r)": "内存因子（r）",
+  "Parallelization factor (p)": "并行因子（p）",
+  "Key length": "密钥长度",
+  "Plaintext": "明文",
+  "Ciphertext": "密文",
+  "Ignore case": "忽略大小写",
+  "Format options": "格式选项",
+  "1st (left-hand) rotor": "第 1（左）转子",
+  "1st rotor reversed": "第 1 转子反转",
+  "1st rotor ring setting": "第 1 转子环设置",
+  "1st rotor initial value": "第 1 转子初始值",
+  "2nd rotor": "第 2 转子",
+  "2nd rotor reversed": "第 2 转子反转",
+  "2nd rotor ring setting": "第 2 转子环设置",
+  "2nd rotor initial value": "第 2 转子初始值",
+  "3rd (middle) rotor": "第 3（中）转子",
+  "3rd rotor reversed": "第 3 转子反转",
+  "3rd rotor ring setting": "第 3 转子环设置",
+  "3rd rotor initial value": "第 3 转子初始值",
+  "4th (static) rotor": "第 4（固定）转子",
+  "4th rotor reversed": "第 4 转子反转",
+  "4th rotor ring setting": "第 4 转子环设置",
+  "4th rotor initial value": "第 4 转子初始值",
+  "5th (right-hand, static) rotor": "第 5（右，固定）转子",
+  "5th rotor reversed": "第 5 转子反转",
+  "5th rotor ring setting": "第 5 转子环设置",
+  "5th rotor initial value": "第 5 转子初始值",
+  "Typex keyboard emulation": "Typex 键盘模拟",
+  "Null preserving": "保留空字符",
+  "Print key": "打印密钥",
+  "Output as hex": "输出为 Hex",
+  "ECDSA Private Key (PEM)": "ECDSA 私钥（PEM）",
+  "Message Digest Algorithm": "消息摘要算法",
+  "ECDSA Public Key (PEM)": "ECDSA 公钥（PEM）",
+  "Message": "消息",
+  "Message format": "消息格式",
+  "Elliptic Curve": "椭圆曲线",
+  "Key type": "密钥类型",
+  "Password (optional)": "密码（可选）",
+  "Name (optional)": "名称（可选）",
+  "Email (optional)": "邮箱（可选）",
+  "RSA Key Length": "RSA 密钥长度",
+  "Set key ID (kid) to RFC 7638 thumbprint": "密钥 ID 设为 RFC 7638 指纹",
+  "Private key of recipient": "接收方私钥",
+  "Private key passphrase": "私钥口令",
+  "Public key of signer": "签名方公钥",
+  "Private key password": "私钥密码",
+  "Public key of recipient": "接收方公钥",
+  "Private key of signer": "签名方私钥",
+  "Private key passphrase (optional)": "私钥口令（可选）",
+  "RSA Private Key (PEM)": "RSA 私钥（PEM）",
+  "Key Password": "密钥密码",
+  "Encryption Scheme": "加密方案",
+  "RSA Public Key (PEM)": "RSA 公钥（PEM）",
+  "Private Key": "私钥",
+  "Curve": "曲线",
+  "Public Key X": "公钥 X",
+  "Public Key Y": "公钥 Y",
+  "Type": "类型",
+  "Sample delimiter": "样本分隔符",
+  "Item delimiter": "项分隔符",
+  "Value a": "值 a",
+  "Value b": "值 b",
+  "Modulus": "模数",
+  "Exponent": "指数",
+  "Value (a)": "值（a）",
+  "Modulus (m)": "模数 (m)",
+  "Carry through": "进位传递",
+  "Resolver": "解析器",
+  "Request Type": "请求类型",
+  "Answer Data Only": "仅应答数据",
+  "Disable DNSSEC validation": "禁用 DNSSEC 校验",
+  "Escape dots": "转义点号",
+  "Escape http": "转义 http",
+  "Escape ://": "转义 ://",
+  "Process": "处理",
+  "Restore [.]": "还原 [.]",
+  "Restore hxxp": "还原 hxxp",
+  "Restore ://": "还原 ://",
+  "Output case": "输出大小写",
+  "No delimiter": "无分隔符",
+  "Dash delimiter": "短横线分隔",
+  "Colon delimiter": "冒号分隔",
+  "Cisco style": "Cisco 风格",
+  "IPv6 interface ID": "IPv6 接口 ID",
+  "Subnet (CIDR)": "子网 (CIDR)",
+  "Only show the subnets": "仅显示子网",
+  "Method": "方法",
+  "URL": "URL",
+  "Headers": "请求头",
+  "Show response metadata": "显示响应元数据",
+  "Ignore ranges": "忽略范围",
+  "Remove headers": "移除请求头",
+  "Return type": "返回类型",
+  "Include network info": "包含网络信息",
+  "Enumerate IP addresses": "枚举 IP 地址",
+  "Allow large queries": "允许大型查询",
+  "Schema (.proto text)": "模式 (.proto 文本)",
+  "Show Unknown Fields": "显示未知字段",
+  "Show Types": "显示类型",
+  "Direction": "方向",
+  "Underline": "下划线",
+  "Strikethrough": "删除线",
+  "Input units": "输入单位",
+  "Output units": "输出单位",
+  "Input Delimiter": "输入分隔符",
+  "Output Delimiter": "输出分隔符",
+  "Include Compass Directions": "包含方位",
+  "Precision": "精度",
+  "Search string": "搜索字符串",
+  "Diff by": "比较方式",
+  "Show added": "显示新增",
+  "Show removed": "显示删除",
+  "Show subtraction": "显示差异",
+  "Ignore whitespace": "忽略空白",
+  "Start": "起始",
+  "Length": "长度",
+  "Apply to each line": "逐行应用",
+  "Drop every": "丢弃间隔",
+  "Starting at": "起始位置",
+  "Escape level": "转义层级",
+  "Escape quote": "转义引号",
+  "JSON compatible": "JSON 兼容",
+  "ES6 compatible": "ES6 兼容",
+  "File Path Delimiter": "路径分隔符",
+  "Regex": "正则",
+  "Invert condition": "条件取反",
+  "Find": "查找",
+  "Replace": "替换",
+  "Global match": "全局匹配",
+  "Case insensitive": "忽略大小写",
+  "Multiline matching": "多行匹配",
+  "Dot matches all": "点匹配全部",
+  "Search": "搜索",
+  "Sequential bonus": "连续加分",
+  "Separator bonus": "分隔符加分",
+  "Camel bonus": "驼峰加分",
+  "First letter bonus": "首字母加分",
+  "Leading letter penalty": "开头跳字罚分",
+  "Max leading letter penalty": "最大跳字罚分",
+  "Unmatched letter penalty": "未匹配罚分",
+  "Unit": "单位",
+  "Number": "数字",
+  "Insertion cost": "插入代价",
+  "Deletion cost": "删除代价",
+  "Substitution cost": "替换代价",
+  "Position": "位置",
+  "Character": "字符",
+  "Built in regexes": "内置正则",
+  "^ and $ match at newlines": "^ 和 $ 匹配换行",
+  "Unicode support": "Unicode 支持",
+  "Astral support": "星光平面支持",
+  "Display total": "显示总数",
+  "Spaces": "空格",
+  "Carriage returns (\\r)": "回车符 (\\r)",
+  "Line feeds (\\n)": "换行符 (\\n)",
+  "Tabs": "制表符",
+  "Form feeds (\\f)": "换页符 (\\f)",
+  "Full stops": "句点",
+  "By": "步长",
+  "Zoom Level": "缩放级别",
+  "Time (ms)": "时间 (毫秒)",
+  "Reverse": "反转",
+  "Order": "顺序",
+  "Split delimiter": "拆分分隔符",
+  "Join delimiter": "合并分隔符",
+  "Take every": "取样间隔",
+  "Make first row header": "首行作表头",
+  "Scope": "范围",
+  "Display count": "显示计数",
+  "Line Width": "行宽",
+  "Built in formats": "内置格式",
+  "Input format string": "输入格式串",
+  "Time Operation": "时间运算",
+  "Days": "天",
+  "Hours": "小时",
+  "Minutes": "分钟",
+  "Seconds": "秒",
+  "Units": "单位",
+  "Granularity": "粒度",
+  "Input timezone": "输入时区",
+  "Treat as UTC": "按 UTC 处理",
+  "Show parsed datetime": "显示解析结果",
+  "Output format string": "输出格式串",
+  "Output timezone": "输出时区",
+  "CSS selector": "CSS 选择器",
+  "Filename (optional)": "文件名（可选）",
+  "Max embedded text bytes (iXML/axml/etc)": "嵌入文本字节上限",
+  "Images": "图像",
+  "Video": "视频",
+  "Audio": "音频",
+  "Documents": "文档",
+  "Applications": "应用程序",
+  "Archives": "压缩包",
+  "Miscellaneous": "其他",
+  "Ignore failed extractions": "忽略失败提取",
+  "Minimum File Size": "最小文件大小",
+  "IPv4": "IPv4",
+  "IPv6": "IPv6",
+  "Remove local IPv4 addresses": "移除本地 IPv4",
+  "Sort": "排序",
+  "Unique": "去重",
+  "Underscore (DMARC, DKIM, etc)": "下划线 (DMARC 等)",
+  "Windows": "Windows",
+  "UNIX": "UNIX",
+  "Hash character length": "哈希字符长度",
+  "All hashes": "全部哈希",
+  "Display Total": "显示总数",
+  "Query": "查询",
+  "Result delimiter": "结果分隔符",
+  "Word Delimiter (Regex)": "单词分隔符 (正则)",
+  "Sentence Delimiter (Regex)": "句子分隔符 (正则)",
+  "Stop Words": "停用词",
+  "Minimum length": "最小长度",
+  "Match": "匹配",
+  "Template definition (.handlebars)": "模板定义 (.handlebars)",
+  "XPath": "XPath",
+  "Block size (100s of kb)": "块大小 (百 KB)",
+  "Work factor": "工作因子",
+  "Use low-memory, slower decompression algorithm": "低内存慢速解压",
+  "Compression type": "压缩类型",
+  "Comment (optional)": "注释（可选）",
+  "Include file checksum": "包含文件校验和",
+  "Compression Mode": "压缩模式",
+  "Compression Format": "压缩格式",
+  "Start index": "起始索引",
+  "Initial output buffer size": "初始输出缓冲",
+  "Buffer expansion type": "缓冲扩展方式",
+  "Resize buffer after decompression": "解压后调整缓冲",
+  "Verify result": "校验结果",
+  "Filename": "文件名",
+  "Decompressed size": "解压后大小",
+  "Comment": "注释",
+  "Compression method": "压缩方法",
+  "Operating system": "操作系统",
+  "Memory (KiB)": "内存 (KiB)",
+  "Parallelism": "并行度",
+  "Hash length (bytes)": "哈希长度 (字节)",
+  "Encoded hash": "编码后哈希",
+  "Output Encoding": "输出编码",
+  "Size (bytes)": "大小 (字节)",
+  "Hash": "哈希",
+  "Encryption algorithm": "加密算法",
+  "Width (bits)": "宽度 (位)",
+  "Polynomial": "多项式",
+  "Initialization": "初始值",
+  "Reflect input": "输入反射",
+  "Reflect output": "输出反射",
+  "Xor Output": "输出异或",
+  "Digest length": "摘要长度",
+  "Length (bits)": "长度 (位)",
+  "Include names": "包含名称",
+  "Levels": "层数",
+  "Seed": "种子",
+  "Convert to Signed": "转为有符号",
+  "Postion": "位置",
+  "Encode or Decode": "编码或解码",
+  "Capacity": "容量",
+  "Variant": "变体",
+  "Blocksize": "块大小",
+  "Indent string": "缩进字符串",
+  "Preserve comments": "保留注释",
+  "Sort Object Keys": "键名排序",
+  "Formatted": "格式化",
+  "Quotes": "引号",
+  "Semicolons before closing braces": "闭合括号前分号",
+  "Include comments": "包含注释",
+  "Location info": "位置信息",
+  "Range info": "范围信息",
+  "Include tokens array": "包含词元数组",
+  "Include comments array": "包含注释数组",
+  "Report errors and try to continue": "报错后继续",
+  "Raw": "原始",
+  "Output valid JSON": "输出合法 JSON",
+  "Autoconvert URLs to links": "URL 转链接",
+  "Enable syntax highlighting": "启用语法高亮",
+  "Open links in new tab.": "新标签打开链接",
+  "Remove indentation": "去除缩进",
+  "Remove excess line breaks": "去除多余换行",
+  "Language": "语言",
+  "Attempt to be context aware": "上下文感知",
+  "Colour Pattern #1": "配色模式 #1",
+  "Colour Pattern #2": "配色模式 #2",
+  "Colour Pattern #3": "配色模式 #3",
+  "Colour Pattern #4": "配色模式 #4",
+  "Pixel Order": "像素顺序",
+  "Bit": "位",
+  "Include Alpha": "包含 Alpha",
+  "Colour": "颜色",
+  "Rules": "规则",
+  "Show strings": "显示字符串",
+  "Show string lengths": "显示字符串长度",
+  "Show metadata": "显示元数据",
+  "Show counts": "显示计数",
+  "Show rule warnings": "显示规则警告",
+  "Show console module messages": "显示控制台消息",
+  "Text": "文本",
+  "Horizontal align": "水平对齐",
+  "Vertical align": "垂直对齐",
+  "X position": "X 坐标",
+  "Y position": "Y 坐标",
+  "Font face": "字体",
+  "Red": "红",
+  "Green": "绿",
+  "Blue": "蓝",
+  "Alpha": "Alpha",
+  "Height": "高度",
+  "Resizing algorithm": "缩放算法",
+  "Opaque background": "不透明背景",
+  "JPEG Quality": "JPEG 质量",
+  "PNG Filter Type": "PNG 滤波类型",
+  "PNG Deflate Level": "PNG 压缩级别",
+  "X Position": "X 坐标",
+  "Y Position": "Y 坐标",
+  "Autocrop": "自动裁剪",
+  "Autocrop tolerance (%)": "裁剪容差 (%)",
+  "Only autocrop frames": "仅裁剪帧",
+  "Symmetric autocrop": "对称裁剪",
+  "Autocrop keep border (px)": "裁剪边距 (px)",
+  "Axis": "轴",
+  "Pixel Scale Factor": "像素缩放系数",
+  "Pixels per row": "每行像素",
+  "Record delimiter": "记录分隔符",
+  "Field delimiter": "字段分隔符",
+  "Number of vertical bins": "纵向分箱数",
+  "Number of horizontal bins": "横向分箱数",
+  "Use column headers as labels": "用列名作标签",
+  "X label": "X 轴标签",
+  "Y label": "Y 轴标签",
+  "Draw bin edges": "绘制分箱边界",
+  "Min colour value": "最小色值",
+  "Max colour value": "最大色值",
+  "Pack radius": "密铺半径",
+  "Draw radius": "绘制半径",
+  "Draw hexagon edges": "绘制六边形边",
+  "Draw empty hexagons within data boundaries": "绘制空六边形",
+  "Brightness": "亮度",
+  "Contrast": "对比度",
+  "Filter type": "滤波类型",
+  "Hue": "色相",
+  "Saturation": "饱和度",
+  "Lightness": "明度",
+  "Opacity (%)": "不透明度 (%)",
+  "Show confidence": "显示置信度",
+  "OCR Engine Mode": "OCR 引擎模式",
+  "Unit type": "单位类型",
+  "Maintain aspect ratio": "保持宽高比",
+  "Rotation amount (degrees)": "旋转角度 (度)",
+  "Point radius": "点半径",
+  "Use colour from third column": "用第三列颜色",
+  "Series colours": "系列颜色",
+  "Radius": "半径",
+  "Threshold": "阈值",
+  "Include Metadata": "包含元数据",
+  "Integer Number": "整数",
+  "Real Number": "实数",
+  "Non Empty String": "非空字符串",
+  "Empty Allowed String": "允许空字符串",
+  "Non Empty Toggle String": "非空开关字符串",
+  "Option Ingredient": "选项参数",
+  "Arg Selector Ingredient": "参数选择器",
+  "Architecture": "架构",
+  "Starting address (hex)": "起始地址 (Hex)",
+  "Show instruction hex": "显示指令 Hex",
+  "Show instruction position": "显示指令位置",
+  "Bit mode": "位模式",
+  "Compatibility": "兼容性",
+  "Code Segment (CS)": "代码段 (CS)",
+  "Offset (IP)": "偏移量 (IP)",
+  "Visualisation": "可视化",
+  "Show 0%s": "显示 0%s",
+  "Show ASCII": "显示 ASCII",
+  "Alphabet size (k)": "字符集大小 (k)",
+  "Key length (n)": "密钥长度 (n)",
+  "Name": "名称",
+  "Code length": "码长",
+  "Length in": "长度单位",
+  "Image Format": "图像格式",
+  "Module size (px)": "模块大小 (px)",
+  "Margin (num modules)": "边距 (模块数)",
+  "Error correction": "纠错等级",
+  "Epoch offset (T0)": "纪元偏移 (T0)",
+  "Interval (T1)": "间隔 (T1)",
+  "Version": "版本",
+  "Namespace": "命名空间",
+  "Normalise image": "图像归一化",
+  "Number of Integers": "整数个数",
+  "Min Value": "最小值",
+  "Max Value": "最大值",
+  "Match (regex)": "匹配 (正则)",
+  "Invert match": "匹配取反",
+  "Label name": "标签名称",
+  "Maximum jumps (if jumping backwards)": "最大跳转次数",
+  "Merge delimiter": "合并分隔符",
+  "Ignore errors": "忽略错误",
+  "Depth": "深度",
+  "Intensive mode": "强化模式",
+  "Extensive language support": "扩展语言支持",
+  "Crib (known plaintext string or regex)": "已知明文 (Crib)",
+  "Merge All": "全部合并",
+  "Extractor": "提取器",
+  "Section (regex)": "区段 (正则)",
+  "Case sensitive matching": "区分大小写",
+  "Global matching": "全局匹配"
+ },
+ "categories": {
+  "Favourites": "收藏",
+  "Data format": "数据格式",
+  "Encryption / Encoding": "加密 / 编码",
+  "Public Key": "公钥",
+  "Arithmetic / Logic": "算术 / 逻辑",
+  "Networking": "网络",
+  "Language": "语言",
+  "Utils": "实用工具",
+  "Date / Time": "日期 / 时间",
+  "Extractors": "提取器",
+  "Compression": "压缩",
+  "Hashing": "哈希",
+  "Code tidy": "代码格式化",
+  "Forensics": "取证",
+  "Multimedia": "多媒体",
+  "Other": "其他",
+  "Flow control": "流程控制"
+ }
+}

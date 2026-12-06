@@ -1,5 +1,10 @@
 # CyberChef
 
+> **简体中文版**：本仓库是 [GCHQ/CyberChef](https://github.com/gchq/CyberChef) 的汉化复刻，界面、全部 506 个操作的名称与说明、参数标签及帮助文本均已翻译为简体中文。
+> 在线体验：<https://lmliheng.github.io/CyberChef/>
+>
+> 操作名、配方与 URL 中的内部标识仍保留英文原名，因此与官方版本的深链接、配方和收藏完全兼容。汉化范围与实现方式见 [LOCALIZATION.md](LOCALIZATION.md)。
+
 [![](https://github.com/gchq/CyberChef/workflows/Master%20Build,%20Test%20&%20Deploy/badge.svg)](https://github.com/gchq/CyberChef/actions?query=workflow%3A%22Master+Build%2C+Test+%26+Deploy%22)
 [![npm](https://img.shields.io/npm/v/cyberchef.svg)](https://www.npmjs.com/package/cyberchef)
 [![](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/gchq/CyberChef/blob/master/LICENSE)

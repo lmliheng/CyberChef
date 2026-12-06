@@ -13,6 +13,7 @@ import "../core/vendor/snackbar.js";
 import "bootstrap-material-design/js/index";
 import "bootstrap-colorpicker";
 import moment from "moment-timezone";
+import "moment/locale/zh-cn";
 import * as CanvasComponents from "../core/lib/CanvasComponents.mjs";
 
 // CyberChef
@@ -60,6 +61,7 @@ function main() {
     window.app.setup();
 }
 
+moment.locale("zh-cn");
 window.compileTime = moment.tz(COMPILE_TIME, "DD/MM/YYYY HH:mm:ss z", "UTC").valueOf();
 window.compileMessage = COMPILE_MSG;
 

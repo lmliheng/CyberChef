@@ -43,27 +43,27 @@
 
             // Define loading messages
             var loadingMsgs = [
-                "Proving P = NP...",
-                "Computing 6 x 9...",
-                "Mining bitcoin...",
-                "Dividing by 0...",
-                "Initialising Skynet...",
-                "[REDACTED]",
-                "Downloading more RAM...",
-                "Ordering 1s and 0s...",
-                "Navigating neural network...",
-                "Importing machine learning...",
-                "Issuing Alice and Bob one-time pads...",
-                "Mining bitcoin cash...",
-                "Generating key material by trying to escape vim...",
+                "正在证明 P = NP…",
+                "正在计算 6 × 9…",
+                "正在挖比特币…",
+                "正在除以 0…",
+                "正在初始化天网…",
+                "[已删节]",
+                "正在下载更多内存…",
+                "正在整理 1 和 0…",
+                "正在遍历神经网络…",
+                "正在导入机器学习…",
+                "正在给 Alice 和 Bob 发放一次性密码本…",
+                "正在挖比特币现金…",
+                "正在通过尝试退出 vim 生成密钥材料…",
                 "for i in range(additional): Pylon()",
-                "(creating unresolved tension...",
-                "Symlinking emacs and vim to ed...",
-                "Training branch predictor...",
-                "Timing cache hits...",
-                "Speculatively executing recipes...",
-                "Adding LLM hallucinations...",
-                "Decompressing malware..."
+                "（制造未解决的紧张感…",
+                "正在把 emacs 和 vim 软链接到 ed…",
+                "正在训练分支预测器…",
+                "正在测量缓存命中耗时…",
+                "正在推测执行配方…",
+                "正在添加大模型幻觉…",
+                "正在解压恶意软件…"
             ];
 
             // Shuffle array using Durstenfeld algorithm
@@ -142,13 +142,13 @@
             <div id="preloader-error" class="loading-error"></div>
         </div>
         <!-- End preloader overlay -->
-        <button type="button" aria-label="Edit Favourites" class="btn btn-warning bmd-btn-icon" id="edit-favourites" data-toggle="tooltip" title="Edit favourites">
+        <button type="button" aria-label="编辑收藏" class="btn btn-warning bmd-btn-icon" id="edit-favourites" data-toggle="tooltip" title="编辑收藏">
             <i class="material-icons" aria-hidden="true">star</i>
         </button>
         <div tabindex="0" id="content-wrapper">
             <div id="banner" class="row">
                 <div class="col" style="text-align: left; padding-left: 10px;">
-                    <a href="#" data-toggle="modal" data-target="#download-modal" data-help-title="Downloading CyberChef" data-help="<p>CyberChef can be downloaded to run locally or hosted within your own network. It has no server-side component so all that is required is that the ZIP file is uncompressed and the files are accessible.</p><p>As a user, it is worth noting that unofficial versions of CyberChef could have been modified to introduce Input and/or Recipe exfiltration. We recommend always using the official, open source, up-to-date version of CyberChef hosted at <a href='https://gchq.github.io/CyberChef'>https://gchq.github.io/CyberChef</a> if accessible.</p><p>The Network tab in your browser's Developer console (F12) can be used to inspect the network requests made by a website. This can confirm that no data is uploaded when a CyberChef recipe is baked.</p>">Download CyberChef <i class="material-icons">file_download</i></a>
+                    <a href="#" data-toggle="modal" data-target="#download-modal" data-help-title="正在下载 CyberChef" data-help="<p>CyberChef 可以下载到本地运行，或托管在你自己的网络中。它没有服务器端组件，因此只需解压 ZIP 文件并确保其中的文件可访问即可。</p><p>作为用户需要注意，非官方版本的 CyberChef 可能已被修改，从而引入输入和/或配方外泄的风险。我们建议，若可访问，请始终使用托管在 <a href='https://gchq.github.io/CyberChef'>https://gchq.github.io/CyberChef</a> 的官方、开源、最新版本的 CyberChef。</p><p>浏览器开发者控制台（F12）中的「网络」标签页可用于查看网站发出的网络请求，从而确认烘焙 CyberChef 配方时没有上传任何数据。</p>">下载 CyberChef <i class="material-icons">file_download</i></a>
                 </div>
                 <div class="col-md-6" id="notice-wrapper">
                     <span id="notice">
@@ -159,39 +159,39 @@
                                 alert("Internet Explorer is not supported, please use Firefox or Chrome instead");
                             }
                         </script>
-                        <noscript>JavaScript is not enabled. Good luck.</noscript>
+                        <noscript>JavaScript 未启用。祝你好运。</noscript>
                     </span>
                 </div>
                 <div class="col" style="text-align: right; padding-right: 0;">
-                    <a href="#" id="options" data-help-title="Options and Settings" data-help="Configurable options to change how CyberChef behaves. These settings are stored in your browser's local storage, meaning they will persist between sessions that use the same browser profile.">Options <i class="material-icons">settings</i></a>
-                    <a href="#" id="support" data-toggle="modal" data-target="#support-modal" data-help-title="About / Support" data-help="This pane provides information about the CyberChef web app, how to use some of the features, and how to raise bug reports.">About / Support <i class="material-icons">help</i></a>
+                    <a href="#" id="options" data-help-title="选项与设置" data-help="用于改变 CyberChef 行为方式的配置选项。这些设置保存在浏览器的本地存储中，因此会在使用同一浏览器配置文件的不同会话之间保留。">选项 <i class="material-icons">settings</i></a>
+                    <a href="#" id="support" data-toggle="modal" data-target="#support-modal" data-help-title="关于 / 支持" data-help="此面板提供有关 CyberChef 网页应用的信息、部分功能的使用方法，以及如何提交 bug 报告。">关于 / 支持 <i class="material-icons">help</i></a>
                 </div>
             </div>
             <div id="workspace-wrapper">
                 <div id="operations" class="split split-horizontal no-select">
-                    <div class="title no-select" data-help-title="Operations list" data-help="<p>The Operations list contains all the operations in CyberChef arranged into categories. Some operations may be present in multiple categories. You can search for operations using the search box.</p><p>To use an operation, either double click it, or drag it into the Recipe pane. You will then be able to configure its arguments (or 'Ingredients' in CyberChef terminology).</p>">
-                        Operations
+                    <div class="title no-select" data-help-title="操作列表" data-help="<p>操作列表中包含 CyberChef 的所有操作，并按类别排列。某些操作可能出现在多个类别中。你可以使用搜索框搜索操作。</p><p>要使用某个操作，双击它，或将其拖入配方面板。然后就可以配置它的参数（CyberChef 术语中称为「Ingredients」）。</p>">
+                        操作
                         <span class="op-count"></span>
                     </div>
-                    <input id="search" type="search" class="form-control" placeholder="Search..." autocomplete="off" tabindex="0" data-help-title="Searching for operations" data-help="<p>Use the search box to find useful operations.</p><p>Both operation names and descriptions are queried using a fuzzy matching algorithm.</p>" aria-owns="search-results">
+                    <input id="search" type="search" class="form-control" placeholder="搜索..." autocomplete="off" tabindex="0" data-help-title="搜索操作" data-help="<p>使用搜索框查找需要的操作。</p><p>操作名称和描述都会通过模糊匹配算法进行检索。</p>" aria-owns="search-results">
                     <ul id="search-results" class="op-list"></ul>
                     <div id="categories" class="panel-group no-select"></div>
                 </div>
 
-                <div id="recipe" class="split split-horizontal no-select" data-help-title="Recipe pane" data-help="<p>The Recipe pane is where your chosen Operations are configured. If you are a programmer, think of these as functions. If you are not a programmer, these are like steps in a cake recipe. The Input data will be processed based on the Operations in your Recipe.</p><ul><li>To reorder, simply drag and drop the Operations into the order your require</li><li>To remove an operation, either double click it, or drag it outside of the Recipe pane</li></ul><p>The arguments (or 'Ingredients' in CyberChef terminology) can be configured to change how an Operation processes the data.</p>">
+                <div id="recipe" class="split split-horizontal no-select" data-help-title="配方面板" data-help="<p>配方面板用于配置你所选的操作。如果你是程序员，可以把这些操作看作函数；如果你不是程序员，可以把它们看作蛋糕配方中的各个步骤。输入数据会按照配方中的操作依次处理。</p><ul><li>要调整顺序，只需将操作拖放到你需要的次序</li><li>要移除某个操作，双击它，或将它拖出配方面板</li></ul><p>可以配置参数（CyberChef 术语中称为「Ingredients」）来改变操作处理数据的方式。</p>">
                     <div class="title no-select">
-                        Recipe
+                        配方
                         <span class="pane-controls hide-on-maximised-output">
-                            <button type="button" aria-label="Hide arguments" class="btn btn-primary bmd-btn-icon" id="hide-icon" data-toggle="tooltip" title="Hide arguments" hide-args="false" data-help-title="Hiding every Operation's argument view in a Recipe" data-help="Clicking 'Hide arguments' will hide all the argument views for every Operation in the Recipe, to save space when you have too many Operation in your Recipe">
+                            <button type="button" aria-label="隐藏参数" class="btn btn-primary bmd-btn-icon" id="hide-icon" data-toggle="tooltip" title="隐藏参数" hide-args="false" data-help-title="在配方中隐藏所有操作的参数视图" data-help="点击「隐藏参数」会隐藏配方中所有操作的参数视图，当配方中的操作过多时可以节省空间">
                                 <i class="material-icons">keyboard_arrow_up</i>
                             </button>
-                            <button type="button" aria-label="Save recipe" class="btn btn-primary bmd-btn-icon" id="save" data-toggle="tooltip" title="Save recipe" data-help-title="Saving a recipe" data-help="<p>Recipes can be represented in a few different formats and saved for use at a later date. You can either copy the Recipe configuration and save it somewhere offline for later use, or use your browser's local storage.</p><ul><li><b>Deep link:</b> The easiest way to share a CyberChef Recipe is to copy the deep link, either from the address bar (which is updated as the Recipe or Input changes), or from the 'Save recipe' pane. When you visit this link, the Recipe and Input will be populated from where you left off.</li><li><b>Chef format:</b> This custom format is designed to be compact and easily readable. It is the format used in CyberChef's URL, so it largely uses characters that do not have to be escaped in URL encoding, making it a little easier to understand what a CyberChef URL contains.</li><li><b>Clean JSON:</b> This JSON format uses whitespace and indentation in a way that makes the Recipe easy to read.</li><li><b>Compact JSON:</b> This is the most compact way that the Recipe can be represented in JSON.</li><li><b>Local storage:</b> Alternatively, you can enter a name into the 'Recipe name' field and save to your browser's local storage. The Recipe will then be available to load from the 'Load Recipe' pane as long as you are using the same browser profile. Be aware that if your browser profile is cleaned, you may lose this data.</li></ul>">
+                            <button type="button" aria-label="保存配方" class="btn btn-primary bmd-btn-icon" id="save" data-toggle="tooltip" title="保存配方" data-help-title="保存配方" data-help="<p>配方可以用几种不同的格式表示，并保存下来供日后使用。你可以复制配方配置并保存到离线的某个地方以便后用，也可以使用浏览器的本地存储。</p><ul><li><b>深链接：</b>分享 CyberChef 配方最简单的方法是复制深链接，可以从地址栏（它会随配方或输入的变化而更新）复制，也可以从「保存配方」面板复制。访问该链接时，配方和输入会恢复到你上次离开时的状态。</li><li><b>Chef 格式：</b>这种自定义格式设计得紧凑且易于阅读。它是 CyberChef 的 URL 中使用的格式，因此主要使用无需在 URL 编码中转义的字符，让人更容易看懂 CyberChef URL 中包含什么内容。</li><li><b>整洁 JSON：</b>这种 JSON 格式通过空白和缩进让配方易于阅读。</li><li><b>紧凑 JSON：</b>这是用 JSON 表示配方最紧凑的方式。</li><li><b>本地存储：</b>此外，你也可以在「配方名称」字段中输入名称，保存到浏览器的本地存储。只要使用同一浏览器配置文件，之后就可以从「加载配方」面板中加载该配方。请注意，如果浏览器配置文件被清理，你可能会丢失这些数据。</li></ul>">
                                 <i class="material-icons" aria-hidden="true">save</i>
                             </button>
-                            <button type="button" aria-label="Load recipe" class="btn btn-primary bmd-btn-icon" id="load" data-toggle="tooltip" title="Load recipe" data-help-title="Loading a recipe" data-help="<p>Saved recipes can be loaded using one of the following methods:</p><ul><li>If you have a CyberChef deep link, simply visit that link and the Recipe and Input will be populated automatically.</li><li>If you have a Recipe string in any of the accepted formats, paste it into the 'Load recipe' pane textbox and click 'Load'.</li><li>If you have saved a Recipe to your browser's local storage, it should be available in the dropdown menu in the 'Load recipe' pane. If it is not there, you may not be using the same browser profile, or your profile may have been cleared.</li></ul>">
+                            <button type="button" aria-label="加载配方" class="btn btn-primary bmd-btn-icon" id="load" data-toggle="tooltip" title="加载配方" data-help-title="加载配方" data-help="<p>已保存的配方可以通过以下任一方法加载：</p><ul><li>如果你有 CyberChef 深链接，直接访问该链接，配方和输入会自动填入。</li><li>如果你有任意受支持格式的配方字符串，将其粘贴到「加载配方」面板的文本框中，然后点击「加载」。</li><li>如果你已将配方保存到浏览器的本地存储，它应出现在「加载配方」面板的下拉菜单中。如果没有出现，可能是你使用的不是同一个浏览器配置文件，或配置文件已被清除。</li></ul>">
                                 <i class="material-icons" aria-hidden="true">folder</i>
                             </button>
-                            <button type="button" aria-label="Clear recipe" class="btn btn-primary bmd-btn-icon" id="clr-recipe" data-toggle="tooltip" title="Clear recipe" data-help-title="Clearing a recipe" data-help="Clicking the 'Clear recipe' button will remove all operations from the Recipe. It will not clear the Input, but it will trigger a Bake if Auto-bake is turned on, which will change the value of the Output.">
+                            <button type="button" aria-label="清空配方" class="btn btn-primary bmd-btn-icon" id="clr-recipe" data-toggle="tooltip" title="清空配方" data-help-title="清空配方" data-help="点击「清空配方」按钮会移除配方中的所有操作。它不会清空输入，但如果开启了自动烘焙，会触发一次烘焙，从而改变输出的内容。">
                                 <i class="material-icons" aria-hidden="true">delete</i>
                             </button>
                         </span>
@@ -200,20 +200,20 @@
 
                     <div id="controls" class="no-select hide-on-maximised-output">
                         <div id="controls-content">
-                            <button type="button" class="mx-2 btn btn-lg btn-secondary" id="step" data-toggle="tooltip" title="Step through the recipe" data-help-title="Stepping through the Recipe" data-help="<p>The Step button allows you to execute one operation at a time, rather than running the whole Recipe from beginning to end.</p><p>Step allows you to inspect the data at each stage of the Recipe and understand what is being passed to the next operation.</p>">
-                                Step
+                            <button type="button" class="mx-2 btn btn-lg btn-secondary" id="step" data-toggle="tooltip" title="单步执行配方" data-help-title="单步执行配方" data-help="<p>「单步」按钮让你一次只执行一个操作，而不是从头到尾运行整个配方。</p><p>单步让你检查配方每个阶段的数据，了解传递到下一个操作的是什么内容。</p>">
+                                单步
                             </button>
 
-                            <button type="button" class="mx-2 btn btn-lg btn-success btn-raised btn-block" id="bake" data-help-title="Baking" data-help="<p>Baking causes CyberChef to run the Recipe against your data. This involves three steps:</p><ol><li>The data in the Input is encoded into bytes using the character encoding selected in the Input status bar.</li><li>The data is run through each of the operations in the Recipe in turn with the output of one operation being fed into the next operation as its input.</li><li>The outcome of the final operation in the Recipe is decoded into Output text using the character encoding selected in the Output status bar.</li></ol><p>If there are multiple Inputs, the Bake button causes every Input to be baked simultaneously.</p>">
-                                <img aria-hidden="true" src="<%- require('../static/images/cook_male-32x32.png') %>" alt="Chef Icon"/>
-                                <span>Bake!</span>
+                            <button type="button" class="mx-2 btn btn-lg btn-success btn-raised btn-block" id="bake" data-help-title="烘焙" data-help="<p>烘焙会让 CyberChef 用配方处理你的数据，包括三个步骤：</p><ol><li>输入中的数据会按照输入状态栏中选择的字符编码编码为字节。</li><li>数据依次经过配方中的每个操作，前一个操作的输出作为下一个操作的输入。</li><li>配方中最后一个操作的结果会按照输出状态栏中选择的字符编码解码为输出文本。</li></ol><p>如果有多个输入，烘焙按钮会同时烘焙每一个输入。</p>">
+                                <img aria-hidden="true" src="<%- require('../static/images/cook_male-32x32.png') %>" alt="厨师图标"/>
+                                <span>烘焙！</span>
                             </button>
 
                             <div class="form-group" style="display: contents;">
-                                <div class="mx-1 checkbox" data-help-title="Auto-bake" data-help="<p>When Auto-bake is turned on, CyberChef will bake the Input using the Recipe whenever anything in the Input or Recipe changes.</p>This includes:<ul><li>Adding or removing operations</li><li>Modifying operation arguments</li><li>Editing the Input</li><li>Changing the Input character encoding</li></ul><p>If there are multiple inputs, only the currently active tab will be baked when Auto-bake triggers. You can bake all inputs manually using the Bake button.</p>">
+                                <div class="mx-1 checkbox" data-help-title="自动烘焙" data-help="<p>开启自动烘焙后，只要输入或配方中的任何内容发生变化，CyberChef 就会用配方烘焙输入。</p>这包括：<ul><li>添加或移除操作</li><li>修改操作参数</li><li>编辑输入</li><li>更改输入的字符编码</li></ul><p>如果有多个输入，自动烘焙触发时只会烘焙当前活动的标签页。你可以使用烘焙按钮手动烘焙所有输入。</p>">
                                     <label id="auto-bake-label">
                                         <input type="checkbox" checked="checked" id="auto-bake">
-                                        <br>Auto Bake
+                                        <br>自动烘焙
                                     </label>
                                 </div>
                             </div>
@@ -222,26 +222,26 @@
                 </div>
 
                 <div class="split split-horizontal" id="IO">
-                    <div id="input" class="split no-select" data-help-title="Input pane" data-help="<p>Input data can be entered by typing it in, pasting it in, dragging it in, or using the 'Load file' or 'Load folder' buttons.</p><p>CyberChef does its best to represent data as accurately as possible to ensure you know exactly what you are working with. Non-printable characters are represented using control character pictures, for example a null byte (0x00) is displayed like this: <span title='Control character null' aria-label='Control character null' class='cm-specialChar'>␀</span>.</p>">
+                    <div id="input" class="split no-select" data-help-title="输入面板" data-help="<p>输入数据可以通过键入、粘贴、拖入，或使用「加载文件」和「加载文件夹」按钮来添加。</p><p>CyberChef 会尽力尽可能准确地表示数据，以确保你清楚自己正在处理什么。不可打印字符用控制字符图形表示，例如空字节（0x00）显示为：<span title='Control character null' aria-label='Control character null' class='cm-specialChar'>␀</span>。</p>">
                         <div class="title no-select">
-                            <label for="input-text">Input</label>
+                            <label for="input-text">输入</label>
                             <span class="pane-controls">
                                 <div class="io-info" id="input-files-info"></div>
-                                <button type="button" aria-label="Add new input tab" class="btn btn-primary bmd-btn-icon" id="btn-new-tab" data-toggle="tooltip" title="Add a new input tab" data-help-title="Tabs" data-help="<p>New tabs can be created to support multiple Inputs. These tabs have their own associated character encodings and EOL separators, as defined in their status bars.</p><p>The deep link in the URL bar only contains information about the currently active tab.</p>">
+                                <button type="button" aria-label="新建输入标签页" class="btn btn-primary bmd-btn-icon" id="btn-new-tab" data-toggle="tooltip" title="新建一个输入标签页" data-help-title="标签页" data-help="<p>可以新建标签页来支持多个输入。这些标签页各自拥有相关的字符编码和换行符分隔符，并在各自的状态栏中显示。</p><p>地址栏中的深链接只包含当前活动标签页的信息。</p>">
                                     <i class="material-icons" aria-hidden="true">add</i>
                                 </button>
-                                <button type="button" aria-label="Open folder as input" class="btn btn-primary bmd-btn-icon" id="btn-open-folder" data-toggle="tooltip" title="Open folder as input" data-help-title="Opening a folder" data-help="<p>You can open a whole folder into CyberChef, which will result in each file being loaded into a separate Input tab.</p><p>CyberChef can handle lots of Input files, but be aware that performance may suffer, especially if the files are large in size.</p><p>Folders can also be loaded by dragging them over the Input pane and dropping them.</p>">
+                                <button type="button" aria-label="打开文件夹作为输入" class="btn btn-primary bmd-btn-icon" id="btn-open-folder" data-toggle="tooltip" title="打开文件夹作为输入" data-help-title="打开文件夹" data-help="<p>你可以把整个文件夹打开到 CyberChef 中，其中每个文件都会加载到一个单独的输入标签页。</p><p>CyberChef 能处理大量输入文件，但请注意性能可能会下降，尤其是文件较大时。</p><p>也可以将文件夹拖放到输入面板上来加载。</p>">
                                     <i class="material-icons" aria-hidden="true">folder_open</i>
                                     <input type="file" id="open-folder" style="display: none" multiple directory webkitdirectory>
                                 </button>
-                                <button type="button" aria-label="Open file as input" class="btn btn-primary bmd-btn-icon" id="btn-open-file" data-toggle="tooltip" title="Open file as input" data-help-title="Opening a file" data-help="<p>Files can be loaded into CyberChef individually or in groups, either using the 'Open file as input' button, or by dragging and dropping them over the Input pane.</p><p>CyberChef can handle reasonably large files (at least 500MB, depending on hardware), but performance may be impacted and some Operations will run very slowly over large Inputs.</p>">
+                                <button type="button" aria-label="打开文件作为输入" class="btn btn-primary bmd-btn-icon" id="btn-open-file" data-toggle="tooltip" title="打开文件作为输入" data-help-title="打开文件" data-help="<p>文件可以单个或批量加载到 CyberChef 中，使用「打开文件作为输入」按钮，或将文件拖放到输入面板上均可。</p><p>CyberChef 能处理相当大的文件（至少 500MB，取决于硬件），但性能可能会受影响，某些操作在处理大输入时会运行得很慢。</p>">
                                     <i class="material-icons" aria-hidden="true">input</i>
                                     <input type="file" id="open-file" style="display: none" multiple>
                                 </button>
-                                <button type="button" aria-label="Clear input and output" class="btn btn-primary bmd-btn-icon" id="clr-io" data-toggle="tooltip" title="Clear input and output" data-help-title="Clearing the Input and Output" data-help="Clicking the 'Clear input and output' button will remove all Inputs and Outputs. It will not clear the Recipe.">
+                                <button type="button" aria-label="清空输入和输出" class="btn btn-primary bmd-btn-icon" id="clr-io" data-toggle="tooltip" title="清空输入和输出" data-help-title="清空输入和输出" data-help="点击「清空输入和输出」按钮会移除所有输入和输出。它不会清空配方。">
                                     <i class="material-icons" aria-hidden="true">delete</i>
                                 </button>
-                                <button type="button" aria-label="Reset pane layout" class="btn btn-primary bmd-btn-icon" id="reset-layout" data-toggle="tooltip" title="Reset pane layout" data-help-title="Resetting the pane layout" data-help="CyberChef's panes can be resized to suit your area of focus. This button will reset the pane sizes to their default configuration.">
+                                <button type="button" aria-label="重置面板布局" class="btn btn-primary bmd-btn-icon" id="reset-layout" data-toggle="tooltip" title="重置面板布局" data-help-title="重置面板布局" data-help="可以调整 CyberChef 各面板的大小，以适合你关注的区域。此按钮会将面板大小恢复为默认配置。">
                                     <i class="material-icons" aria-hidden="true">view_compact</i>
                                 </button>
                             </span>
@@ -257,13 +257,13 @@
                                 </span>
                                 <div class="dropdown-menu" aria-labelledby="btn-input-tab-dropdown">
                                     <a id="btn-go-to-input-tab" class="dropdown-item">
-                                        Go to tab
+                                        转到标签页
                                     </a>
                                     <a id="btn-find-input-tab" class="dropdown-item">
-                                        Find tab
+                                        查找标签页
                                     </a>
                                     <a id="btn-close-all-tabs" class="dropdown-item">
-                                        Close all tabs
+                                        关闭所有标签页
                                     </a>
                                 </div>
                                 <span id="btn-next-input-tab" class="input-tab-buttons">
@@ -276,34 +276,34 @@
                         </div>
                     </div>
 
-                    <div id="output" class="split" data-help-title="Output pane" data-help="<p>This pane displays the results of the Recipe after it has processed your Input.</p><p>CyberChef does its best to represent data as accurately as possible to ensure you know exactly what you are working with. Non-printable characters are represented using control character pictures, for example a null byte (0x00) is displayed like this: <span title='Control character null' aria-label='Control character null' class='cm-specialChar'>␀</span>.</p><p>When copying these characters from the Output, the original byte value will be copied into your clipboard, rather than the control character picture itself.</p>">
+                    <div id="output" class="split" data-help-title="输出面板" data-help="<p>此面板显示配方处理完你的输入后的结果。</p><p>CyberChef 会尽力尽可能准确地表示数据，以确保你清楚自己正在处理什么。不可打印字符用控制字符图形表示，例如空字节（0x00）显示为：<span title='Control character null' aria-label='Control character null' class='cm-specialChar'>␀</span>。</p><p>从输出中复制这些字符时，复制到剪贴板的是原始字节值，而不是控制字符图形本身。</p>">
                         <div class="title no-select">
-                            <label for="output-text">Output</label>
+                            <label for="output-text">输出</label>
                             <span class="pane-controls">
                                 <div class="io-info" id="bake-info"></div>
-                                <button type="button" class="btn btn-primary bmd-btn-icon" id="save-all-to-file" data-toggle="tooltip" title="Save all outputs to a zip file" style="display: none" data-help-title="Saving all outputs to a zip file" data-help="<p>When operating with multiple tabbed Inputs and Outputs, you can use this button to save off all the Outputs at once in a ZIP file.</p><p>Use the 'Bake' button to bake all Inputs at once.</p><p>You will be given the choice to specify the file extension for the Outputs, or you can let CyberChef attempt to detect the filetype of each one. If an Output's type is not clear, CyberChef will use the '.dat' extension.</p>">
+                                <button type="button" class="btn btn-primary bmd-btn-icon" id="save-all-to-file" data-toggle="tooltip" title="将所有输出保存为 zip 文件" style="display: none" data-help-title="将所有输出保存为 zip 文件" data-help="<p>当使用多个带标签页的输入和输出时，可以使用此按钮一次性将所有输出保存为 ZIP 文件。</p><p>使用「烘焙」按钮可一次性烘焙所有输入。</p><p>你可以选择为输出指定文件扩展名，也可以让 CyberChef 尝试检测每个输出的文件类型。如果无法确定某个输出的类型，CyberChef 将使用「.dat」扩展名。</p>">
                                         <i class="material-icons">archive</i>
                                     </button>
-                                <button type="button" aria-label="save" class="btn btn-primary bmd-btn-icon" id="save-to-file" data-toggle="tooltip" title="Save output to file" data-help-title="Saving output to a file" data-help="The currently active Output can be saved to a file. You will be asked to specify a filename. CyberChef will attempt to guess the correct file extension based on the data. If a file type cannot be detected, the extension defaults to '.dat' but can be changed manually.">
+                                <button type="button" aria-label="保存" class="btn btn-primary bmd-btn-icon" id="save-to-file" data-toggle="tooltip" title="将输出保存到文件" data-help-title="将输出保存到文件" data-help="当前活动的输出可以保存为文件。系统会要求你指定文件名。CyberChef 会根据数据尝试推测正确的文件扩展名。如果无法检测出文件类型，扩展名默认为「.dat」，但可以手动更改。">
                                     <i class="material-icons" aria-hidden="true">save</i>
                                 </button>
-                                <button type="button" aria-label="copy content" class="btn btn-primary bmd-btn-icon" id="copy-output" data-toggle="tooltip" title="Copy raw output to the clipboard" data-help-title="Copying raw output to the clipboard" data-help="<p>Data can be copied from the Output in the normal way by selecting text and copying it. This button provides a quick way of copying the entire output to the clipboard without having to select it. It directly copies the raw data rather than selecting text in the Output editor. Each method will have the same result, but the button may be more efficient for large Outputs as it does not require any DOM interaction.</p>">
+                                <button type="button" aria-label="复制内容" class="btn btn-primary bmd-btn-icon" id="copy-output" data-toggle="tooltip" title="将原始输出复制到剪贴板" data-help-title="将原始输出复制到剪贴板" data-help="<p>可以按常规方式从输出中复制数据：选中文本并复制。此按钮提供了一种快捷方式，无需选中即可将全部输出复制到剪贴板。它直接复制原始数据，而不是选中输出编辑器中的文本。两种方法结果相同，但对于较大的输出，此按钮可能更高效，因为它不需要任何 DOM 交互。</p>">
                                     <i class="material-icons" aria-hidden="true">content_copy</i>
                                 </button>
-                                <button type="button" aria-label="replace input with output" class="btn btn-primary bmd-btn-icon" id="switch" data-toggle="tooltip" title="Replace input with output" data-help-title="Replacing input with output" data-help="<p>This button moves the currently active Output data into the currently active Input tab, overwriting whatever data was already there.</p><p>The Input character encoding and EOL sequence will be changed to match the current Output values, so that the data is interpreted correctly.</p>">
+                                <button type="button" aria-label="用输出替换输入" class="btn btn-primary bmd-btn-icon" id="switch" data-toggle="tooltip" title="用输出替换输入" data-help-title="正在用输出替换输入" data-help="<p>此按钮会将当前活动的输出数据移入当前活动的输入标签页，并覆盖其中已有的数据。</p><p>输入的字符编码与换行符序列将改为与当前输出一致，以便数据被正确解释。</p>">
                                     <i class="material-icons" aria-hidden="true">open_in_browser</i>
                                 </button>
-                                <button type="button" aria-label="maximise output pane" class="btn btn-primary bmd-btn-icon" id="maximise-output" data-toggle="tooltip" title="Maximise output pane" data-help-title="Maximising the Output pane" data-help="This button allows you to view the Output pane at maximum size, hiding the Operations, Recipe and Input panes. You can restore the pane to its normal size by clicking the same button again.">
+                                <button type="button" aria-label="最大化输出窗格" class="btn btn-primary bmd-btn-icon" id="maximise-output" data-toggle="tooltip" title="最大化输出窗格" data-help-title="正在最大化输出窗格" data-help="此按钮可以最大尺寸查看输出窗格，同时隐藏操作、配方和输入窗格。再次点击同一按钮即可将窗格恢复为正常大小。">
                                     <i class="material-icons" aria-hidden="true">fullscreen</i>
                                 </button>
                             </span>
 
-                            <button type="button" class="btn btn-primary bmd-btn-icon hidden" id="magic" data-toggle="tooltip" title="Magic!" data-html="true" data-help-title="CyberChef Magic!" data-help="<p>One of CyberChef's best features is its ability to automatically detect which Operations might make more sense of your data. The Magic button appears when CyberChef has a suggested Operation for you based on the data in the Output.</p><p>Clicking on the button will add the suggested Operation(s) to your Recipe.</p><p>This background Magic detection will inspect your Output up to three levels deep and attempt to unwrap it using a range of techniques. For more control, use the 'Magic' operation, which allows you to configure greater depth and filter based on various parameters.</p><p>Further information about CyberChef Magic can be found <a href='https://github.com/gchq/CyberChef/wiki/Automatic-detection-of-encoded-data-using-CyberChef-Magic'>here</a>.</p>">
+                            <button type="button" class="btn btn-primary bmd-btn-icon hidden" id="magic" data-toggle="tooltip" title="魔术！" data-html="true" data-help-title="CyberChef 魔术！" data-help="<p>CyberChef 最出色的功能之一，是能够自动检测哪些操作可能让你的数据更有意义。当 CyberChef 根据输出中的数据为你推荐了操作时，魔术按钮就会出现。</p><p>点击该按钮会将建议的操作添加到你的配方中。</p><p>这种后台魔术检测最多会探查输出的三层内容，并尝试用一系列技术将其层层解开。如需更多控制，可使用「魔术」操作，它可以配置更大的深度，并根据多种参数进行筛选。</p><p>有关 CyberChef 魔术的更多信息，请参阅<a href='https://github.com/gchq/CyberChef/wiki/Automatic-detection-of-encoded-data-using-CyberChef-Magic'>此处</a>。</p>">
                                 <svg width="22" height="22" viewBox="0 0 24 24">
                                     <path d="M7.5,5.6L5,7L6.4,4.5L5,2L7.5,3.4L10,2L8.6,4.5L10,7L7.5,5.6M19.5,15.4L22,14L20.6,16.5L22,19L19.5,17.6L17,19L18.4,16.5L17,14L19.5,15.4M22,2L20.6,4.5L22,7L19.5,5.6L17,7L18.4,4.5L17,2L19.5,3.4L22,2M13.34,12.78L15.78,10.34L13.66,8.22L11.22,10.66L13.34,12.78M14.37,7.29L16.71,9.63C17.1,10 17.1,10.65 16.71,11.04L5.04,22.71C4.65,23.1 4,23.1 3.63,22.71L1.29,20.37C0.9,20 0.9,19.35 1.29,18.96L12.96,7.29C13.35,6.9 14,6.9 14.37,7.29Z" />
                                 </svg>
                             </button>
-                            <span id="stale-indicator" class="hidden" data-toggle="tooltip" title="The output is stale. The input or recipe has changed since this output was generated. Bake again to get the new value." data-help-title="Staleness indicator" data-help="The staleness indicator is displayed when the Recipe or Input has changed but the Output has not yet been updated to reflect this. It is most commonly displayed when Auto-bake is turned off and indicates that you need to Bake in order to see an accurate Output.">
+                            <span id="stale-indicator" class="hidden" data-toggle="tooltip" title="输出已过期。自该输出生成后，输入或配方已发生变化。请重新烘焙以获取新值。" data-help-title="过期指示器" data-help="当配方或输入已经改变，而输出尚未相应更新时，会显示过期指示器。它最常出现在关闭自动烘焙的情况下，表示你需要烘焙才能看到准确的输出。">
                                 <i class="material-icons">access_time</i>
                             </span>
                         </div>
@@ -318,10 +318,10 @@
                                 </span>
                                 <div class="dropdown-menu" aria-labelledby="btn-input-tab-dropdown">
                                     <a id="btn-go-to-output-tab" class="dropdown-item">
-                                        Go to tab
+                                        转到标签页
                                     </a>
                                     <a id="btn-find-output-tab" class="dropdown-item">
-                                        Find tab
+                                        查找标签页
                                     </a>
                                 </div>
                                 <span id="btn-next-output-tab" class="output-tab-buttons">
@@ -333,7 +333,7 @@
                             <div id="output-text"></div>
                             <div id="output-loader">
                                 <div id="output-loader-animation">
-                                    <object id="bombe" data="<%- require('../static/images/bombe.svg') %>" width="100%" height="100%" data-help-title="Loading animation" data-help="This loading animation shows an accurate representation of how rotors moved on The Bombe, an electro-mechanical device built at Bletchley Park in 1939 by Alan Turing with refinements by Gordon Welchman in 1940. The Bombe was used by the Government Code and Cipher School (the precursor to GCHQ) to discover daily settings of Enigma machines used by the German military in World War 2.<br><br>More information can be found on <a href='https://wikipedia.org/wiki/Bombe'>Wikipedia</a>."></object>
+                                    <object id="bombe" data="<%- require('../static/images/bombe.svg') %>" width="100%" height="100%" data-help-title="加载动画" data-help="此加载动画真实还原了 Bombe（炸弹机）上转子的运动方式。Bombe 是一台机电设备，由 Alan Turing 于 1939 年设计、Gordon Welchman 于 1940 年改进，建造于布莱切利园。英国政府密码学校（GCHQ 的前身）使用 Bombe 来破解第二次世界大战中德军 Enigma 密码机每天使用的设置。<br><br>更多信息请参阅 <a href='https://wikipedia.org/wiki/Bombe'>Wikipedia</a>。"></object>
                                 </div>
                                 <div class="loading-msg"></div>
                             </div>
@@ -347,19 +347,19 @@
             <div class="modal-dialog modal-lg" role="document">
                 <div class="modal-content" data-help-proxy="#save">
                     <div class="modal-header">
-                        <h5 class="modal-title">Save recipe</h5>
+                        <h5 class="modal-title">保存配方</h5>
                     </div>
                     <div class="modal-body">
                         <div class="form-group">
                             <ul class="nav nav-tabs" role="tablist">
                                 <li class="nav-item">
-                                    <a class="nav-link active" href="#chef-format" role="tab" data-toggle="tab">Chef format</a>
+                                    <a class="nav-link active" href="#chef-format" role="tab" data-toggle="tab">Chef 格式</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link" href="#clean-json" role="tab" data-toggle="tab">Clean JSON</a>
+                                    <a class="nav-link" href="#clean-json" role="tab" data-toggle="tab">整洁 JSON</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link" href="#compact-json" role="tab" data-toggle="tab">Compact JSON</a>
+                                    <a class="nav-link" href="#compact-json" role="tab" data-toggle="tab">紧凑 JSON</a>
                                 </li>
                             </ul>
                             <div class="tab-content" id="save-texts">
@@ -375,24 +375,24 @@
                             </div>
                         </div>
                         <div class="form-group">
-                            <label for="save-name" class="bmd-label-floating">Recipe name</label>
+                            <label for="save-name" class="bmd-label-floating">配方名称</label>
                             <input type="text" class="form-control" id="save-name">
-                            <span class="bmd-help">Save your recipe to local storage using this name, or copy it to load later</span>
+                            <span class="bmd-help">使用此名称将配方保存到本地存储，或复制下来以便稍后加载</span>
                         </div>
                     </div>
                     <div class="modal-footer" id="save-footer">
-                        <button type="button" class="btn btn-primary" id="save-button" data-dismiss="modal">Save</button>
-                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Done</button>
+                        <button type="button" class="btn btn-primary" id="save-button" data-dismiss="modal">保存</button>
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">完成</button>
                     </div>
                     <div class="modal-body">
                         <div class="form-group" id="save-link-group">
-                            <h6 style="display: inline">Deep link</h6>
+                            <h6 style="display: inline">深链接</h6>
                             <div class="save-link-options">
                                 <label class="checkbox-inline">
-                                    <input type="checkbox" id="save-link-recipe-checkbox" checked> Include recipe
+                                    <input type="checkbox" id="save-link-recipe-checkbox" checked> 包含配方
                                 </label>
                                 <label class="checkbox-inline">
-                                    <input type="checkbox" id="save-link-input-checkbox" checked> Include input
+                                    <input type="checkbox" id="save-link-input-checkbox" checked> 包含输入
                                 </label>
                             </div>
                             <br><br>
@@ -407,24 +407,24 @@
             <div class="modal-dialog modal-lg" role="document">
                 <div class="modal-content" data-help-proxy="#load">
                     <div class="modal-header">
-                        <h5 class="modal-title">Load recipe</h5>
+                        <h5 class="modal-title">加载配方</h5>
                     </div>
                     <div class="modal-body">
                         <div class="form-group">
-                            <label for="load-name" class="bmd-label-floating">Recipe name</label>
+                            <label for="load-name" class="bmd-label-floating">配方名称</label>
                             <select class="form-control" id="load-name"></select>
-                            <span class="bmd-help">Load your recipe from local storage by selecting its name from the drop-down</span>
+                            <span class="bmd-help">从下拉菜单中选择名称，即可从本地存储加载你的配方</span>
                         </div>
                         <div class="form-group">
-                            <label for="load-text" class="bmd-label-floating">Recipe</label>
+                            <label for="load-text" class="bmd-label-floating">配方</label>
                             <textarea class="form-control" id="load-text" rows="5"></textarea>
-                            <span class="bmd-help">Load your recipe by pasting it into this box</span>
+                            <span class="bmd-help">将配方粘贴到此框中即可加载</span>
                         </div>
                     </div>
                     <div class="modal-footer">
-                        <button type="button" class="btn btn-primary" id="load-button" data-dismiss="modal">Load</button>
-                        <button type="button" class="btn btn-danger" id="load-delete-button">Delete</button>
-                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancel</button>
+                        <button type="button" class="btn btn-primary" id="load-button" data-dismiss="modal">加载</button>
+                        <button type="button" class="btn btn-danger" id="load-delete-button">删除</button>
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">取消</button>
                     </div>
                 </div>
             </div>
@@ -434,105 +434,105 @@
             <div class="modal-dialog modal-lg" role="document">
                 <div class="modal-content" data-help-proxy="#options">
                     <div class="modal-header">
-                        <h5 class="modal-title">Options</h5>
+                        <h5 class="modal-title">选项</h5>
                     </div>
                     <div class="modal-body" id="options-body">
-                        <p style="font-weight: bold">Please note that these options will persist between sessions.</p>
+                        <p style="font-weight: bold">请注意，这些选项将在各次会话之间保留。</p>
 
                         <div class="form-group option-item">
-                            <label for="theme" class="bmd-label-floating"> Theme (only supported in modern browsers)</label>
+                            <label for="theme" class="bmd-label-floating"> 主题（仅支持现代浏览器）</label>
                             <select class="form-control" option="theme" id="theme">
-                                <option value="classic">Classic</option>
-                                <option value="dark">Dark</option>
+                                <option value="classic">经典</option>
+                                <option value="dark">深色</option>
                                 <option value="geocities">GeoCities</option>
-                                <option value="solarizedDark">Solarized Dark</option>
-                                <option value="solarizedLight">Solarized Light</option>
+                                <option value="solarizedDark">Solarized 深色</option>
+                                <option value="solarizedLight">Solarized 浅色</option>
                             </select>
                         </div>
 
                         <div class="form-group option-item">
-                            <label for="logLevel" class="bmd-label-floating">Console logging level</label>
+                            <label for="logLevel" class="bmd-label-floating">控制台日志级别</label>
                             <select class="form-control" option="logLevel" id="logLevel">
-                                <option value="silent">Silent</option>
-                                <option value="error">Error</option>
-                                <option value="warn">Warn</option>
-                                <option value="info">Info</option>
-                                <option value="debug">Debug</option>
-                                <option value="trace">Trace</option>
+                                <option value="silent">静默</option>
+                                <option value="error">错误</option>
+                                <option value="warn">警告</option>
+                                <option value="info">信息</option>
+                                <option value="debug">调试</option>
+                                <option value="trace">跟踪</option>
                             </select>
                         </div>
 
                         <div class="checkbox option-item">
                             <label for="updateUrl">
                                 <input type="checkbox" option="updateUrl" id="updateUrl" checked>
-                                Update the URL when the input or recipe changes
+                                输入或配方变化时更新 URL
                             </label>
                         </div>
 
                         <div class="checkbox option-item">
                             <label for="showHighlighter">
                                 <input type="checkbox" option="showHighlighter" id="showHighlighter" checked>
-                                Highlight selected bytes in output and input (when possible)
+                                在输出和输入中高亮选中的字节（如有可能）
                             </label>
                         </div>
 
                         <div class="checkbox option-item">
                             <label for="wordWrap">
                                 <input type="checkbox" option="wordWrap" id="wordWrap" checked>
-                                Word wrap the input and output
+                                输入和输出自动换行
                             </label>
                         </div>
 
                         <div class="checkbox option-item mb-0">
                             <label for="showErrors">
                                 <input type="checkbox" option="showErrors" id="showErrors" checked>
-                                Show errors from operations (recommended)
+                                显示操作产生的错误（推荐）
                             </label>
                         </div>
 
                         <div class="form-group option-item">
-                            <label for="errorTimeout" class="bmd-label-floating">Operation error timeout in ms (0 for never)</label>
+                            <label for="errorTimeout" class="bmd-label-floating">操作错误超时（毫秒，0 表示永不超时）</label>
                             <input type="number" class="form-control" option="errorTimeout" id="errorTimeout">
                         </div>
 
                         <div class="checkbox option-item">
                             <label for="useMetaKey">
                                 <input type="checkbox" option="useMetaKey" id="useMetaKey">
-                                Use meta key for keybindings (Windows ⊞/Command ⌘)
+                                使用 Meta 键作为快捷键修饰键（Windows ⊞ / Command ⌘）
                             </label>
                         </div>
 
                         <div class="checkbox option-item">
                             <label for="autoMagic">
                                 <input type="checkbox" option="autoMagic" id="autoMagic">
-                                Attempt to detect encoded data automagically
+                                尝试自动检测编码数据
                             </label>
                         </div>
 
                         <div class="checkbox option-item">
                             <label for="imagePreview">
                                 <input type="checkbox" option="imagePreview" id="imagePreview">
-                                Render a preview of the input if it's detected to be an image
+                                如果检测到输入是图像，则渲染预览
                             </label>
                         </div>
 
                         <div class="checkbox option-item">
                             <label for="syncTabs">
                                 <input type="checkbox" option="syncTabs" id="syncTabs">
-                                Keep the current tab in sync between the input and output
+                                让输入与输出保持当前标签页同步
                             </label>
                         </div>
 
                         <div class="checkbox option-item">
                             <label for="showCatCount">
                                 <input type="checkbox" option="showCatCount" id="showCatCount">
-                                Show the number of operations in each category
+                                显示每个类别中的操作数量
                             </label>
                         </div>
                     </div>
                     <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" id="reset-options">Reset options to default</button>
-                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-secondary" id="reset-options">将选项重置为默认值</button>
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">关闭</button>
                     </div>
                 </div>
             </div>
@@ -542,13 +542,13 @@
             <div class="modal-dialog modal-lg" role="document">
                 <div class="modal-content" data-help-proxy="a[data-target='#catFavourites']">
                     <div class="modal-header">
-                        <h5 class="modal-title">Edit Favourites</h5>
+                        <h5 class="modal-title">编辑收藏</h5>
                     </div>
                     <div class="modal-body" id="favourites-body">
                         <ul>
-                            <li><span style="font-weight: bold">To add:</span> drag the operation over the favourites category and drop it</li>
-                            <li><span style="font-weight: bold">To reorder:</span> drag up and down in the list below</li>
-                            <li><span style="font-weight: bold">To remove:</span> hit the delete button or drag out of the list below</li>
+                            <li><span style="font-weight: bold">添加：</span> 将操作拖到收藏类别上并放下</li>
+                            <li><span style="font-weight: bold">重新排序：</span> 在下方列表中上下拖动</li>
+                            <li><span style="font-weight: bold">移除：</span> 点击删除按钮，或将其拖出下方列表</li>
                         </ul>
                         <br>
                         <ul id="edit-favourites-list" class="op-list"></ul>
@@ -556,9 +556,9 @@
                         </div>
                     </div>
                     <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-dismiss="modal" id="reset-favourites">Reset favourites to default</button>
-                        <button type="button" class="btn btn-success" data-dismiss="modal" id="save-favourites">Save</button>
-                        <button type="button" class="btn btn-danger" data-dismiss="modal">Cancel</button>
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal" id="reset-favourites">将收藏重置为默认值</button>
+                        <button type="button" class="btn btn-success" data-dismiss="modal" id="save-favourites">保存</button>
+                        <button type="button" class="btn btn-danger" data-dismiss="modal">取消</button>
                     </div>
                 </div>
             </div>
@@ -568,16 +568,16 @@
             <div class="modal-dialog modal-lg" role="document">
                 <div class="modal-content" data-help-proxy="#support">
                     <div class="modal-header">
-                        <h5 class="modal-title">CyberChef - The Cyber Swiss Army Knife</h5>
+                        <h5 class="modal-title">CyberChef - 网络瑞士军刀</h5>
                     </div>
                     <div class="modal-body">
-                        <img aria-hidden="true" class="about-img-left" src="<%- require('../static/images/cyberchef-128x128.png') %>" alt="CyberChef Logo"/>
+                        <img aria-hidden="true" class="about-img-left" src="<%- require('../static/images/cyberchef-128x128.png') %>" alt="CyberChef 标志"/>
                         <p class="subtext">
-                            Version <%= htmlWebpackPlugin.options.version %><br>
-                            Compile time: <%= htmlWebpackPlugin.options.compileTime %>
+                            版本 <%= htmlWebpackPlugin.options.version %><br>
+                            编译时间：<%= htmlWebpackPlugin.options.compileTime %>
                         </p>
                         <p>&copy; Crown Copyright 2016-<%= htmlWebpackPlugin.options.compileYear %>.</p>
-                        <p>Released under the Apache Licence, Version 2.0.</p>
+                        <p>依据 Apache 许可证 2.0 版发布。</p>
                         <p><a href="https://gitter.im/gchq/CyberChef">
                             <img src="<%- require('../static/images/gitter-badge.svg') %>">
                         </a></p>
@@ -585,113 +585,113 @@
                         <ul class="nav nav-tabs" role="tablist">
                             <li class="nav-item" role="presentation">
                                 <a id="tab-1" class="nav-link active" href="#faqs" aria-controls="profile" role="tab" data-toggle="tab">
-                                    FAQs
+                                    常见问题
                                 </a>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <a id="tab-2" class="nav-link" href="#report-bug" aria-controls="messages" role="tab" data-toggle="tab">
-                                    Report a bug
+                                    报告问题
                                 </a>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <a id="tab-3" class="nav-link" href="#about" aria-controls="messages" role="tab" data-toggle="tab">
-                                    About
+                                    关于
                                 </a>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <a id="tab-4" class="nav-link" href="#keybindings" aria-controls="messages" role="tab" data-toggle="tab">
-                                    Keybindings
+                                    快捷键
                                 </a>
                             </li>
                         </ul>
                         <div class="tab-content">
-                            <div role="tabpanel" class="tab-pane active" id="faqs" data-help-title="FAQ pane" data-help="The Frequently Asked Questions pane provides answers to some of the most common queries people have about CyberChef.">
+                            <div role="tabpanel" class="tab-pane active" id="faqs" data-help-title="常见问题窗格" data-help="常见问题窗格解答了人们对 CyberChef 最常见的疑问。">
                                 <br>
                                 <a class="btn btn-primary" data-toggle="collapse" data-target="#faq-contextual-help">
-                                    How does X feature work?
+                                    某项功能是如何工作的？
                                 </a>
                                 <div class="collapse" id="faq-contextual-help">
-                                    <p>CyberChef has a contextual help feature. Just hover your cursor over a feature that you want to learn more about and press <code>F1</code> on your keyboard to get some information about it. Give it a try by hovering over this text and pressing <code>F1</code> now!</code></p>
+                                    <p>CyberChef 提供情景化帮助功能。只需将光标悬停在你想了解的功能上，然后按键盘上的 <code>F1</code> 即可获取相关信息。试着将光标悬停在本段文字上，然后立即按下 <code>F1</code> 试试吧！</code></p>
                                 </div>
                                 <br>
 
                                 <a class="btn btn-primary" data-toggle="collapse" data-target="#faq-examples">
-                                    What sort of things can I do with CyberChef?
+                                    我能用 CyberChef 做哪些事情？
                                 </a>
                                 <div class="collapse" id="faq-examples">
-                                    <p>There are <span class="num-ops">hundreds of</span> operations in CyberChef allowing you to carry out simple and complex tasks easily. Here are some examples:</p>
+                                    <p>CyberChef 中有<span class="num-ops">数百个</span>操作，让你能轻松完成简单和复杂的任务。以下是一些示例：</p>
                                     <ul>
-                                        <li><a href="#recipe=From_Base64('A-Za-z0-9%2B/%3D',true)&input=VTI4Z2JHOXVaeUJoYm1RZ2RHaGhibXR6SUdadmNpQmhiR3dnZEdobElHWnBjMmd1">Decode a Base64-encoded string</a></li>
-                                        <li><a href="#recipe=Translate_DateTime_Format('Standard%20date%20and%20time','DD/MM/YYYY%20HH:mm:ss','UTC','dddd%20Do%20MMMM%20YYYY%20HH:mm:ss%20Z%20z','Australia/Queensland')&input=MTUvMDYvMjAxNSAyMDo0NTowMA">Convert a date and time to a different time zone</a></li>
-                                        <li><a href="#recipe=Parse_IPv6_address()&input=MjAwMTowMDAwOjQxMzY6ZTM3ODo4MDAwOjYzYmY6M2ZmZjpmZGQy">Parse a Teredo IPv6 address</a></li>
-                                        <li><a href="#recipe=From_Hexdump()Gunzip()&input=MDAwMDAwMDAgIDFmIDhiIDA4IDAwIDEyIGJjIGYzIDU3IDAwIGZmIDBkIGM3IGMxIDA5IDAwIDIwICB8Li4uLi6881cu/y7HwS4uIHwKMDAwMDAwMTAgIDA4IDA1IGQwIDU1IGZlIDA0IDJkIGQzIDA0IDFmIGNhIDhjIDQ0IDIxIDViIGZmICB8Li7QVf4uLdMuLsouRCFb/3wKMDAwMDAwMjAgIDYwIGM3IGQ3IDAzIDE2IGJlIDQwIDFmIDc4IDRhIDNmIDA5IDg5IDBiIDlhIDdkICB8YMfXLi6%2BQC54Sj8uLi4ufXwKMDAwMDAwMzAgIDRlIGM4IDRlIDZkIDA1IDFlIDAxIDhiIDRjIDI0IDAwIDAwIDAwICAgICAgICAgICB8TshObS4uLi5MJC4uLnw">Convert data from a hexdump, then decompress</a></li>
-                                        <li><a href="#recipe=RC4(%7B'option':'UTF8','string':'secret'%7D,'Hex','Hex')Disassemble_x86('64','Full%20x86%20architecture',16,0,true,true)&input=MjFkZGQyNTQwMTYwZWU2NWZlMDc3NzEwM2YyYTM5ZmJlNWJjYjZhYTBhYWJkNDE0ZjkwYzZjYWY1MzEyNzU0YWY3NzRiNzZiM2JiY2QxOTNjYjNkZGZkYmM1YTI2NTMzYTY4NmI1OWI4ZmVkNGQzODBkNDc0NDIwMWFlYzIwNDA1MDcxMzhlMmZlMmIzOTUwNDQ2ZGIzMWQyYmM2MjliZTRkM2YyZWIwMDQzYzI5M2Q3YTVkMjk2MmMwMGZlNmRhMzAwNzJkOGM1YTZiNGZlN2Q4NTlhMDQwZWVhZjI5OTczMzYzMDJmNWEwZWMxOQ">Decrypt and disassemble shellcode</a></li>
-                                        <li><a href="#recipe=Fork('%5C%5Cn','%5C%5Cn',false)From_UNIX_Timestamp('Seconds%20(s)')&input=OTc4MzQ2ODAwCjEwMTI2NTEyMDAKMTA0NjY5NjQwMAoxMDgxMDg3MjAwCjExMTUzMDUyMDAKMTE0OTYwOTYwMA">Display multiple timestamps as full dates</a></li>
-                                        <li><a href="#recipe=Fork('%5C%5Cn','%5C%5Cn',false)Conditional_Jump('1',false,'base64',10)To_Hex('Space')Return()Label('base64')To_Base64('A-Za-z0-9%2B/%3D')&input=U29tZSBkYXRhIHdpdGggYSAxIGluIGl0ClNvbWUgZGF0YSB3aXRoIGEgMiBpbiBpdA">Carry out different operations on data of different types</a></li>
-                                        <li><a href="#recipe=Register('key%3D(%5B%5C%5Cda-f%5D*)',true,false)Find_/_Replace(%7B'option':'Regex','string':'.*data%3D(.*)'%7D,'$1',true,false,true)RC4(%7B'option':'Hex','string':'$R0'%7D,'Hex','Latin1')&input=aHR0cDovL21hbHdhcmV6LmJpei9iZWFjb24ucGhwP2tleT0wZTkzMmE1YyZkYXRhPThkYjdkNWViZTM4NjYzYTU0ZWNiYjMzNGUzZGIxMQ">Use parts of the input as arguments to operations</a></li>
+                                        <li><a href="#recipe=From_Base64('A-Za-z0-9%2B/%3D',true)&input=VTI4Z2JHOXVaeUJoYm1RZ2RHaGhibXR6SUdadmNpQmhiR3dnZEdobElHWnBjMmd1">解码 Base64 编码的字符串</a></li>
+                                        <li><a href="#recipe=Translate_DateTime_Format('Standard%20date%20and%20time','DD/MM/YYYY%20HH:mm:ss','UTC','dddd%20Do%20MMMM%20YYYY%20HH:mm:ss%20Z%20z','Australia/Queensland')&input=MTUvMDYvMjAxNSAyMDo0NTowMA">把日期和时间转换到另一个时区</a></li>
+                                        <li><a href="#recipe=Parse_IPv6_address()&input=MjAwMTowMDAwOjQxMzY6ZTM3ODo4MDAwOjYzYmY6M2ZmZjpmZGQy">解析 Teredo IPv6 地址</a></li>
+                                        <li><a href="#recipe=From_Hexdump()Gunzip()&input=MDAwMDAwMDAgIDFmIDhiIDA4IDAwIDEyIGJjIGYzIDU3IDAwIGZmIDBkIGM3IGMxIDA5IDAwIDIwICB8Li4uLi6881cu/y7HwS4uIHwKMDAwMDAwMTAgIDA4IDA1IGQwIDU1IGZlIDA0IDJkIGQzIDA0IDFmIGNhIDhjIDQ0IDIxIDViIGZmICB8Li7QVf4uLdMuLsouRCFb/3wKMDAwMDAwMjAgIDYwIGM3IGQ3IDAzIDE2IGJlIDQwIDFmIDc4IDRhIDNmIDA5IDg5IDBiIDlhIDdkICB8YMfXLi6%2BQC54Sj8uLi4ufXwKMDAwMDAwMzAgIDRlIGM4IDRlIDZkIDA1IDFlIDAxIDhiIDRjIDI0IDAwIDAwIDAwICAgICAgICAgICB8TshObS4uLi5MJC4uLnw">转换十六进制转储格式的数据，然后解压</a></li>
+                                        <li><a href="#recipe=RC4(%7B'option':'UTF8','string':'secret'%7D,'Hex','Hex')Disassemble_x86('64','Full%20x86%20architecture',16,0,true,true)&input=MjFkZGQyNTQwMTYwZWU2NWZlMDc3NzEwM2YyYTM5ZmJlNWJjYjZhYTBhYWJkNDE0ZjkwYzZjYWY1MzEyNzU0YWY3NzRiNzZiM2JiY2QxOTNjYjNkZGZkYmM1YTI2NTMzYTY4NmI1OWI4ZmVkNGQzODBkNDc0NDIwMWFlYzIwNDA1MDcxMzhlMmZlMmIzOTUwNDQ2ZGIzMWQyYmM2MjliZTRkM2YyZWIwMDQzYzI5M2Q3YTVkMjk2MmMwMGZlNmRhMzAwNzJkOGM1YTZiNGZlN2Q4NTlhMDQwZWVhZjI5OTczMzYzMDJmNWEwZWMxOQ">解密并反汇编 shellcode</a></li>
+                                        <li><a href="#recipe=Fork('%5C%5Cn','%5C%5Cn',false)From_UNIX_Timestamp('Seconds%20(s)')&input=OTc4MzQ2ODAwCjEwMTI2NTEyMDAKMTA0NjY5NjQwMAoxMDgxMDg3MjAwCjExMTUzMDUyMDAKMTE0OTYwOTYwMA">把多个时间戳显示为完整日期</a></li>
+                                        <li><a href="#recipe=Fork('%5C%5Cn','%5C%5Cn',false)Conditional_Jump('1',false,'base64',10)To_Hex('Space')Return()Label('base64')To_Base64('A-Za-z0-9%2B/%3D')&input=U29tZSBkYXRhIHdpdGggYSAxIGluIGl0ClNvbWUgZGF0YSB3aXRoIGEgMiBpbiBpdA">对不同类型的数据执行不同的操作</a></li>
+                                        <li><a href="#recipe=Register('key%3D(%5B%5C%5Cda-f%5D*)',true,false)Find_/_Replace(%7B'option':'Regex','string':'.*data%3D(.*)'%7D,'$1',true,false,true)RC4(%7B'option':'Hex','string':'$R0'%7D,'Hex','Latin1')&input=aHR0cDovL21hbHdhcmV6LmJpei9iZWFjb24ucGhwP2tleT0wZTkzMmE1YyZkYXRhPThkYjdkNWViZTM4NjYzYTU0ZWNiYjMzNGUzZGIxMQ">把输入中的部分内容用作操作的参数</a></li>
                                     </ul>
                                 </div>
                                 <br>
 
                                 <a class="btn btn-primary" data-toggle="collapse" data-target="#faq-load-files">
-                                    Can I load input directly from files?
+                                    我能直接从文件加载输入吗？
                                 </a>
                                 <div class="collapse" id="faq-load-files">
-                                    <p>Yes! Just drag your file over the input box and drop it.</p>
-                                    <p>CyberChef can handle files up to around 2GB (depending on your browser), however some of the operations may take a very long time to run over this much data.</p>
-                                    <p>If the output is larger than a certain threshold (default <a href="#recipe=Multiply('Line%20feed')Convert_data_units('Bytes%20(B)','Mebibytes%20(MiB)')&input=MTAyNAoxMDI0">1MiB</a>), it will be presented to you as a file available for download. Slices of the file can be viewed in the output if you need to inspect them.</p>
+                                    <p>可以！只需把文件拖到输入框上松开即可。</p>
+                                    <p>CyberChef 可处理最大约 2GB 的文件（取决于你的浏览器），不过某些操作在处理这么多数据时可能会耗时很久。</p>
+                                    <p>如果输出超过某个阈值（默认 <a href="#recipe=Multiply('Line%20feed')Convert_data_units('Bytes%20(B)','Mebibytes%20(MiB)')&input=MTAyNAoxMDI0">1MiB</a>），就会以可下载的文件形式提供给你。如果你需要查看，可以在输出中浏览该文件的片段。</p>
                                 </div>
                                 <br>
 
                                 <a class="btn btn-primary" data-toggle="collapse" data-target="#faq-fork">
-                                    How do I run operation X over multiple inputs at once?
+                                    如何一次性对多个输入运行某个操作？
                                 </a>
                                 <div class="collapse" id="faq-fork">
-                                    <p>Maybe you have 10 timestamps that you want to parse or 16 encoded strings that all have the same key.</p>
-                                    <p>The 'Fork' operation (found in the 'Flow control' category) splits up the input line by line and runs all subsequent operations on each line separately. Each output is then displayed on a separate line. These delimiters can be changed, so if your inputs are separated by commas, you can change the split delimiter to a comma instead.</p>
-                                    <p><a href="#recipe=Fork('%5C%5Cn','%5C%5Cn',false)From_UNIX_Timestamp('Seconds%20(s)')&input=OTc4MzQ2ODAwCjEwMTI2NTEyMDAKMTA0NjY5NjQwMAoxMDgxMDg3MjAwCjExMTUzMDUyMDAKMTE0OTYwOTYwMA">Click here</a> for an example.</p>
+                                    <p>比如你有 10 个时间戳要解析，或者 16 个使用同一密钥的编码字符串。</p>
+                                    <p>「分叉」操作（位于「流程控制」类别）会按行拆分输入，并对每一行分别执行其后的所有操作，每个输出各占一行。这些分隔符可以更改，因此如果你的输入用逗号分隔，把拆分分隔符改成逗号即可。</p>
+                                    <p><a href="#recipe=Fork('%5C%5Cn','%5C%5Cn',false)From_UNIX_Timestamp('Seconds%20(s)')&input=OTc4MzQ2ODAwCjEwMTI2NTEyMDAKMTA0NjY5NjQwMAoxMDgxMDg3MjAwCjExMTUzMDUyMDAKMTE0OTYwOTYwMA">点击这里</a>查看示例。</p>
                                 </div>
                                 <br>
 
                                 <a class="btn btn-primary" data-toggle="collapse" data-target="#faq-magic">
-                                    How does the 'Magic' operation work?
+                                    「魔术」操作是怎么工作的？
                                 </a>
                                 <div class="collapse" id="faq-magic">
-                                    <p>The 'Magic' operation uses a number of methods to detect encoded data and the operations which can be used to make sense of it. A technical description of these methods can be found <a href="https://github.com/gchq/CyberChef/wiki/Automatic-detection-of-encoded-data-using-CyberChef-Magic">here</a>.</p>
+                                    <p>「魔术」操作使用多种方法来检测编码数据，以及可用于理解这些数据的操作。这些方法的技术说明见 <a href="https://github.com/gchq/CyberChef/wiki/Automatic-detection-of-encoded-data-using-CyberChef-Magic">这里</a>.</p>
                                 </div>
                             </div>
                             <div role="tabpanel" class="tab-pane" id="report-bug">
                                 <br>
-                                <p>If you find a bug in CyberChef, please raise an issue in our GitHub repository explaining it in as much detail as possible. Copy and include the following information if relevant.</p>
+                                <p>如果你在 CyberChef 中发现 bug，请到我们的 GitHub 仓库提交 issue，并尽可能详细地说明。如与问题相关，请复制并附上以下信息。</p>
                                 <br>
                                 <pre id="report-bug-info"></pre>
                                 <br>
-                                <a class="btn btn-primary" href="https://github.com/gchq/CyberChef/issues/new/choose" role="button">Raise issue on GitHub</a>
+                                <a class="btn btn-primary" href="https://github.com/gchq/CyberChef/issues/new/choose" role="button">在 GitHub 上提交 issue</a>
                             </div>
                             <div role="tabpanel" class="tab-pane" id="about" style="padding: 20px;">
-                                <h5><strong>What</strong></h5>
-                                <p>A simple, intuitive web app for analysing and decoding data without having to deal with complex tools or programming languages. CyberChef encourages both technical and non-technical people to explore data formats, encryption and compression.</p><br>
+                                <h5><strong>是什么</strong></h5>
+                                <p>一个简单直观的 Web 应用，无需应付复杂工具或编程语言即可分析与解码数据。CyberChef 鼓励技术人员和非技术人员一同探索数据格式、加密和压缩。</p><br>
 
-                                <h5><strong>Why</strong></h5>
-                                <p>Digital data comes in all shapes, sizes and formats in the modern world – CyberChef helps to make sense of this data all on one easy-to-use platform.</p><br>
-
-
-                                <h5><strong>How</strong></h5>
-                                <p>The interface is designed with simplicity at its heart. Complex techniques are now as trivial as drag-and-drop. Simple functions can be combined to build up a "recipe", potentially resulting in complex analysis, which can be shared with other users and used with their input.</p>
-                                <p>For those comfortable writing code, CyberChef is a quick and efficient way to prototype solutions to a problem which can then be scripted once proven to work.</p><br>
+                                <h5><strong>为什么</strong></h5>
+                                <p>现代世界中的数字数据形态、大小和格式各异——CyberChef 帮助你在一个易于使用的平台上理解这些数据。</p><br>
 
 
-                                <h5><strong>Who</strong></h5>
-                                <p>It is expected that CyberChef will be useful for cybersecurity and antivirus companies. It should also appeal to the academic world and any individuals or companies involved in the analysis of digital data, be that software developers, analysts, mathematicians or casual puzzle solvers.</p><br>
+                                <h5><strong>怎么做</strong></h5>
+                                <p>界面的核心设计理念是简单。复杂的技术如今只需拖放即可完成。简单的功能可以组合成「配方」，从而可能实现复杂的分析，并且可以分享给其他用户，配合他们的输入使用。</p>
+                                <p>对于习惯写代码的人，CyberChef 是快速高效地为问题做原型方案的方式，方案验证可行后即可用脚本实现。</p><br>
 
 
-                                <h5><strong>Aim</strong></h5>
-                                <p>It is hoped that by releasing CyberChef through <a href="https://github.com/gchq/CyberChef">GitHub</a>, contributions can be added which can be rolled out into future versions of the tool.</p><br>
+                                <h5><strong>面向谁</strong></h5>
+                                <p>预计 CyberChef 会对网络安全与杀毒软件公司有用，也应能吸引学术界以及任何从事数字数据分析的个人或公司，无论是软件开发人员、分析师、数学家，还是偶尔解谜的爱好者。</p><br>
+
+
+                                <h5><strong>目标</strong></h5>
+                                <p>希望通过在 <a href="https://github.com/gchq/CyberChef">GitHub</a> 上发布 CyberChef，能够吸纳贡献，并在该工具的后续版本中推出。</p><br>
 
 
                                 <br>
-                                <p>There are <span class="num-ops">hundreds of</span> useful operations in CyberChef for anyone working on anything vaguely Internet-related, whether you just want to convert a timestamp to a different format, decompress gzipped data, create a SHA3 hash, or parse an X.509 certificate to find out who issued it.</p>
-                                <p>It’s the Cyber Swiss Army Knife.</p>
+                                <p>CyberChef 中有<span class="num-ops">数百个</span>实用操作，适用于任何与互联网沾边的工作，无论你只是想转换时间戳格式、解压 gzip 数据、生成 SHA3 哈希，还是解析 X.509 证书以查明签发者。</p>
+                                <p>它就是网络世界的瑞士军刀。</p>
                             </div>
                             <div role="tabpanel" class="tab-pane" id="keybindings" style="padding: 20px;">
                                 <table class="table table-condensed table-bordered table-hover" id="keybList"></table>
@@ -699,10 +699,10 @@
                         </div>
                     </div>
                     <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">关闭</button>
                     </div>
                     <a href="https://github.com/gchq/CyberChef">
-                        <img aria-hidden="true" style="position: absolute; top: 0; right: 0; border: 0;" src="<%- require('../static/images/fork_me.png') %>" alt="Fork me on GitHub">
+                        <img aria-hidden="true" style="position: absolute; top: 0; right: 0; border: 0;" src="<%- require('../static/images/fork_me.png') %>" alt="在 GitHub 上 Fork 我">
                     </a>
                 </div>
             </div>
@@ -717,10 +717,10 @@
                     <div class="modal-body" id="confirm-body"></div>
                     <div class="modal-footer">
                         <button type="button" class="btn btn-success" id="confirm-yes">
-                            Yes
+                            是
                         </button>
                         <button type="button" class="btn btn-danger" id="confirm-no" data-dismiss="modal">
-                            No
+                            否
                         </button>
                     </div>
                 </div>
@@ -731,56 +731,56 @@
             <div class="modal-dialog modal-lg" role="document">
                 <div class="modal-content">
                     <div class="modal-header">
-                        <h5 class="modal-title">Find Input Tab</h5>
+                        <h5 class="modal-title">查找输入标签页</h5>
                     </div>
                     <div class="modal-body" id="input-tab-body">
-                        <h6>Load Status</h6>
+                        <h6>加载状态</h6>
                         <div id="input-find-options">
                             <ul id="input-find-options-checkboxes">
                                 <li class="checkbox input-find-option">
                                     <label for="input-show-pending">
                                         <input type="checkbox" id="input-show-pending" checked="">
-                                        Pending
+                                        等待中
                                     </label>
                                 </li>
                                 <li class="checkbox input-find-option">
                                     <label for="input-show-loading">
                                         <input type="checkbox" id="input-show-loading" checked="">
-                                        Loading
+                                        加载中
                                     </label>
                                 </li>
                                 <li class="checkbox input-find-option">
                                     <label for="input-show-loaded">
                                         <input type="checkbox" id="input-show-loaded" checked="">
-                                        Loaded
+                                        已加载
                                     </label>
                                 </li>
                             </ul>
                         </div>
                         <div class="form-group input-group">
                             <div class="toggle-string">
-                                <label for="input-filter" class="bmd-label-floating toggle-string">Filter (regex)</label>
+                                <label for="input-filter" class="bmd-label-floating toggle-string">过滤（正则）</label>
                                 <input type="text" class="form-control toggle-string" id="input-filter">
                             </div>
                             <div class="input-group-append">
-                                <button class="btn btn-secondary dropdown-toggle" id="input-filter-button" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">CONTENT</button>
+                                <button class="btn btn-secondary dropdown-toggle" id="input-filter-button" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">内容</button>
                                 <div class="dropdown-menu toggle-dropdown">
-                                    <a class="dropdown-item" id="input-filter-content">Content</a>
-                                    <a class="dropdown-item" id="input-filter-filename">Filename</a>
+                                    <a class="dropdown-item" id="input-filter-content">内容</a>
+                                    <a class="dropdown-item" id="input-filter-filename">文件名</a>
                                 </div>
                             </div>
                         </div>
                         <div class="form-group input-find-option" id="input-num-results-container">
-                            <label for="input-num-results" class="bmd-label-floating">Number of results</label>
+                            <label for="input-num-results" class="bmd-label-floating">结果数量</label>
                             <input type="number" class="form-control" id="input-num-results" value="20" min="1">
                         </div>
                         <div style="clear:both"></div>
-                        <h6>Results</h6>
+                        <h6>结果</h6>
                         <ul id="input-search-results"></ul>
                     </div>
                     <div class="modal-footer">
-                            <button type="button" class="btn btn-primary" id="input-filter-refresh">Refresh</button>
-                            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                            <button type="button" class="btn btn-primary" id="input-filter-refresh">刷新</button>
+                            <button type="button" class="btn btn-secondary" data-dismiss="modal">关闭</button>
                     </div>
                 </div>
             </div>
@@ -790,59 +790,59 @@
             <div class="modal-dialog modal-lg" role="document">
                 <div class="modal-content">
                     <div class="modal-header">
-                        <h5 class="modal-title">Find Output Tab</h5>
+                        <h5 class="modal-title">查找输出标签页</h5>
                     </div>
                     <div class="modal-body" id="output-tab-body">
-                        <h6>Bake Status</h6>
+                        <h6>烘焙状态</h6>
                         <div id="output-find-options">
                             <ul id="output-find-options-checkboxes">
                                 <li class="checkbox output-find-option">
                                     <label for="output-show-pending">
                                         <input type="checkbox" id="output-show-pending" checked="">
-                                        Pending
+                                        等待中
                                     </label>
                                 </li>
                                 <li class="checkbox output-find-option">
                                     <label for="output-show-baking">
                                         <input type="checkbox" id="output-show-baking" checked="">
-                                        Baking
+                                        烘焙中
                                     </label>
                                 </li>
                                 <li class="checkbox output-find-option">
                                     <label for="output-show-baked">
                                         <input type="checkbox" id="output-show-baked" checked="">
-                                        Baked
+                                        已烘焙
                                     </label>
                                 </li>
                                 <li class="checkbox output-find-option">
                                     <label for="output-show-stale">
                                         <input type="checkbox" id="output-show-stale" checked="">
-                                        Stale
+                                        已过期
                                     </label>
                                 </li>
                                 <li class="checkbox output-find-option">
                                     <label for="output-show-errored">
                                         <input type="checkbox" id="output-show-errored" checked="">
-                                        Errored
+                                        出错
                                     </label>
                                 </li>
                             </ul>
                             <div class="form-group output-find-option">
-                                <label for="output-content-filter" class="bmd-label-floating">Content filter (regex)</label>
+                                <label for="output-content-filter" class="bmd-label-floating">内容过滤（正则）</label>
                                 <input type="text" class="form-control" id="output-content-filter">
                             </div>
                             <div class="form-group output-find-option" id="output-num-results-container">
-                                <label for="output-num-results" class="bmd-label-floating">Number of results</label>
+                                <label for="output-num-results" class="bmd-label-floating">结果数量</label>
                                 <input type="number" class="form-control" id="output-num-results" value="20">
                             </div>
                         </div>
                         <br>
-                        <h6>Results</h6>
+                        <h6>结果</h6>
                         <ul id="output-search-results"></ul>
                     </div>
                     <div class="modal-footer">
-                            <button type="button" class="btn btn-primary" id="output-filter-refresh">Refresh</button>
-                            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                            <button type="button" class="btn btn-primary" id="output-filter-refresh">刷新</button>
+                            <button type="button" class="btn btn-secondary" data-dismiss="modal">关闭</button>
                     </div>
                 </div>
             </div>
@@ -852,34 +852,34 @@
             <div class="modal-dialog modal-lg" role="document">
                 <div class="modal-content" data-help-proxy="a[data-target='#download-modal']">
                     <div class="modal-header">
-                        <h5 class="modal-title">Download CyberChef</h5>
+                        <h5 class="modal-title">下载 CyberChef</h5>
                     </div>
                     <div class="modal-body">
                         <p>
-                            CyberChef runs entirely within your browser with no server-side component, meaning that your Input data and Recipe configuration are not sent anywhere, whether you use the live, official version of CyberChef or a downloaded, standalone version (assuming it is unmodified).
+                            CyberChef 完全在你的浏览器中运行，没有服务器端组件，因此你的输入数据和配方配置不会被发送到任何地方——无论你使用的是线上的官方版本，还是下载的独立版本（前提是未经修改）。
                         </p>
                         <p>
-                            There are three operations that make calls to external services, those being the 'Show on map' operation which downloads map tiles from wikimedia.org, the 'DNS over HTTPS' operation which resolves DNS requests using either Google or Cloudflare services, and the 'HTTP request' operation that calls out to the configured URL you enter. You can confirm what network requests are made using your browser's developer console (F12) and viewing the Network tab.
+                            有三项操作会调用外部服务，分别是：从 wikimedia.org 下载地图瓦片的「在地图上显示」操作、使用 Google 或 Cloudflare 服务解析 DNS 请求的「DNS over HTTPS」操作，以及向你填写的 URL 发起请求的「HTTP 请求」操作。你可以在浏览器的开发者控制台（F12）中查看 Network 标签页，确认具体发出了哪些网络请求。
                         </p>
                         <p>
-                            If you would like to download your own standalone copy of CyberChef to run in a segregated network or where there is limited or no Internet connectivity, you can get a ZIP file containing the whole web app below. This can be run locally or hosted on a web server with no configuration required.
+                            如果你希望下载自己的 CyberChef 独立副本，以便在隔离网络或互联网连接受限、甚至没有连接的环境中使用，可以在下方获取包含整个 Web 应用的 ZIP 文件。它无需任何配置即可在本地运行或托管在 Web 服务器上。
                         </p>
                         <p>
-                            Be aware that the standalone version will never update itself, meaning it will not receive bug fixes or new features until you re-download newer versions manually.
+                            请注意，独立版本永远不会自动更新，这意味着在你手动重新下载新版本之前，它不会获得错误修复或新功能。
                         </p>
 
                         <h6>CyberChef <%= htmlWebpackPlugin.options.version %></h6>
                         <ul>
-                            <li>Build time: <%= htmlWebpackPlugin.options.compileTime %></li>
-                            <li>The changelog for this version can be viewed <a href="https://github.com/gchq/CyberChef/blob/v<%= htmlWebpackPlugin.options.latestReleaseVersion %>/CHANGELOG.md">here</a></li>
+                            <li>构建时间：<%= htmlWebpackPlugin.options.compileTime %></li>
+                            <li>此版本的更新日志见 <a href="https://github.com/gchq/CyberChef/blob/v<%= htmlWebpackPlugin.options.latestReleaseVersion %>/CHANGELOG.md">这里</a></li>
                             <li>&copy; Crown Copyright 2016-<%= htmlWebpackPlugin.options.compileYear %></li>
-                            <li>Released under the Apache Licence, Version 2.0</li>
+                            <li>基于 Apache 许可证 2.0 版发布</li>
                             <li>SHA256 hash: DOWNLOAD_HASH_PLACEHOLDER</li>
                         </ul>
-                        <a href="<%= htmlWebpackPlugin.options.downloadZipFilename %>" download class="btn btn-outline-primary">Download ZIP file</a>
+                        <a href="<%= htmlWebpackPlugin.options.downloadZipFilename %>" download class="btn btn-outline-primary">下载 ZIP 文件</a>
                     </div>
                     <div class="modal-footer">
-                        <button type="button" class="btn btn-primary" data-dismiss="modal">Ok</button>
+                        <button type="button" class="btn btn-primary" data-dismiss="modal">确定</button>
                     </div>
                 </div>
             </div>
@@ -899,7 +899,7 @@
 
                     </div>
                     <div class="modal-footer">
-                        <button type="button" class="btn btn-primary" id="help-ok" data-dismiss="modal">Ok</button>
+                        <button type="button" class="btn btn-primary" id="help-ok" data-dismiss="modal">确定</button>
                     </div>
                 </div>
             </div>

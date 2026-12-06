@@ -4,6 +4,8 @@
  * @license Apache-2.0
  */
 
+import {categoryName} from "./i18n.mjs";
+
 /**
  * Object to handle the creation of operation categories.
  */
@@ -17,6 +19,7 @@ class HTMLCategory {
      */
     constructor(name, selected) {
         this.name = name;
+        this.displayName = categoryName(name);
         this.selected = selected;
         this.opList = [];
     }
@@ -41,7 +44,7 @@ class HTMLCategory {
         const catName = "cat" + this.name.replace(/[\s/\-:_]/g, "");
         let html = `<div class="panel category">
         <a class="category-title" data-toggle="collapse" data-target="#${catName}">
-            ${this.name}
+            ${this.displayName}
             <span class="op-count hidden">
                 ${this.opList.length}
             </span>

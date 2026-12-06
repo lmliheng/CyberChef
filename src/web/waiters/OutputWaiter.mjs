@@ -11,6 +11,7 @@ import {isUTF8, CHR_ENC_SIMPLE_REVERSE_LOOKUP} from "../../core/lib/ChrEnc.mjs";
 import {detectFileType} from "../../core/lib/FileType.mjs";
 import FileSaver from "file-saver";
 import ZipWorker from "worker-loader?inline=no-fallback!../workers/ZipWorker.mjs";
+import {opName as displayOpName} from "../i18n.mjs";
 
 import {
     EditorView,
@@ -723,7 +724,7 @@ class OutputWaiter {
                     await this.setOutput(output.data.result);
                 }
             } else if (output.status === "baked" || output.status === "inactive") {
-                document.querySelector("#output-loader .loading-msg").textContent = `Loading output ${inputNum}`;
+                document.querySelector("#output-loader .loading-msg").textContent = `正在加载输出 ${inputNum}`;
 
                 if (output.data === null) {
                     this.clearHTMLOutput();
@@ -889,7 +890,7 @@ class OutputWaiter {
     async downloadFile() {
         const dish = this.getOutputDish(this.manager.tabs.getActiveTab("output"));
         if (dish === null) {
-            this.app.alert("Could not find any output data to download. Has this output been baked?", 3000);
+            this.app.alert("找不到可下载的输出数据。是否已经烘焙过该输出？", 3000);
             return;
         }
 
@@ -902,7 +903,7 @@ class OutputWaiter {
             ext = `.${types[0].extension.split(",", 1)[0]}`;
         }
 
-        const fileName = window.prompt("Please enter a filename: ", `download${ext}`);
+        const fileName = window.prompt("请输入文件名：", `download${ext}`);
 
         // Assume if the user clicks cancel they don't want to download
         if (fileName === null) return;
@@ -922,10 +923,10 @@ class OutputWaiter {
         } else {
             const cancel = await new Promise(function(resolve, reject) {
                 this.app.confirm(
-                    "Cancel zipping?",
-                    "The outputs are currently being zipped for download.<br>Cancel zipping?",
-                    "Continue zipping",
-                    "Cancel zipping",
+                    "取消压缩？",
+                    "输出正在压缩以便下载。<br>要取消压缩吗？",
+                    "继续压缩",
+                    "取消压缩",
                     resolve, this);
             }.bind(this));
             if (!cancel) {
@@ -946,9 +947,9 @@ class OutputWaiter {
             this.outputs[iNum].bakeId !== this.manager.worker.bakeId) {
                 const continueDownloading = await new Promise(function(resolve, reject) {
                     this.app.confirm(
-                        "Incomplete outputs",
-                        "Not all outputs have been baked yet. Continue downloading outputs?",
-                        "Download", "Cancel", resolve, this);
+                        "输出不完整",
+                        "并非所有输出都已烘焙。仍要继续下载吗？",
+                        "下载", "取消", resolve, this);
                 }.bind(this));
                 if (continueDownloading) {
                     break;
@@ -958,11 +959,11 @@ class OutputWaiter {
             }
         }
 
-        let fileName = window.prompt("Please enter a filename: ", "download.zip");
+        let fileName = window.prompt("请输入文件名：", "download.zip");
 
         if (fileName === null || fileName === "") {
             // Don't zip the files if there isn't a filename
-            this.app.alert("No filename was specified.", 3000);
+            this.app.alert("未指定文件名。", 3000);
             return;
         }
 
@@ -970,7 +971,7 @@ class OutputWaiter {
             fileName += ".zip";
         }
 
-        let fileExt = window.prompt("Please enter a file extension for the files, or leave blank to detect automatically.", "");
+        let fileExt = window.prompt("请输入这些文件的扩展名，留空则自动检测。", "");
 
         if (fileExt === null) fileExt = "";
 
@@ -981,8 +982,8 @@ class OutputWaiter {
         const downloadButton = document.getElementById("save-all-to-file");
 
         downloadButton.classList.add("spin");
-        downloadButton.title = `Zipping ${inputNums.length} files...`;
-        downloadButton.setAttribute("data-original-title", `Zipping ${inputNums.length} files...`);
+        downloadButton.title = `正在压缩 ${inputNums.length} 个文件…`;
+        downloadButton.setAttribute("data-original-title", `正在压缩 ${inputNums.length} 个文件…`);
 
         downloadButton.firstElementChild.innerHTML = "autorenew";
 
@@ -1016,8 +1017,8 @@ class OutputWaiter {
 
         const downloadButton = document.getElementById("save-all-to-file");
         downloadButton.classList.remove("spin");
-        downloadButton.title = "Save all outputs to a zip file";
-        downloadButton.setAttribute("data-original-title", "Save all outputs to a zip file");
+        downloadButton.title = "将所有输出保存为 ZIP 文件";
+        downloadButton.setAttribute("data-original-title", "将所有输出保存为 ZIP 文件");
         downloadButton.firstElementChild.innerHTML = "archive";
     }
 
@@ -1404,13 +1405,13 @@ class OutputWaiter {
             newRecipeConfig;
 
         if (options[0].recipe.length) {
-            const opSequence = options[0].recipe.map(o => o.op).join(", ");
+            const opSequence = options[0].recipe.map(o => displayOpName(o.op)).join("、");
             newRecipeConfig = currentRecipeConfig.concat(options[0].recipe);
-            msg = `<i>${opSequence}</i> will produce <span class="data-text">"${Utils.escapeHtml(Utils.truncate(options[0].data), 30)}"</span>`;
+            msg = `<i>${opSequence}</i> 将产生 <span class="data-text">"${Utils.escapeHtml(Utils.truncate(options[0].data), 30)}"</span>`;
         } else if (options[0].fileType && options[0].fileType.name) {
             const ft = options[0].fileType;
             newRecipeConfig = currentRecipeConfig.concat([{op: "Detect File Type", args: []}]);
-            msg = `<i>${ft.name}</i> file detected`;
+            msg = `检测到 <i>${ft.name}</i> 文件`;
         } else {
             return;
         }
@@ -1455,7 +1456,7 @@ class OutputWaiter {
         magicButton.classList.add("hidden");
         magicButton.classList.remove("pulse");
         magicButton.setAttribute("data-recipe", "");
-        magicButton.setAttribute("data-original-title", "Magic!");
+        magicButton.setAttribute("data-original-title", "魔术！");
     }
 
     /**
@@ -1483,7 +1484,7 @@ class OutputWaiter {
     async copyClick() {
         const dish = this.getOutputDish(this.manager.tabs.getActiveTab("output"));
         if (dish === null) {
-            this.app.alert("Could not find data to copy. Has this output been baked yet?", 3000);
+            this.app.alert("找不到要复制的数据。是否已经烘焙过该输出？", 3000);
             return;
         }
 
@@ -1491,9 +1492,9 @@ class OutputWaiter {
         const self = this;
 
         navigator.clipboard.writeText(output).then(function() {
-            self.app.alert("Copied raw output successfully.", 2000);
+            self.app.alert("已成功复制原始输出。", 2000);
         }, function(err) {
-            self.app.alert("Sorry, the output could not be copied.", 3000);
+            self.app.alert("抱歉，无法复制输出。", 3000);
         });
     }
 
@@ -1533,20 +1534,22 @@ class OutputWaiter {
     maximiseOutputClick(e) {
         const el = e.target.id === "maximise-output" ? e.target : e.target.parentNode;
 
-        if (el.getAttribute("data-original-title").indexOf("Maximise") === 0) {
+        if (el.dataset.maximised !== "true") {
+            el.dataset.maximised = "true";
             document.body.classList.add("output-maximised");
             this.app.initialiseSplitter(true);
             this.app.columnSplitter.collapse(0);
             this.app.columnSplitter.collapse(1);
             this.app.ioSplitter.collapse(0);
 
-            $(el).attr("data-original-title", "Restore output pane");
-            $(el).attr("aria-label", "Restore output pane");
+            $(el).attr("data-original-title", "还原输出面板");
+            $(el).attr("aria-label", "还原输出面板");
             el.querySelector("i").innerHTML = "fullscreen_exit";
         } else {
+            el.dataset.maximised = "false";
             document.body.classList.remove("output-maximised");
-            $(el).attr("data-original-title", "Maximise output pane");
-            $(el).attr("aria-label", "Maximise output pane");
+            $(el).attr("data-original-title", "最大化输出面板");
+            $(el).attr("aria-label", "最大化输出面板");
             el.querySelector("i").innerHTML = "fullscreen";
             this.app.initialiseSplitter(false);
             this.app.resetLayout();
@@ -1595,11 +1598,11 @@ class OutputWaiter {
                 output.status === "stale" && showStale ||
                 output.status === "inactive" && showStale) {
                 const outDisplay = {
-                    "pending": "Not baked yet",
-                    "baking": "Baking",
-                    "error": output.error || "Errored",
-                    "stale": "Stale (output is out of date)",
-                    "inactive": "Not baked yet"
+                    "pending": "尚未烘焙",
+                    "baking": "烘焙中",
+                    "error": output.error || "出错",
+                    "stale": "已过期（输出不是最新的）",
+                    "inactive": "尚未烘焙"
                 };
 
                 // If the output has a dish object, check it against the filter

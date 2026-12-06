@@ -62,7 +62,7 @@ export function renderSpecialChar(code, desc, placeholder) {
     if (code >= 0xe000 && code <= 0xf8ff) {
         code = code - 0xe000;
         placeholder = String.fromCharCode(0x2400 + code);
-        desc = "Control character " + (Names[code] || "0x" + code.toString(16));
+        desc = "控制字符 " + (Names[code] || "0x" + code.toString(16));
     }
 
     s.textContent = placeholder;
@@ -89,7 +89,7 @@ export function escapeControlChars(str, preserveWs=false, lineBreak="\n") {
     return str.replace(Specials, function(c) {
         if (lineBreak.includes(c)) return c;
         const code = c.charCodeAt(0);
-        const desc = "Control character " + (Names[code] || "0x" + code.toString(16));
+        const desc = "控制字符 " + (Names[code] || "0x" + code.toString(16));
         const placeholder = code > 32 ? "\u2022" : String.fromCharCode(9216 + code);
         const n = renderSpecialChar(code, desc, placeholder);
         return n.outerHTML;
@@ -125,12 +125,12 @@ export const eolCodeToSeq = {
 };
 
 export const eolCodeToName = {
-    "LF": "Line Feed",
-    "VT": "Vertical Tab",
-    "FF": "Form Feed",
-    "CR": "Carriage Return",
+    "LF": "换行",
+    "VT": "垂直制表",
+    "FF": "换页",
+    "CR": "回车",
     "CRLF": "Carriage Return + Line Feed",
-    "NEL": "Next Line",
-    "LS": "Line Separator",
-    "PS": "Paragraph Separator"
+    "NEL": "下一行",
+    "LS": "行分隔符",
+    "PS": "段落分隔符"
 };
