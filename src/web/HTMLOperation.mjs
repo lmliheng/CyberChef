@@ -61,7 +61,8 @@ class HTMLOperation {
 
         if (this.description) {
             const infoLink = this.infoURL ? `<hr>${titleFromWikiLink(this.infoURL)}` : "";
-            const content = Utils.escapeHtml(this.description + infoLink);
+            const signature = this.signatureHtml();
+            const content = Utils.escapeHtml(this.description + signature + infoLink);
 
             html += ` data-container='body' data-toggle='popover' data-placement='right'
                 data-content="${content}" data-html='true' data-trigger='hover'
@@ -77,6 +78,27 @@ class HTMLOperation {
         html += "</li>";
 
         return html;
+    }
+
+
+    /**
+     * Renders the operation's argument signature for the hover card.
+     *
+     * @returns {string}
+     */
+    signatureHtml() {
+        if (!this.ingList.length) {
+            return "<br><br><b>参数：</b>无";
+        }
+
+        const counts = new Map();
+        for (const ing of this.ingList) {
+            counts.set(ing.label, (counts.get(ing.label) || 0) + 1);
+        }
+
+        const params = [...counts].map(([label, n]) =>
+            Utils.escapeHtml(label) + (n > 1 ? `（×${n}）` : ""));
+        return `<br><br><b>参数：</b>${params.join("、")}`;
     }
 
 
