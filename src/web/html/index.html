@@ -148,7 +148,7 @@
         <div tabindex="0" id="content-wrapper">
             <div id="banner" class="row">
                 <div class="col" style="text-align: left; padding-left: 10px;">
-                    <a href="#" data-toggle="modal" data-target="#download-modal" data-help-title="正在下载 CyberChef" data-help="<p>CyberChef 可以下载到本地运行，或托管在你自己的网络中。它没有服务器端组件，因此只需解压 ZIP 文件并确保其中的文件可访问即可。</p><p>作为用户需要注意，非官方版本的 CyberChef 可能已被修改，从而引入输入和/或配方外泄的风险。我们建议，若可访问，请始终使用托管在 <a href='https://gchq.github.io/CyberChef'>https://gchq.github.io/CyberChef</a> 的官方、开源、最新版本的 CyberChef。</p><p>浏览器开发者控制台（F12）中的「网络」标签页可用于查看网站发出的网络请求，从而确认烘焙 CyberChef 配方时没有上传任何数据。</p>">下载 CyberChef <i class="material-icons">file_download</i></a>
+                    <a href="#" data-toggle="modal" data-target="#download-modal" data-help-title="下载 CyberChef" data-help="<p>CyberChef 可以下载到本地运行，或托管在你自己的网络中。它没有服务器端组件，因此只需解压 ZIP 文件并确保其中的文件可访问即可。</p><p>作为用户需要注意，非官方版本的 CyberChef 可能已被修改，从而引入输入和/或配方外泄的风险。我们建议，若可访问，请始终使用托管在 <a href='https://gchq.github.io/CyberChef'>https://gchq.github.io/CyberChef</a> 的官方、开源、最新版本的 CyberChef。</p><p>浏览器开发者控制台（F12）中的「网络」标签页可用于查看网站发出的网络请求，从而确认烘焙 CyberChef 配方时没有上传任何数据。</p>">下载 CyberChef <i class="material-icons">file_download</i></a>
                 </div>
                 <div class="col-md-6" id="notice-wrapper">
                     <span id="notice">
@@ -173,7 +173,7 @@
                         操作
                         <span class="op-count"></span>
                     </div>
-                    <input id="search" type="search" class="form-control" placeholder="搜索..." autocomplete="off" tabindex="0" data-help-title="搜索操作" data-help="<p>使用搜索框查找需要的操作。</p><p>操作名称和描述都会通过模糊匹配算法进行检索。</p>" aria-owns="search-results">
+                    <input id="search" type="search" class="form-control" placeholder="搜索…" autocomplete="off" tabindex="0" data-help-title="搜索操作" data-help="<p>使用搜索框查找需要的操作。</p><p>操作名称和描述都会通过模糊匹配算法进行检索。</p>" aria-owns="search-results">
                     <ul id="search-results" class="op-list"></ul>
                     <div id="categories" class="panel-group no-select"></div>
                 </div>
@@ -290,10 +290,10 @@
                                 <button type="button" aria-label="复制内容" class="btn btn-primary bmd-btn-icon" id="copy-output" data-toggle="tooltip" title="将原始输出复制到剪贴板" data-help-title="将原始输出复制到剪贴板" data-help="<p>可以按常规方式从输出中复制数据：选中文本并复制。此按钮提供了一种快捷方式，无需选中即可将全部输出复制到剪贴板。它直接复制原始数据，而不是选中输出编辑器中的文本。两种方法结果相同，但对于较大的输出，此按钮可能更高效，因为它不需要任何 DOM 交互。</p>">
                                     <i class="material-icons" aria-hidden="true">content_copy</i>
                                 </button>
-                                <button type="button" aria-label="用输出替换输入" class="btn btn-primary bmd-btn-icon" id="switch" data-toggle="tooltip" title="用输出替换输入" data-help-title="正在用输出替换输入" data-help="<p>此按钮会将当前活动的输出数据移入当前活动的输入标签页，并覆盖其中已有的数据。</p><p>输入的字符编码与换行符序列将改为与当前输出一致，以便数据被正确解释。</p>">
+                                <button type="button" aria-label="用输出替换输入" class="btn btn-primary bmd-btn-icon" id="switch" data-toggle="tooltip" title="用输出替换输入" data-help-title="用输出替换输入" data-help="<p>此按钮会将当前活动的输出数据移入当前活动的输入标签页，并覆盖其中已有的数据。</p><p>输入的字符编码与换行符序列将改为与当前输出一致，以便数据被正确解释。</p>">
                                     <i class="material-icons" aria-hidden="true">open_in_browser</i>
                                 </button>
-                                <button type="button" aria-label="最大化输出窗格" class="btn btn-primary bmd-btn-icon" id="maximise-output" data-toggle="tooltip" title="最大化输出窗格" data-help-title="正在最大化输出窗格" data-help="此按钮可以最大尺寸查看输出窗格，同时隐藏操作、配方和输入窗格。再次点击同一按钮即可将窗格恢复为正常大小。">
+                                <button type="button" aria-label="最大化输出窗格" class="btn btn-primary bmd-btn-icon" id="maximise-output" data-toggle="tooltip" title="最大化输出窗格" data-help-title="最大化输出窗格" data-help="此按钮可以最大尺寸查看输出窗格，同时隐藏操作、配方和输入窗格。再次点击同一按钮即可将窗格恢复为正常大小。">
                                     <i class="material-icons" aria-hidden="true">fullscreen</i>
                                 </button>
                             </span>
